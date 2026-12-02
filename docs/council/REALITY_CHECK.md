@@ -26,6 +26,14 @@ This review covers `ENGINE_ROADMAP.md`, `CONTENT_SLATE.md` and `GO_VIRAL_PLAN.md
 - Depth-Anything-V2 Base and Large are CC-BY-NC, so only the Small model is safe to use commercially.
 - The growth plan doesn't automate posting, use logins or buy engagement, which keeps it inside the charter.
 
+## Luma floor: measured, did not fix the specks
+The 006 master was re-encoded with `lutyuv=y='max(val,20)'`, the same filter as `grade.floor: 20`.
+- **Frames below video black (Y < 16):** 45 of 2,869 before, and still 45 after.
+- **The minimum per frame** barely moves, because the remaining specks are x264 ringing around sharp burned-in text: the expedition label, captions and the end-card credits. They are not dark pixels in the source, so a floor applied before encoding can't remove them.
+- The specks occur on 1.6 % of frames, a few pixels each. Not visible on a phone.
+
+The `grade.floor` option stays opt-in and harmless, but it is **not** the fix. Candidate fixes are an outline or shadow behind text (both stay above black) or a lower CRF on text-heavy shots. 006's REVIEW also overstated the problem: its "every frame" claim is wrong.
+
 ## Hard stops
 - Nothing goes on any platform until the owner creates the accounts and uploads by hand.
 - No AI-upscaled documentary photos without a disclosure policy.

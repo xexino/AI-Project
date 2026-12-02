@@ -10,12 +10,12 @@ ODDLIGHT is **true things that feel impossible**: cited, calm, short science sto
 - Engine:
   - a blank-frame guard;
   - an opt-in caption outline and shadow;
-  - an opt-in luma floor on the delivery encode.
+  - an opt-in luma floor on the delivery encode. Measured on 006, it does **not** remove the remaining specks, which are encoder ringing at text edges.
 
 ## Next 2 weeks
 | When | Who | What |
 |---|---|---|
-| Days 1–2 | Engine | Re-run 006 captions, assembly and QC with `outline: 3` and `grade.floor: 18`. Run the 48-frame PNG/JPEG/pipe benchmark. Add a disk check before rendering. |
+| Days 1–2 | Engine | Re-run 006 captions, assembly and QC with `outline: 3` (the luma floor was measured and does not remove the text-edge ringing, see the reality check). Run the 48-frame PNG/JPEG/pipe benchmark. Add a disk check before rendering. |
 | Days 2–3 | Edit | **006 cut-down (~55 s)** with the "2,000 years" hook first. **003 re-cut**, opening on the 10,935 m line. |
 | Days 3–4 | Engine | Encode the picture lossily only once. Ducking at a set depth (−9 dB). `--preview` mode. |
 | Days 3–5 | Story | Rewrite 005 without NASA/IKEA and fix the end card. Script slate #3 (vents) and #7 (8 minutes) after checking their facts at the source. |
