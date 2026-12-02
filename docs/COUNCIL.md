@@ -42,7 +42,18 @@ In Claude Code, ask for a seat by name, for example "use oddlight-tiktok-strateg
 - Push to `main` or merge without the owner.
 
 ## Where the videos are
-Finished MP4s are never committed to the code branches. This repository is **public**, so anything pushed here is published. This session cannot create GitHub Releases (the API returns 403 for this session type). Videos go onto GitHub only after the owner picks a route:
-- make the repository private, then push an orphan `videos` branch;
-- push to a separate private repository;
-- or upload them as draft releases yourself in the GitHub web UI.
+On the owner's instruction (2026-12-02), finished MP4s are public on the [`videos` branch](https://github.com/xexino/AI-Project/tree/videos):
+- hand-made productions 001–006 are at the root;
+- factory videos are under `factory/`, each with a posting sidecar `.json`.
+
+Videos are never committed to the code branches.
+
+## The factory (autonomous)
+- A scheduled council run fires three times a day (02:17, 10:17 and 19:17 UTC). Each run:
+  - checks the last renders and fixes failures;
+  - refills `factory/QUEUE.md` (trend researcher);
+  - writes 4 cited specs (content creator), reviewed by the reality checker;
+  - pushes them to `claude/tender-dirac-duack6`.
+- The [`factory` workflow](../.github/workflows/factory.yml) renders them on free GitHub runners and commits the QC-passed MP4s to `videos/factory/`.
+- Nothing is posted to any platform; the owner posts by hand.
+- To stop it, disable the scheduled task "ODDLIGHT council factory run" in claude.ai.
