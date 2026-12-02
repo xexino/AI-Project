@@ -1,0 +1,100 @@
+{
+ "id": "f001-st-helens",
+ "title": "The Mountain That Fell Sideways",
+ "series": "STILL HERE",
+ "duration_s": null,
+ "qc": "25/25",
+ "packaging": {
+  "first_frame_text": "A mountain lost its whole side",
+  "caption": "May 18, 1980: Mount St. Helens didn't erupt upward first. It fell sideways. USGS photographs, depth-animated.",
+  "hashtags": [
+   "#mountsthelens",
+   "#volcano",
+   "#geology",
+   "#history",
+   "#oddlight"
+  ],
+  "pinned_comment": "Sources: USGS Cascades Volcano Observatory (1980 Cataclysmic Eruption; Lateral blast; Impact and aftermath). Photos: USGS, public domain. AI narration."
+ },
+ "ai_disclosure": "AI narration voice (Kokoro). Public-domain photographs, depth-animated: not original footage.",
+ "image_credits": [
+  "Austin Post, USGS",
+  "Donald A. Swanson, USGS",
+  "Harry Glicken, USGS/CVO",
+  "J. Cummans, USGS",
+  "Lyn Topinka, USGS",
+  "Mike Doukas, USGS",
+  "R.L. Schuster, USGS",
+  "USGS"
+ ],
+ "sources": [
+  {
+   "citation": "USGS Volcano Hazards Program, Mount St. Helens: 1980 Cataclysmic Eruption",
+   "url": "https://www.usgs.gov/volcanoes/mount-st.-helens/science/1980-cataclysmic-eruption"
+  },
+  {
+   "citation": "USGS, Mount St. Helens: Lateral 'blast' (General Interest Publication)",
+   "url": "https://pubs.usgs.gov/gip/msh/lateral.html"
+  },
+  {
+   "citation": "USGS, Mount St. Helens: Impact and aftermath (General Interest Publication)",
+   "url": "https://pubs.usgs.gov/gip/msh/impact.html"
+  },
+  {
+   "citation": "Glicken, H. (1996). Rockslide-debris avalanche of May 18, 1980, Mount St. Helens volcano, Washington. USGS Open-File Report 96-677",
+   "url": "https://pubs.usgs.gov/of/1996/0677/pdf/of1996-0677text.pdf"
+  }
+ ],
+ "claims": [
+  {
+   "text": "The collapse of Mount St. Helens' north flank on 18 May 1980 was the largest landslide (debris avalanche) in recorded history.",
+   "sources": [
+    "usgs_1980",
+    "usgs_avalanche"
+   ]
+  },
+  {
+   "text": "In the weeks before 18 May 1980 the north flank of Mount St. Helens bulged outward as magma intruded.",
+   "sources": [
+    "usgs_1980"
+   ]
+  },
+  {
+   "text": "At 8:32 a.m. PDT on 18 May 1980 a magnitude 5.1 earthquake triggered the collapse of the bulge and summit.",
+   "sources": [
+    "usgs_1980"
+   ]
+  },
+  {
+   "text": "The lateral blast accelerated to at least 480 km/h (300 mph).",
+   "sources": [
+    "usgs_lateral"
+   ]
+  },
+  {
+   "text": "The lateral blast devastated roughly 550-600 square kilometres; the script says 'more than five hundred'.",
+   "sources": [
+    "usgs_lateral",
+    "usgs_1980"
+   ]
+  },
+  {
+   "text": "Lahars (volcanic mudflows) travelled down river valleys such as the Toutle and destroyed roads and bridges.",
+   "sources": [
+    "usgs_impact"
+   ]
+  },
+  {
+   "text": "Fifty-seven people were killed or remain missing.",
+   "sources": [
+    "usgs_impact"
+   ]
+  },
+  {
+   "text": "About 400 m (1,300 ft) of the peak collapsed or was blown outward.",
+   "sources": [
+    "usgs_1980"
+   ]
+  }
+ ]
+}
