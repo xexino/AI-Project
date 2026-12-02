@@ -180,7 +180,9 @@ def assemble(ctx: Context) -> dict:
     # delivery encode (smaller, upload-friendly; grain-tuned), audio copied bit-exact
     final = ctx.work("master", "final_video.mp4")
     tmp = tmp_path(final)
-    run(FFMPEG + ["-i", str(master), "-c:v", "libx264", "-preset", "slow", "-crf", "23", "-tune", "grain", "-profile:v", "high",
+    floor = (ctx.project.data["visual"].get("grade") or {}).get("floor")        # opt-in: keep encoder undershoot above video black
+    vf = ["-vf", f"lutyuv=y='max(val,{int(floor)})'"] if floor else []
+    run(FFMPEG + ["-i", str(master)] + vf + ["-c:v", "libx264", "-preset", "slow", "-crf", "23", "-tune", "grain", "-profile:v", "high",
                   "-pix_fmt", "yuv420p", "-maxrate", "12M", "-bufsize", "24M", "-c:a", "copy", "-movflags", "+faststart", str(tmp)], log=ctx.log, timeout=7200)
     commit_file(tmp, final)
     return {"master": master, "final": final, "filter": graph}

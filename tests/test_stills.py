@@ -56,3 +56,21 @@ def test_plain_captions_have_no_word_highlight():
     plain = [l for l in build_ass(tl, {"palette": {}, "caption_style": {}}, [], {"width": 1080, "height": 1920}, plain=True).splitlines() if ",Cap," in l]
     karaoke = [l for l in build_ass(tl, {"palette": {}, "caption_style": {}}, [], {"width": 1080, "height": 1920}).splitlines() if ",Cap," in l]
     assert plain and all("\\c&" not in l for l in plain) and len(plain) < len(karaoke)
+
+
+def test_suspicious_frames_flags_blank_renders_but_not_flat_scenes(tmp_path):
+    from engine.stages.visuals import suspicious_frames
+    busy, flat = tmp_path / "busy", tmp_path / "flat"; busy.mkdir(); flat.mkdir()
+    for i in range(10):
+        (busy / f"f{i:04d}.png").write_bytes(b"x" * (48_000 if i in (3, 7) else 4_200_000))
+        (flat / f"f{i:04d}.png").write_bytes(b"x" * 48_000)
+    assert [f.name for f in suspicious_frames(busy)] == ["f0003.png", "f0007.png"]
+    assert suspicious_frames(flat) == []
+
+
+def test_caption_outline_option_changes_only_opted_in_projects():
+    from engine.stages.captions import build_ass
+    tl = {"duration": 2.0, "scenes": [], "words": [{"word": "hello", "scene": "a", "start": 0.0, "end": 0.4}]}
+    fmt = {"width": 1080, "height": 1920}
+    cap = lambda cs: next(l for l in build_ass(tl, {"palette": {}, "caption_style": cs}, [], fmt).splitlines() if l.startswith("Style: Cap"))
+    assert ",3,14,0,2," in cap({}) and ",1,3,2,2," in cap({"outline": 3, "shadow": 2})

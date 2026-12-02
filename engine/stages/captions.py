@@ -90,7 +90,7 @@ ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Cap,{cs.get('font', 'OL Caption')},{sz(cs.get('size', 64))},{BONE},{BONE},{BOX},{BOX},0,0,0,0,100,100,0,0,3,{sz(14)},0,2,{sz(cs.get('margin_lr', 120))},{sz(cs.get('margin_lr', 120))},{sz(cs.get('margin_v', 560))},1
+Style: Cap,{cs.get('font', 'OL Caption')},{sz(cs.get('size', 64))},{BONE},{BONE},{BOX if 'outline' not in cs else ass_color('#000000', 0.85)},{BOX if 'outline' not in cs else ass_color('#000000', 0.45)},0,0,0,0,100,100,0,0,{3 if 'outline' not in cs else 1},{sz(14) if 'outline' not in cs else sz(cs['outline'])},{0 if 'outline' not in cs else sz(cs.get('shadow', 2))},2,{sz(cs.get('margin_lr', 120))},{sz(cs.get('margin_lr', 120))},{sz(cs.get('margin_v', 560))},1
 Style: Label,OL Caption,{sz(42)},{SIGNAL},{SIGNAL},&H00000000,&H00000000,0,0,0,0,100,100,2,0,1,0,0,8,{sz(80)},{sz(80)},{sz(260)},1
 Style: Year,OL Display,{sz(72)},{BONE},{BONE},&H00000000,&H00000000,0,0,0,0,100,100,4,0,1,0,0,8,{sz(80)},{sz(80)},{sz(120)},1
 Style: Big,OL Display,{sz(150)},{BONE},{BONE},&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,{sz(60)},{sz(60)},0,1

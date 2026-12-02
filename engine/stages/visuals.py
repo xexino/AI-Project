@@ -80,6 +80,17 @@ def reuse_frames(ctx: Context, sid: str, fp: str, n: int, dest: Path) -> bool:
     return False
 
 
+def suspicious_frames(d: Path, ratio: float = 0.1) -> list[Path]:
+    """Frames far smaller than the scene's median size: a renderer that silently produced blank images. A uniformly
+    small scene (a flat end card) has a small median, so it is not flagged."""
+    frames = sorted(d.glob("f*.png"))
+    if len(frames) < 3:
+        return []
+    sizes = sorted(f.stat().st_size for f in frames)
+    median = sizes[len(sizes) // 2]
+    return [f for f in frames if f.stat().st_size < ratio * median]
+
+
 def scene_words(tl: dict, seg: dict) -> list[dict]:
     return [{"word": w["word"], "start": round(w["start"] - seg["start"], 3), "end": round(w["end"] - seg["start"], 3)}
             for w in tl.get("words", []) if w["scene"] == seg["id"]]
@@ -175,6 +186,12 @@ def visuals(ctx: Context) -> dict:
         got = len(list(d.glob("f*.png")))
         if got != n:
             raise EngineError(f"scene {s['id']}: renderer produced {got}/{n} frames")
+        bad = suspicious_frames(d)
+        if bad:
+            for f in bad:
+                f.unlink()
+            raise EngineError(f"scene {s['id']}: {len(bad)} implausibly small frames (blank renders?) were deleted, "
+                              f"first {bad[0].name}; check free disk space and re-run (the scene resumes)")
         secs = round(time.time() - t0, 1)
         ctx.log.info("scene_render_done", scene=s["id"], seconds=secs)
         return s["id"], secs
