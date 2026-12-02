@@ -42,4 +42,7 @@ In Claude Code, ask for a seat by name, for example "use oddlight-tiktok-strateg
 - Push to `main` or merge without the owner.
 
 ## Where the videos are
-Finished MP4s are attached to **draft** GitHub Releases on this repository (Releases → Drafts). The repository is public, so drafts stay visible only to the owner and collaborators until someone presses Publish. Videos are never committed to git.
+Finished MP4s are never committed to the code branches. This repository is **public**, so anything pushed here is published. This session cannot create GitHub Releases (the API returns 403 for this session type). Videos go onto GitHub only after the owner picks a route:
+- make the repository private, then push an orphan `videos` branch;
+- push to a separate private repository;
+- or upload them as draft releases yourself in the GitHub web UI.
