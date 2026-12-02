@@ -38,3 +38,5 @@ productions/**/comparison/videos/
 productions/**/experiments/*/images/
 productions/006-*/stills/
 productions/006-*/look_test*.mp4
+# factory productions are generated from factory/specs in CI
+productions/f[0-9]*/
