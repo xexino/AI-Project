@@ -7,10 +7,11 @@ qc = {}
 for f in (d / "work/qc/qc_report.json",):
     if f.exists():
         r = json.loads(f.read_text()); ch = r.get("checks", []); qc = f"{sum(c['pass'] for c in ch)}/{len(ch)}"
-rep = d / "work/production_report.json"
+import subprocess
 dur = None
 try:
-    dur = round(json.loads(rep.read_text()).get("master", {}).get("duration") or 0, 1) or None
+    dur = round(float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
+                                      str(d / "delivery/final_video.mp4")], capture_output=True, text=True).stdout), 1)
 except Exception:
     pass
 print(json.dumps({"id": pid, "title": p["title"], "series": p.get("series"), "duration_s": dur, "qc": qc,
