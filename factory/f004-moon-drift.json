@@ -1,0 +1,91 @@
+{
+ "id": "f004-moon-drift",
+ "title": "The Moon Is Leaving",
+ "series": "STILL HERE",
+ "duration_s": 65.5,
+ "qc": "25/25",
+ "packaging": {
+  "first_frame_text": "The Moon moves 3.8 cm farther away each year",
+  "caption": "Apollo crews left mirrors on the Moon. Fifty years of laser echoes off them show the Moon drifting away about 3.8 cm a year, roughly as fast as fingernails grow. NASA photographs, depth-animated.",
+  "hashtags": [
+   "#moon",
+   "#apollo",
+   "#space",
+   "#science",
+   "#oddlight"
+  ],
+  "pinned_comment": "Sources: NASA, 'Laser Beams Reflected Between Earth and Moon Boost Science'; NASA GSFC, 'Measuring the Moon's Distance' (LPI Bulletin 72, 1994). Photos: NASA (public domain) and Smithsonian NASM (CC0). AI narration."
+ },
+ "ai_disclosure": "AI narration voice (Kokoro). Public-domain photographs, depth-animated: not original footage.",
+ "image_credits": [
+  "Dave Scott, NASA",
+  "NASA",
+  "NASA / Goddard Space Flight Center / Arizona State University",
+  "NASA/Bill Anders",
+  "Smithsonian National Air and Space Museum/Mark Avino"
+ ],
+ "sources": [
+  {
+   "citation": "NASA, 'Laser Beams Reflected Between Earth and Moon Boost Science'",
+   "url": "https://www.nasa.gov/missions/lro/laser-beams-reflected-between-earth-and-moon-boost-science/"
+  },
+  {
+   "citation": "NASA GSFC, 'Measuring the Moon's Distance: Apollo Laser Ranging Experiments Yield Results' (from LPI Bulletin No. 72, 1994)",
+   "url": "https://eclipse.gsfc.nasa.gov/help/ApolloLaser.html"
+  }
+ ],
+ "claims": [
+  {
+   "text": "Lunar laser ranging shows the Earth and Moon drifting apart by about 3.8 cm (1.5 in) per year, the rate that fingernails grow.",
+   "sources": [
+    "nasa_lro",
+    "gsfc_llr"
+   ]
+  },
+  {
+   "text": "The first laser ranging retroreflector was placed on the Moon in 1969 by the Apollo 11 astronauts.",
+   "sources": [
+    "gsfc_llr",
+    "nasa_lro"
+   ]
+  },
+  {
+   "text": "The Apollo 11 reflector has 100 fused-silica corner cubes, which reflect light back toward its point of origin.",
+   "sources": [
+    "gsfc_llr",
+    "nasa_lro"
+   ]
+  },
+  {
+   "text": "Apollo 14 (1971) and Apollo 15 (1971) astronauts also delivered reflector panels.",
+   "sources": [
+    "nasa_lro"
+   ]
+  },
+  {
+   "text": "Ranging observatories aim a laser beam at the reflector and time the light's round trip.",
+   "sources": [
+    "gsfc_llr",
+    "nasa_lro"
+   ]
+  },
+  {
+   "text": "At the Moon's surface the beam is roughly four miles wide; scientists liken aiming it to using a rifle to hit a moving dime two miles away.",
+   "sources": [
+    "gsfc_llr"
+   ]
+  },
+  {
+   "text": "As reported in 1994, even under good viewing conditions only one photon was received every few seconds.",
+   "sources": [
+    "gsfc_llr"
+   ]
+  },
+  {
+   "text": "Scientists have been collecting lunar ranging data for about 50 years.",
+   "sources": [
+    "nasa_lro"
+   ]
+  }
+ ]
+}

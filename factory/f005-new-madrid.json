@@ -1,0 +1,75 @@
+{
+ "id": "f005-new-madrid",
+ "title": "The River That Ran Backward?",
+ "series": "STILL HERE",
+ "duration_s": 60.0,
+ "qc": "25/25",
+ "packaging": {
+  "first_frame_text": "Did the Mississippi really run backward?",
+  "caption": "1811-1812: three earthquakes above magnitude 7 hit the New Madrid seismic zone. People said the Mississippi ran backward. That part may have been an illusion. The lake it left is real. Archive photographs, depth-animated.",
+  "hashtags": [
+   "#mississippiriver",
+   "#earthquake",
+   "#history",
+   "#geology",
+   "#oddlight"
+  ],
+  "pinned_comment": "Source: NASA Earth Observatory, 'A Lake Born out of an Earthquake' (Dec 22, 2023). Photos: M.L. Fuller/USGS via Popular Science Monthly (1906), U.S. National Archives aerial photographs, and Mason Brock (public domain). AI narration."
+ },
+ "ai_disclosure": "AI narration voice (Kokoro). Public-domain photographs, depth-animated: not original footage.",
+ "image_credits": [
+  "M.L. Fuller, USGS",
+  "Mason Brock (Masebrock), released into the public domain",
+  "U.S. National Archives (NARA), aerial photograph"
+ ],
+ "sources": [
+  {
+   "citation": "NASA Earth Observatory, 'A Lake Born out of an Earthquake', Image of the Day, December 22, 2023",
+   "url": "https://science.nasa.gov/earth/earth-observatory/a-lake-born-out-of-an-earthquake-152214/"
+  }
+ ],
+ "claims": [
+  {
+   "text": "Lore has it that the shaking made the Mississippi flow in reverse for a time.",
+   "sources": [
+    "nasa_eo"
+   ]
+  },
+  {
+   "text": "Between December 1811 and February 1812, three earthquakes with magnitudes greater than 7 occurred in the New Madrid seismic zone.",
+   "sources": [
+    "nasa_eo"
+   ]
+  },
+  {
+   "text": "Eyewitnesses near the epicenter described trees being uprooted and the ground rising, falling and cracking open; people in Boston, Detroit and New Orleans reportedly felt the shaking.",
+   "sources": [
+    "nasa_eo"
+   ]
+  },
+  {
+   "text": "The February 7, 1812 quake permanently dammed the Reelfoot River and directed water to fill a low-lying area, forming Reelfoot Lake (Tennessee).",
+   "sources": [
+    "nasa_eo"
+   ]
+  },
+  {
+   "text": "More than two centuries later, Reelfoot Lake remains a persistent feature on the Tennessee landscape.",
+   "sources": [
+    "nasa_eo"
+   ]
+  },
+  {
+   "text": "The February 7, 1812 quake temporarily rerouted the Mississippi River.",
+   "sources": [
+    "nasa_eo"
+   ]
+  },
+  {
+   "text": "The reported reverse flow may have been an illusion from earthquake-generated water waves traveling upriver.",
+   "sources": [
+    "nasa_eo"
+   ]
+  }
+ ]
+}
