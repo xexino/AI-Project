@@ -11,7 +11,17 @@ True things that feel impossible, documented by USGS/NASA/NOAA/NPS/USFS/Smithson
 - [ ] Synchronous fireflies of Great Smoky Mountains (NPS)
 - [x] Voyager 1, one light-day from Earth (NASA/JPL) -> f006
 - [x] Mammoth Cave, the longest known cave system (NPS) -> f009
-- [ ] Old Faithful and the supervolcano underneath Yellowstone (USGS/NPS)
+- [x] Old Faithful, Yellowstone (NPS) -> f010
 - [x] General Sherman, largest tree by volume (NPS) -> f007
 - [x] Kīlauea's 2018 eruption added new land to Hawaiʻi (USGS) -> f008
-- [ ] Hawaiʻi creeps toward Japan on the Pacific Plate (USGS)
+- [x] Hawaiian hotspot: every island born in the same spot (USGS) -> f011
+- [ ] Grand Prismatic Spring's rainbow is made by microbes (NPS)
+- [ ] Devils Tower's giant rock columns (NPS/USGS)
+- [ ] Crater Lake, the deepest lake in the US, filled only by rain and snow (NPS)
+- [ ] Carlsbad Caverns' nightly bat flight (NPS)
+- [ ] Petrified Forest: logs turned to stone (NPS)
+- [ ] White Sands: the world's largest gypsum dunefield (NPS)
+- [ ] Death Valley's 134 F record (NPS/NOAA)
+- [ ] Apollo 15: a hammer and a feather fall at the same speed on the Moon (NASA)
+- [ ] The ISS circles Earth about 16 times a day (NASA)
+- [ ] Monarch butterflies migrate thousands of miles (USFS)
