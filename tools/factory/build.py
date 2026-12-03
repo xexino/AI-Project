@@ -106,7 +106,7 @@ def split_shot(text: str, pop: dict | None) -> list[str]:
 # kinetic look: (move, amount, dir) for the first and second part of each shot; transitions between shots
 K_MOVES = [(("punch", 0.17, 1), ("drift", 0.10, -1)), (("pullback", 0.14, 1), ("punch", 0.15, -1)),
            (("drift", 0.12, 1), ("push", 0.12, 1)), (("punch", 0.18, -1), ("arc", 0.09, 1))]
-K_TRANSITIONS = [("zoomin", 0.30), ("slideleft", 0.24), ("fadewhite", 0.20), ("slideup", 0.24), ("circleopen", 0.28), ("smoothleft", 0.26)]
+K_TRANSITIONS = [("zoomin", 0.30), ("wipeleft", 0.24), ("fadewhite", 0.20), ("slideup", 0.24), ("circleopen", 0.28), ("smoothup", 0.26)]
 
 
 def image_url(img: dict, width: int = 1920) -> str:
