@@ -1,0 +1,217 @@
+{
+ "id": "f009-mammoth-cave",
+ "series": "STILL HERE",
+ "title": "Four Hundred Miles Under Kentucky",
+ "style": "kinetic",
+ "topic": "Mammoth Cave, Kentucky: the world's longest known cave system, carved from 330-million-year-old limestone",
+ "mood": "dark",
+ "voice": "bm_george",
+ "lang": "en-gb",
+ "move_offset": 5,
+ "cover": {
+  "scene": "s01",
+  "lines": [
+   "400 miles",
+   "under Kentucky"
+  ]
+ },
+ "packaging": {
+  "first_frame_text": "The longest known cave on Earth is under these woods",
+  "caption": "Mammoth Cave National Park, Kentucky: more than 400 miles of mapped passages, the world's longest known cave system. NPS figures; NPS photographs, depth-animated. AI narration.",
+  "hashtags": [
+   "#mammothcave",
+   "#cave",
+   "#kentucky",
+   "#nationalpark",
+   "#oddlight"
+  ],
+  "pinned_comment": "Sources: National Park Service, Mammoth Cave NP (park home page; 'Rocks of Mammoth Cave'; 'Fish'). Photos: NPS Digital Image Archives, public domain. AI narration."
+ },
+ "shots": [
+  {
+   "text": "Under these quiet Kentucky woods is the longest known cave system on Earth.",
+   "claims": [
+    "c_longest"
+   ],
+   "image": {
+    "commons": "Mammoth Cave National Park BACKCOUN.jpg",
+    "license": "Public domain",
+    "credit": "National Park Service Digital Image Archives",
+    "page": "https://commons.wikimedia.org/wiki/File:Mammoth_Cave_National_Park_BACKCOUN.jpg"
+   }
+  },
+  {
+   "text": "Mammoth Cave. Its passages stretch for more than four hundred miles.",
+   "claims": [
+    "c_400"
+   ],
+   "pop": {
+    "text": "400+ MILES",
+    "sub": "OF PASSAGES",
+    "says": "more than four hundred miles."
+   },
+   "image": {
+    "commons": "Mammoth Cave National Park HISTORIC.jpg",
+    "license": "Public domain",
+    "credit": "National Park Service Digital Image Archives",
+    "page": "https://commons.wikimedia.org/wiki/File:Mammoth_Cave_National_Park_HISTORIC.jpg"
+   }
+  },
+  {
+   "text": "Guides have been leading people inside for more than two hundred years.",
+   "claims": [
+    "c_tours"
+   ],
+   "image": {
+    "commons": "Mammoth Cave National Park TOURATEN.jpg",
+    "license": "Public domain",
+    "credit": "National Park Service Digital Image Archives",
+    "page": "https://commons.wikimedia.org/wiki/File:Mammoth_Cave_National_Park_TOURATEN.jpg"
+   }
+  },
+  {
+   "text": "The rock is limestone. It formed about three hundred and thirty million years ago, when a warm, shallow sea covered this land.",
+   "claims": [
+    "c_limestone"
+   ],
+   "pop": {
+    "text": "330 MILLION",
+    "sub": "YEARS OLD",
+    "says": "three hundred and thirty million years ago,"
+   },
+   "image": {
+    "commons": "Mammoth Cave National Park WATERFAL.jpg",
+    "license": "Public domain",
+    "credit": "National Park Service Digital Image Archives",
+    "page": "https://commons.wikimedia.org/wiki/File:Mammoth_Cave_National_Park_WATERFAL.jpg"
+   }
+  },
+  {
+   "text": "Acidic groundwater slowly dissolved it, carving passage after passage.",
+   "claims": [
+    "c_acid"
+   ],
+   "image": {
+    "commons": "Mammoth Cave National Park CAVECRAW.jpg",
+    "license": "Public domain",
+    "credit": "National Park Service Digital Image Archives",
+    "page": "https://commons.wikimedia.org/wiki/File:Mammoth_Cave_National_Park_CAVECRAW.jpg"
+   }
+  },
+  {
+   "text": "Above, a layer of shale works like a roof. It keeps much of the cave dry.",
+   "claims": [
+    "c_shale"
+   ],
+   "image": {
+    "commons": "Mammoth Cave National Park TRAILGRO.jpg",
+    "license": "Public domain",
+    "credit": "National Park Service Digital Image Archives",
+    "page": "https://commons.wikimedia.org/wiki/File:Mammoth_Cave_National_Park_TRAILGRO.jpg"
+   }
+  },
+  {
+   "text": "Deep inside, in the underground rivers, live blind, eyeless fish. They spend their whole lives in the dark.",
+   "claims": [
+    "c_fish"
+   ],
+   "image": {
+    "commons": "Mammoth Cave National Park EYELESSF.jpg",
+    "license": "Public domain",
+    "credit": "National Park Service Digital Image Archives",
+    "page": "https://commons.wikimedia.org/wiki/File:Mammoth_Cave_National_Park_EYELESSF.jpg"
+   }
+  },
+  {
+   "text": "So the next time you walk these quiet Kentucky woods, remember: the longest known cave on Earth is right under your feet.",
+   "claims": [
+    "c_longest"
+   ],
+   "tail": 1.2,
+   "image": {
+    "commons": "Mammoth Cave National Park PARKRANG.jpg",
+    "license": "Public domain",
+    "credit": "National Park Service Digital Image Archives",
+    "page": "https://commons.wikimedia.org/wiki/File:Mammoth_Cave_National_Park_PARKRANG.jpg"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "nps_home",
+   "citation": "National Park Service, Mammoth Cave National Park (park home page)",
+   "url": "https://www.nps.gov/maca/index.htm",
+   "accessed": "2026-12-03"
+  },
+  {
+   "id": "nps_rocks",
+   "citation": "National Park Service, Mammoth Cave NP, 'Rocks of Mammoth Cave'",
+   "url": "https://www.nps.gov/maca/learn/nature/rocks-of-mammoth-cave.htm",
+   "accessed": "2026-12-03"
+  },
+  {
+   "id": "nps_fish",
+   "citation": "National Park Service, Mammoth Cave NP, 'Fish'",
+   "url": "https://www.nps.gov/maca/learn/nature/fish.htm",
+   "accessed": "2026-12-03"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c_longest",
+   "text": "Mammoth Cave is the world's longest known cave system.",
+   "sources": [
+    "nps_home"
+   ],
+   "note": "NPS home page"
+  },
+  {
+   "id": "c_400",
+   "text": "The network of cave passages in the Mammoth Cave system stretches over 400 miles.",
+   "sources": [
+    "nps_home"
+   ],
+   "note": "NPS home page"
+  },
+  {
+   "id": "c_tours",
+   "text": "Over two hundred years of guided tours.",
+   "sources": [
+    "nps_home"
+   ],
+   "note": "NPS home page photo caption"
+  },
+  {
+   "id": "c_limestone",
+   "text": "Mammoth Cave's limestone formed about 330 million years ago when a warm, shallow ocean covered much of the southern US, including parts of Kentucky.",
+   "sources": [
+    "nps_rocks"
+   ],
+   "note": "NPS rocks page"
+  },
+  {
+   "id": "c_acid",
+   "text": "Limestone allows cave passages to form because it can be dissolved by acidic groundwater.",
+   "sources": [
+    "nps_rocks"
+   ],
+   "note": "NPS rocks page"
+  },
+  {
+   "id": "c_shale",
+   "text": "A shale caprock acts as a roof that protects the limestone and cave below from leaks; one reason much of Mammoth Cave is dry.",
+   "sources": [
+    "nps_rocks"
+   ],
+   "note": "NPS rocks page"
+  },
+  {
+   "id": "c_fish",
+   "text": "The park's underground rivers are home to two species of rare eyeless cave fish, troglobites that spend their entire life cycles in the cave.",
+   "sources": [
+    "nps_fish"
+   ],
+   "note": "NPS fish page"
+  }
+ ]
+}

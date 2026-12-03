@@ -10,8 +10,8 @@ True things that feel impossible, documented by USGS/NASA/NOAA/NPS/USFS/Smithson
 - [ ] Great Basin bristlecone pines nearly 5,000 years old (USFS/NPS)
 - [ ] Synchronous fireflies of Great Smoky Mountains (NPS)
 - [x] Voyager 1, one light-day from Earth (NASA/JPL) -> f006
-- [ ] Mammoth Cave, the longest known cave system (NPS)
+- [x] Mammoth Cave, the longest known cave system (NPS) -> f009
 - [ ] Old Faithful and the supervolcano underneath Yellowstone (USGS/NPS)
 - [x] General Sherman, largest tree by volume (NPS) -> f007
-- [ ] Kīlauea's 2018 eruption added new land to Hawaiʻi (USGS)
+- [x] Kīlauea's 2018 eruption added new land to Hawaiʻi (USGS) -> f008
 - [ ] Hawaiʻi creeps toward Japan on the Pacific Plate (USGS)
