@@ -49,10 +49,10 @@ On the owner's instruction (2026-12-02), finished MP4s are public on the [`video
 Videos are never committed to the code branches.
 
 ## The factory (autonomous)
-- A scheduled council run fires three times a day (02:17, 10:17 and 19:17 UTC). Each run:
+- A scheduled council run fires five times a day (01:23, 06:23, 11:23, 19:23 and 23:23 UTC) into one long-lived worker session that has push access to this repo. Each run:
   - checks the last renders and fixes failures;
-  - refills `factory/QUEUE.md` (trend researcher);
-  - writes 4 cited specs (content creator), reviewed by the reality checker;
+  - refills `factory/QUEUE.md` when it runs low;
+  - writes 2 cited specs, reviewed by one reality-checker pass (kept lean to stay inside usage limits);
   - pushes them to `claude/tender-dirac-duack6`.
 - The [`factory` workflow](../.github/workflows/factory.yml) renders them on free GitHub runners and commits the QC-passed MP4s to `videos/factory/`.
 - Nothing is posted to any platform; the owner posts by hand.
