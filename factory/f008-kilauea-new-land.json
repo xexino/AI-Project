@@ -1,0 +1,75 @@
+{
+ "id": "f008-kilauea-new-land",
+ "title": "The Island That Grew",
+ "series": "STILL HERE",
+ "duration_s": 50.2,
+ "qc": "25/25",
+ "packaging": {
+  "first_frame_text": "In 2018, Hawaii got bigger",
+  "caption": "May-August 2018: Kilauea's eruption covered 13.7 square miles with lava and added 875 acres of new land, while the summit crater sank to about 1,600 ft deep. NPS figures; USGS photographs, depth-animated. AI narration.",
+  "hashtags": [
+   "#kilauea",
+   "#hawaii",
+   "#volcano",
+   "#geology",
+   "#oddlight"
+  ],
+  "pinned_comment": "Source: National Park Service, Hawaii Volcanoes NP, '2018 Eruption and Summit Collapse'. Photos: USGS and NPS, public domain. AI narration."
+ },
+ "ai_disclosure": "AI narration voice (Kokoro). Public-domain photographs, depth-animated: not original footage.",
+ "image_credits": [
+  "Hawaii Volcanoes NPS",
+  "USGS, via Hawaii Volcanoes NPS",
+  "United States Geological Survey"
+ ],
+ "sources": [
+  {
+   "citation": "National Park Service, Hawaii Volcanoes National Park, '2018 Eruption and Summit Collapse'",
+   "url": "https://www.nps.gov/havo/learn/nature/2018-eruption.htm"
+  }
+ ],
+ "claims": [
+  {
+   "text": "The 2018 Lower East Rift Zone flows added 875 acres of new land to the island of Hawaii.",
+   "sources": [
+    "nps_2018"
+   ]
+  },
+  {
+   "text": "On May 3, 2018 the first fissure of the eruption opened in a residential subdivision, Leilani Estates.",
+   "sources": [
+    "nps_2018"
+   ]
+  },
+  {
+   "text": "Over the next two months lava covered 13.7 square miles of land, several dozens of feet deep in places.",
+   "sources": [
+    "nps_2018"
+   ]
+  },
+  {
+   "text": "The flows destroyed 700 homes and displaced over 2,000 people.",
+   "sources": [
+    "nps_2018"
+   ]
+  },
+  {
+   "text": "Every 28 hours on average the ground within the summit caldera sank; from May through August over 60,000 earthquakes shook the area.",
+   "sources": [
+    "nps_2018"
+   ]
+  },
+  {
+   "text": "Halemaumau crater grew from 280 ft (85 m) deep to about 1,600 ft (488 m) deep.",
+   "sources": [
+    "nps_2018"
+   ]
+  },
+  {
+   "text": "By September 2018 the eruption had concluded.",
+   "sources": [
+    "nps_2018"
+   ]
+  }
+ ]
+}
