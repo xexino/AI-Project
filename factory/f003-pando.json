@@ -1,0 +1,93 @@
+{
+ "id": "f003-pando",
+ "title": "The Forest That Is One Tree",
+ "series": "STILL HERE",
+ "duration_s": 51.6,
+ "qc": "25/25",
+ "packaging": {
+  "first_frame_text": "This whole forest may be one living thing",
+  "caption": "Pando, Fishlake National Forest, Utah: over 40,000 aspen trunks, one root system, one individual. And it is struggling to regrow. US Forest Service and CC0 photographs, depth-animated.",
+  "hashtags": [
+   "#pando",
+   "#aspen",
+   "#nature",
+   "#science",
+   "#oddlight"
+  ],
+  "pinned_comment": "Sources: USDA Forest Service, Fishlake National Forest, 'Pando'; Utah State University Western Aspen Alliance, 'Pando FAQ'. Photos: US Forest Service (public domain) and Mx. Granger (CC0). AI narration."
+ },
+ "ai_disclosure": "AI narration voice (Kokoro). Public-domain photographs, depth-animated: not original footage.",
+ "image_credits": [
+  "John Zapell, U.S. Forest Service (Intermountain Region)",
+  "Mx. Granger"
+ ],
+ "sources": [
+  {
+   "citation": "USDA Forest Service, Fishlake National Forest, 'Pando'",
+   "url": "https://www.fs.usda.gov/r04/fishlake/recreation/explore-forest/pando"
+  },
+  {
+   "citation": "Utah State University, Western Aspen Alliance, 'Pando: Frequently Asked Questions'",
+   "url": "https://qanr.usu.edu/western-aspen-alliance/pando/faq"
+  }
+ ],
+ "claims": [
+  {
+   "text": "Pando, a stand of thousands of aspen trunks, is a single clone (one organism).",
+   "sources": [
+    "usfs_pando"
+   ]
+  },
+  {
+   "text": "Pando is a quaking aspen clone on the Fishlake National Forest, about 1 mile southwest of Fish Lake, Utah.",
+   "sources": [
+    "usfs_pando",
+    "usu_faq"
+   ]
+  },
+  {
+   "text": "Pando is a Latin word meaning 'I spread'.",
+   "sources": [
+    "usfs_pando"
+   ]
+  },
+  {
+   "text": "Pando originated from a single seed and spreads by sending up new shoots from its expanding root system.",
+   "sources": [
+    "usfs_pando"
+   ]
+  },
+  {
+   "text": "Pando consists of over 40,000 individual trees; first recognized in the 1970s and more recently proven by geneticists.",
+   "sources": [
+    "usfs_pando"
+   ]
+  },
+  {
+   "text": "Pando covers about 106 acres (43 ha) and weighs an estimated 13 million lb (5.8 million kg).",
+   "sources": [
+    "usu_faq",
+    "usfs_pando"
+   ]
+  },
+  {
+   "text": "The Forest Service says Pando is believed to be the largest organism ever found.",
+   "sources": [
+    "usfs_pando"
+   ]
+  },
+  {
+   "text": "Many individual stems have died and few young stems replace them; browsing by elk, deer and cattle is probably the main problem.",
+   "sources": [
+    "usu_faq",
+    "usfs_pando"
+   ]
+  },
+  {
+   "text": "The US Forest Service erects and maintains fences around much of the clone to keep young stems from being browsed.",
+   "sources": [
+    "usu_faq"
+   ]
+  }
+ ]
+}
