@@ -49,6 +49,11 @@
     "license": "Public domain",
     "credit": "M.L. Fuller, USGS",
     "page": "https://commons.wikimedia.org/wiki/File:PSM_V69_D087_Cypress_growth_in_reelfoot_lake_tenn_after_new_madrid_earthquake.png"
+   },
+   "pop": {
+    "text": "3 QUAKES",
+    "sub": "ALL ABOVE MAGNITUDE 7",
+    "says": "three earthquakes stronger than magnitude seven"
    }
   },
   {
@@ -85,6 +90,11 @@
     "license": "Public domain",
     "credit": "U.S. National Archives (NARA), aerial photograph",
     "page": "https://commons.wikimedia.org/wiki/File:Tennessee_-_Reelfoot_Lake_-_NARA_-_68148986.jpg"
+   },
+   "pop": {
+    "text": "200+ YEARS",
+    "sub": "STILL THERE",
+    "says": "More than two centuries later,"
    }
   },
   {
@@ -180,5 +190,6 @@
    ],
    "note": "NASA EO"
   }
- ]
+ ],
+ "style": "kinetic"
 }

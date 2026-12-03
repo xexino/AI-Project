@@ -37,6 +37,11 @@
     "license": "Public domain",
     "credit": "NASA/Bill Anders",
     "page": "https://commons.wikimedia.org/wiki/File:NASA_Earthrise_AS08-14-2383_Apollo_8_1968-12-24.jpg"
+   },
+   "pop": {
+    "text": "3.8 CM",
+    "sub": "EVERY YEAR",
+    "says": "about three point eight centimetres every year."
    }
   },
   {
@@ -97,6 +102,11 @@
     "license": "Public domain",
     "credit": "Dave Scott, NASA",
     "page": "https://commons.wikimedia.org/wiki/File:ALSEP_AS15-85-11468.jpg"
+   },
+   "pop": {
+    "text": "4 MILES WIDE",
+    "sub": "WHEN IT HITS THE MOON",
+    "says": "about four miles wide."
    }
   },
   {
@@ -209,5 +219,6 @@
    ],
    "note": "NASA: 'Now that we've been collecting data for 50 years'"
   }
- ]
+ ],
+ "style": "kinetic"
 }

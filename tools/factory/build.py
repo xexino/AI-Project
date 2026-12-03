@@ -54,10 +54,59 @@ def lint(spec: dict) -> list[str]:
                 errs.append(f"shot {i+1}: unknown claim {c}")
         if not sh.get("text", "").strip():
             errs.append(f"shot {i+1}: empty text")
+        pop = sh.get("pop")
+        if pop:
+            if not pop.get("text") or len(pop["text"]) > 14:
+                errs.append(f"shot {i+1}: pop.text needs 1-14 characters")
+            if pop.get("sub") and len(pop["sub"]) > 26:
+                errs.append(f"shot {i+1}: pop.sub max 26 characters")
+            if not pop.get("says") or find_phrase(sh["text"], pop["says"]) is None:
+                errs.append(f"shot {i+1}: pop.says must be a phrase of the shot's text")
+    if spec.get("style", "kinetic") not in ("kinetic", "documentary"):
+        errs.append("style must be 'kinetic' or 'documentary'")
     words = sum(len(s["text"].split()) for s in spec["shots"])
     if not 60 <= words <= 330:
         errs.append(f"narration is {words} words (60-330)")
     return errs
+
+
+def _norm(w: str) -> str:
+    return re.sub(r"[^a-z0-9'-]", "", w.lower())
+
+
+def find_phrase(text: str, phrase: str) -> int | None:
+    """Index of the first word of `phrase` inside `text` (punctuation/case-insensitive), or None."""
+    tw, pw = [_norm(w) for w in text.split()], [_norm(w) for w in phrase.split()]
+    for i in range(len(tw) - len(pw) + 1):
+        if tw[i:i + len(pw)] == pw:
+            return i
+    return None
+
+
+def split_shot(text: str, pop: dict | None) -> list[str]:
+    """Kinetic pacing: cut a shot into 1-2 parts (a new framing every ~2-3 s). A pop phrase starts its own part (so its
+    slam, sound hit and shake land on a cut); otherwise split at the clause break nearest the middle."""
+    words = text.split()
+    if pop:
+        k = find_phrase(text, pop["says"])
+        if k and 3 <= k <= len(words) - 2:
+            return [" ".join(words[:k]), " ".join(words[k:])]
+        if k:
+            return [text]
+    if len(words) < 9:
+        return [text]
+    mid = len(words) / 2
+    breaks = [i + 1 for i, w in enumerate(words[:-3]) if i >= 3 and w[-1] in ",.;:?!"]
+    k = min(breaks, key=lambda b: abs(b - mid)) if breaks else None
+    if k is None or abs(k - mid) > len(words) * 0.3:
+        k = round(mid)
+    return [" ".join(words[:k]), " ".join(words[k:])]
+
+
+# kinetic look: (move, amount, dir) for the first and second part of each shot; transitions between shots
+K_MOVES = [(("punch", 0.17, 1), ("drift", 0.10, -1)), (("pullback", 0.14, 1), ("punch", 0.15, -1)),
+           (("drift", 0.12, 1), ("push", 0.12, 1)), (("punch", 0.18, -1), ("arc", 0.09, 1))]
+K_TRANSITIONS = [("zoomin", 0.30), ("slideleft", 0.24), ("fadewhite", 0.20), ("slideup", 0.24), ("circleopen", 0.28), ("smoothleft", 0.26)]
 
 
 def image_url(img: dict, width: int = 1920) -> str:
@@ -98,17 +147,59 @@ def build(spec: dict, do_fetch: bool, depth_py: str | None) -> Path:
         subprocess.run([depth_py, str(ROOT / "tools/stills/depth.py")] + [str(f) for f in imgs], check=True)
     sys.path.insert(0, str(ROOT / "tools" / "stills"))
     from depth import depth_path  # noqa: E402
-    scenes, speed = [], spec.get("speed", 0.96)
+    kinetic = spec.get("style", "kinetic") == "kinetic"
+    scenes, speed = [], spec.get("speed", 1.04 if kinetic else 0.96)
+    overlays, cues = list(spec.get("overlays", [])), []
     for i, sh in enumerate(spec["shots"]):
-        mv, dr, hh = MOVES[(i + spec.get("move_offset", 0)) % len(MOVES)]
-        cam = sh.get("camera") or {"move": mv, "amount": 0.028 if mv == "push" else 0.03, "dir": dr, "handheld": hh}
         dep = depth_path(imgs[i]).name if imgs[i].exists() else f"s{i+1:02d}.depth.png"
-        scenes.append({"id": f"s{i+1:02d}", "beat": "DOC", "text": sh["text"], "lead": 0.6 if i == 0 else 0.35, "tail": sh.get("tail", 0.7),
-                       "transition_out": {"type": "fade", "d": 0.0417}, "module": "scenes/still.js",
-                       "params": {"image": f"stills/{imgs[i].name}", "depth": f"stills/{dep}", "crop_x": sh.get("crop_x", 0.5),
-                                  "relief": sh.get("relief", 0.1), "camera": cam, "focus": {"depth": sh.get("focus", 0.55)},
-                                  "seed": 11 + 7 * i, "subframes": 2},
-                       "claims": sh.get("claims", [])})
+        base = {"module": "scenes/still.js", "claims": sh.get("claims", [])}
+        if not kinetic:
+            mv, dr, hh = MOVES[(i + spec.get("move_offset", 0)) % len(MOVES)]
+            cam = sh.get("camera") or {"move": mv, "amount": 0.028 if mv == "push" else 0.03, "dir": dr, "handheld": hh}
+            scenes.append({**base, "id": f"s{i+1:02d}", "beat": "DOC", "text": sh["text"], "lead": 0.6 if i == 0 else 0.35, "tail": sh.get("tail", 0.7),
+                           "transition_out": {"type": "fade", "d": 0.0417},
+                           "params": {"image": f"stills/{imgs[i].name}", "depth": f"stills/{dep}", "crop_x": sh.get("crop_x", 0.5),
+                                      "relief": sh.get("relief", 0.1), "camera": cam, "focus": {"depth": sh.get("focus", 0.55)},
+                                      "seed": 11 + 7 * i, "subframes": 2}})
+            continue
+        pop = sh.get("pop")
+        parts = split_shot(sh["text"], pop)
+        moves = K_MOVES[(i + spec.get("move_offset", 0)) % len(K_MOVES)]
+        last_shot = i == len(spec["shots"]) - 1
+        for j, txt in enumerate(parts):
+            sid = f"s{i+1:02d}" + ("" if j == 0 else "b")
+            mv, amt, dr = moves[j % 2]
+            cx = min(0.8, max(0.2, sh.get("crop_x", 0.5) + (0 if j == 0 else (0.14 if dr > 0 else -0.14))))
+            cam = {"move": mv, "amount": amt, "dir": dr, "handheld": 1}
+            lead = 0.3 if (i == 0 and j == 0) else (0.12 if j == 0 else 0.06)
+            tail = (sh.get("tail", 1.0) if last_shot else 0.32) if j == len(parts) - 1 else 0.1
+            if pop and find_phrase(txt, pop["says"]) == 0:          # the pop lands on this cut: slam + hit + shake
+                cam = {"move": "punch", "amount": 0.2, "dir": dr, "handheld": 1, "snap": 0.22,
+                       "shake": [{"at": lead + 0.02, "amp": 18, "d": 0.5}]}
+                overlays.append({"type": "big", "text": pop["text"], **({"sub": pop["sub"]} if pop.get("sub") else {}), "slam": True,
+                                 "at": {"scene_start": sid, "offset": lead}, "until": {"scene_start": sid, "offset": lead + 2.2},
+                                 "voices": {"scene": sid, "text": pop["says"]}})
+                cues += [{"preset": "boom", "at": {"scene_start": sid, "offset": lead}, "level": 0.8},
+                         {"preset": "crack", "at": {"scene_start": sid, "offset": lead}, "level": 0.55}]
+            if j == 0 and i > 0:                                    # a short whoosh into every new photo
+                tr_d = K_TRANSITIONS[(i - 1 + spec.get("move_offset", 0)) % len(K_TRANSITIONS)][1]
+                cues.append({"preset": "whoosh", "at": {"scene_start": sid, "offset": -tr_d}, "d": 0.55, "fi": 0.3, "st": 0.3, "fo": 0.25, "level": 0.9})
+            if j < len(parts) - 1:
+                tr = {"type": "fade", "d": 0.0417}                  # hard cut inside a shot
+            elif last_shot:
+                tr = {"type": "fade", "d": 0.0417}
+            else:
+                kind, tdur = K_TRANSITIONS[(i + spec.get("move_offset", 0)) % len(K_TRANSITIONS)]
+                tr = {"type": kind, "d": tdur}
+            scenes.append({**base, "id": sid, "beat": "DOC", "text": txt, "lead": lead, "tail": tail, "transition_out": tr,
+                           "params": {"image": f"stills/{imgs[i].name}", "depth": f"stills/{dep}", "crop_x": cx,
+                                      "relief": sh.get("relief", 0.13), "camera": cam, "focus": {"depth": sh.get("focus", 0.55)},
+                                      "seed": 11 + 7 * i + 3 * j, "subframes": 2}})
+    if kinetic:
+        hook = (spec.get("packaging") or {}).get("first_frame_text")
+        if hook:
+            first = scenes[0]["id"]
+            overlays.append({"type": "hook", "text": hook.upper(), "at": {"t": 0.0}, "until": {"scene_start": scenes[1]["id"], "offset": -0.05}})
     credits = sorted({sh["image"]["credit"] for sh in spec["shots"]})
     footer = ["Photographs: " + "; ".join(credits) + " (public domain)", "Depth-animated stills · not original footage · AI narration"]
     scenes.append({"id": "end", "beat": "END", "text": "", "lead": 0, "tail": 1.6, "transition_out": None,
@@ -123,17 +214,21 @@ def build(spec: dict, do_fetch: bool, depth_py: str | None) -> Path:
                    "target_duration_s": [round(max(15, est * 0.7)), round(min(178, est * 1.4))]},
         "narration": {"provider": "kokoro", "voice": spec.get("voice", "bm_george"), "lang": spec.get("lang", "en-gb"),
                       "speed": speed, "aligner": "whisper", "pronunciations": spec.get("pronunciations", {})},
-        "visual": {"renderer": "threejs", "style": "stills-2.5D v1 (factory): public-domain photographs, depth-displaced, LOOK_V1",
-                   "grade": {"grain": 0, "vignette": "PI/12", "contrast": 1.0, "saturation": 1.0, "bloom": 0.0}},
-        "editorial_rules": {"phrase_once": True, "one_hero_per_beat": False},
-        "captions": {"style": "plain"},
-        "brand": {"caption_style": {"size": 56, "margin_v": 420, "box_alpha": 0.0, "outline": 3, "shadow": 2}},
-        "overlays": spec.get("overlays", []),
-        "sound": {"bed": {"preset": "drone_bed", "level": 0.55}, "pad": None, "seed": 7, "loudness": "two_pass", "cues": [],
-                  "true_peak_target": -2.2},
-        "music": {"provider": "synth", "master_db": -26, "end_fade_s": 2.0, "hits": [], "sections": [
-            {"from": {"t": 0.0}, "chords": [[chords[0][0]]], "chord_s": 8, "level": 0.0, "brightness": 0.1},
-            {"from": {"scene_start": "s02"}, "chords": chords, "chord_s": 6.0, "level": 0.32, "brightness": 0.12}]},
+        "visual": {"renderer": "threejs", "style": ("stills-2.5D kinetic (factory): fast cuts, punch-ins, pop captions" if kinetic else
+                                                    "stills-2.5D v1 (factory): public-domain photographs, depth-displaced, LOOK_V1"),
+                   "grade": ({"grain": 0, "vignette": "PI/7", "contrast": 1.07, "saturation": 1.14, "bloom": 0.0} if kinetic else
+                             {"grain": 0, "vignette": "PI/12", "contrast": 1.0, "saturation": 1.0, "bloom": 0.0})},
+        "editorial_rules": {"phrase_once": not kinetic, "one_hero_per_beat": False},
+        "captions": {"style": "kinetic" if kinetic else "plain"},
+        "brand": {"caption_style": ({"size": 132, "margin_v": 600, "box_alpha": 0.0, "outline": 7, "shadow": 3} if kinetic else
+                                    {"size": 56, "margin_v": 420, "box_alpha": 0.0, "outline": 3, "shadow": 2})},
+        "overlays": overlays,
+        "sound": {"bed": {"preset": "drone_bed", "level": 0.35 if kinetic else 0.55}, "pad": None, "seed": 7, "loudness": "two_pass",
+                  "cues": cues, "true_peak_target": -2.2},
+        "music": {"provider": "synth", "master_db": -26, "end_fade_s": 2.0, "hits": [], "sections": (
+            [{"from": {"t": 0.0}, "chords": chords, "chord_s": 3.0, "level": 0.42, "brightness": 0.35}] if kinetic else
+            [{"from": {"t": 0.0}, "chords": [[chords[0][0]]], "chord_s": 8, "level": 0.0, "brightness": 0.1},
+             {"from": {"scene_start": "s02"}, "chords": chords, "chord_s": 6.0, "level": 0.32, "brightness": 0.12}])},
         "sources": spec["sources"],
         "claims": [{**c, "status": "verified"} for c in spec["claims"]],
         "cover": {"scene": spec.get("cover", {}).get("scene", "s01"), "frame": 24, "lines": spec.get("cover", {}).get("lines", [spec["title"]]),

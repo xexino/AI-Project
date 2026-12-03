@@ -1,7 +1,9 @@
 // ODDLIGHT "stills-2.5D v1": a photograph displaced by its monocular depth map, filmed by a real perspective camera,
 // then one shared filmic look pass. Scene modules call buildStill(params) and get the usual {renderer, render(t)}.
 // params: { image, depth, crop_x (0..1 framing centre of the 9:16 slice), relief (depth scale),
-//           camera: { move: 'push'|'drift'|'arc'|'locked', amount, dir: 1|-1, handheld: 0..1 },
+//           camera: { move: 'push'|'drift'|'arc'|'locked'|'punch'|'pullback', amount, dir: 1|-1, handheld: 0..1,
+//                     shake: [{ at: s, amp: px, d: s }] (decaying impact shakes) },
+//           'punch' snaps in over the first ~0.3 s (ease-out) then keeps creeping; 'pullback' starts tight and eases out.
 //           focus: { depth: 0..1, rack_to?: 0..1, rack_at?: s }, seed, subframes: 1|2, look: LOOK overrides }
 import * as THREE from 'three';
 
@@ -10,6 +12,7 @@ export const LOOK_V1 = {                     // shared grade; numbers recorded i
   grain: 0.018, vignette: 0.08, ca_px: 0.6, barrel: 0.005, exposure: 1.0, gate_weave_px: 0.15, fstop_blur_px: 9,
 };
 
+const easeOut = (x) => { x = Math.min(1, Math.max(0, x)); return 1 - Math.pow(1 - x, 4); };
 const cubic = (x) => { x = Math.min(1, Math.max(0, x)); return x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };
 // band-limited 1D value noise (smooth, aperiodic): sum of octaves between ~0.1 and ~0.8 Hz
 function noise1(t, seed) {
@@ -55,6 +58,13 @@ export async function buildStill({ dur, params }) {
     if (cam.move === 'push') z = dist * (1 - a * k);
     if (cam.move === 'drift') x = dir * a * Wd * 0.25 * (k - 0.5) * 2 * (fa / ia);
     if (cam.move === 'arc') { x = dir * a * 0.6 * (k - 0.5) * 2; yaw = -x * 0.35; }
+    if (cam.move === 'punch') { const snap = easeOut(t / (cam.snap ?? 0.3)), creep = t / dur; z = dist * (1 - a * (0.7 * snap + 0.3 * creep)); x = dir * a * Wd * 0.04 * creep; }
+    if (cam.move === 'pullback') z = dist * (1 - a * (1 - easeOut(t / dur)));
+    for (const sh of cam.shake || []) {             // impact shake: high-frequency, exponentially decaying, in px
+      const u = t - sh.at; if (u < 0 || u > (sh.d ?? 0.45)) continue;
+      const env = Math.exp(-u * 9) * (sh.amp ?? 14) * (H / height);
+      x += env * Math.sin(u * 71 + seed); y += env * Math.cos(u * 83 + seed * 2);
+    }
     // handheld micro-motion: 0.2-0.5 px translation, <=0.05 deg rotation (noise, not a wave); px -> world at the image plane
     const px = H / height;
     x += hh * 0.4 * px * noise1(t, seed); y += hh * 0.35 * px * noise1(t, seed + 5);

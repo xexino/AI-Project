@@ -86,6 +86,11 @@
     "license": "Public domain",
     "credit": "John Zapell, U.S. Forest Service (Intermountain Region)",
     "page": "https://commons.wikimedia.org/wiki/File:121003-FS-Fishlake-JZ-001_(45410482591).jpg"
+   },
+   "pop": {
+    "text": "40,000+",
+    "sub": "TREES. ONE ORGANISM",
+    "says": "More than forty thousand trees,"
    }
   },
   {
@@ -98,6 +103,11 @@
     "license": "Public domain",
     "credit": "John Zapell, U.S. Forest Service (Intermountain Region)",
     "page": "https://commons.wikimedia.org/wiki/File:20191007-FS-Fishlake-JZ-014_(48875691811).jpg"
+   },
+   "pop": {
+    "text": "6,000,000 KG",
+    "sub": "ESTIMATED WEIGHT",
+    "says": "nearly six million kilograms."
    }
   },
   {
@@ -228,5 +238,6 @@
    ],
    "note": "USU FAQ"
   }
- ]
+ ],
+ "style": "kinetic"
 }

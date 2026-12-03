@@ -4,47 +4,247 @@
  "title": "The Mountain That Fell Sideways",
  "topic": "The 18 May 1980 eruption of Mount St. Helens: the collapse of the north flank, the lateral blast, the lahars",
  "mood": "tense",
- "cover": {"scene": "s04", "lines": ["The mountain that", "fell sideways"]},
+ "cover": {
+  "scene": "s04",
+  "lines": [
+   "The mountain that",
+   "fell sideways"
+  ]
+ },
  "packaging": {
   "first_frame_text": "A mountain lost its whole side",
   "caption": "May 18, 1980: Mount St. Helens didn't erupt upward first. It fell sideways. USGS photographs, depth-animated.",
-  "hashtags": ["#mountsthelens", "#volcano", "#geology", "#history", "#oddlight"],
+  "hashtags": [
+   "#mountsthelens",
+   "#volcano",
+   "#geology",
+   "#history",
+   "#oddlight"
+  ],
   "pinned_comment": "Sources: USGS Cascades Volcano Observatory (1980 Cataclysmic Eruption; Lateral blast; Impact and aftermath). Photos: USGS, public domain. AI narration."
  },
  "shots": [
-  {"text": "In nineteen eighty, a mountain in Washington lost its whole north side in seconds.", "claims": ["c_slide"],
-   "image": {"commons": "St Helens before 1980 eruption.jpg", "license": "Public domain", "credit": "USGS", "page": "https://commons.wikimedia.org/wiki/File:St_Helens_before_1980_eruption.jpg"}},
-  {"text": "This is Mount Saint Helens, the day before. Its north face had been swelling for weeks.", "claims": ["c_bulge"], "crop_x": 0.45,
-   "image": {"commons": "Mount St. Helens, one day before the devastating eruption.jpg", "license": "Public domain", "credit": "Harry Glicken, USGS/CVO", "page": "https://commons.wikimedia.org/wiki/File:Mount_St._Helens,_one_day_before_the_devastating_eruption.jpg"}},
-  {"text": "At eight thirty-two on the morning of May the eighteenth, an earthquake shook that bulge loose.", "claims": ["c_832"], "crop_x": 0.5,
-   "image": {"commons": "MSH80 eruption mount st helens 05-18-80.jpg", "license": "Public domain", "credit": "Austin Post, USGS", "page": "https://commons.wikimedia.org/wiki/File:MSH80_eruption_mount_st_helens_05-18-80.jpg"}},
-  {"text": "It slid away as the largest landslide in recorded history.", "claims": ["c_slide"], "crop_x": 0.55,
-   "image": {"commons": "MSH80 eruption mount st helens plume 05-18-80-edit.jpg", "license": "Public domain", "credit": "Donald A. Swanson, USGS", "page": "https://commons.wikimedia.org/wiki/File:MSH80_eruption_mount_st_helens_plume_05-18-80-edit.jpg"}},
-  {"text": "With the lid gone, the pressure inside blasted sideways, at more than four hundred and eighty kilometres an hour.", "claims": ["c_blast"], "crop_x": 0.4,
-   "image": {"commons": "MSH80 eruption mount st helens plume 05-18-80.jpg", "license": "Public domain", "credit": "Donald A. Swanson, USGS", "page": "https://commons.wikimedia.org/wiki/File:MSH80_eruption_mount_st_helens_plume_05-18-80.jpg"}},
-  {"text": "It flattened forest across more than five hundred square kilometres.", "claims": ["c_area"], "crop_x": 0.5,
-   "image": {"commons": "Toutle River Bridge after 1980 Mount St. Helens eruption.jpg", "license": "Public domain", "credit": "J. Cummans, USGS", "page": "https://commons.wikimedia.org/wiki/File:Toutle_River_Bridge_after_1980_Mount_St._Helens_eruption.jpg"}},
-  {"text": "Then mud came down the river valleys, and buried roads and bridges.", "claims": ["c_lahar"], "crop_x": 0.45,
-   "image": {"commons": "Mount St. Helens mudflow deposit on State Highway 504 near Toutle, 1980.jpg", "license": "Public domain", "credit": "R.L. Schuster, USGS", "page": "https://commons.wikimedia.org/wiki/File:Mount_St._Helens_mudflow_deposit_on_State_Highway_504_near_Toutle,_1980.jpg"}},
-  {"text": "Fifty-seven people were killed.", "claims": ["c_deaths"], "crop_x": 0.6, "tail": 1.2,
-   "image": {"commons": "MSH80 mudline muddy river with USGS scientist 10-23-80.jpg", "license": "Public domain", "credit": "Lyn Topinka, USGS", "page": "https://commons.wikimedia.org/wiki/File:MSH80_mudline_muddy_river_with_USGS_scientist_10-23-80.jpg"}},
-  {"text": "And the mountain was about four hundred metres shorter. It had not exploded upward. It had fallen sideways.", "claims": ["c_400"], "crop_x": 0.5,
-   "image": {"commons": "MSH80 st helens eruption plume 07-22-80.jpg", "license": "Public domain", "credit": "Mike Doukas, USGS", "page": "https://commons.wikimedia.org/wiki/File:MSH80_st_helens_eruption_plume_07-22-80.jpg"}}
+  {
+   "text": "In nineteen eighty, a mountain in Washington lost its whole north side in seconds.",
+   "claims": [
+    "c_slide"
+   ],
+   "image": {
+    "commons": "St Helens before 1980 eruption.jpg",
+    "license": "Public domain",
+    "credit": "USGS",
+    "page": "https://commons.wikimedia.org/wiki/File:St_Helens_before_1980_eruption.jpg"
+   }
+  },
+  {
+   "text": "This is Mount Saint Helens, the day before. Its north face had been swelling for weeks.",
+   "claims": [
+    "c_bulge"
+   ],
+   "crop_x": 0.45,
+   "image": {
+    "commons": "Mount St. Helens, one day before the devastating eruption.jpg",
+    "license": "Public domain",
+    "credit": "Harry Glicken, USGS/CVO",
+    "page": "https://commons.wikimedia.org/wiki/File:Mount_St._Helens,_one_day_before_the_devastating_eruption.jpg"
+   }
+  },
+  {
+   "text": "At eight thirty-two on the morning of May the eighteenth, an earthquake shook that bulge loose.",
+   "claims": [
+    "c_832"
+   ],
+   "crop_x": 0.5,
+   "image": {
+    "commons": "MSH80 eruption mount st helens 05-18-80.jpg",
+    "license": "Public domain",
+    "credit": "Austin Post, USGS",
+    "page": "https://commons.wikimedia.org/wiki/File:MSH80_eruption_mount_st_helens_05-18-80.jpg"
+   }
+  },
+  {
+   "text": "It slid away as the largest landslide in recorded history.",
+   "claims": [
+    "c_slide"
+   ],
+   "crop_x": 0.55,
+   "image": {
+    "commons": "MSH80 eruption mount st helens plume 05-18-80-edit.jpg",
+    "license": "Public domain",
+    "credit": "Donald A. Swanson, USGS",
+    "page": "https://commons.wikimedia.org/wiki/File:MSH80_eruption_mount_st_helens_plume_05-18-80-edit.jpg"
+   }
+  },
+  {
+   "text": "With the lid gone, the pressure inside blasted sideways, at more than four hundred and eighty kilometres an hour.",
+   "claims": [
+    "c_blast"
+   ],
+   "crop_x": 0.4,
+   "image": {
+    "commons": "MSH80 eruption mount st helens plume 05-18-80.jpg",
+    "license": "Public domain",
+    "credit": "Donald A. Swanson, USGS",
+    "page": "https://commons.wikimedia.org/wiki/File:MSH80_eruption_mount_st_helens_plume_05-18-80.jpg"
+   },
+   "pop": {
+    "text": "480 KM/H",
+    "sub": "SIDEWAYS BLAST",
+    "says": "more than four hundred and eighty kilometres an hour."
+   }
+  },
+  {
+   "text": "It flattened forest across more than five hundred square kilometres.",
+   "claims": [
+    "c_area"
+   ],
+   "crop_x": 0.5,
+   "image": {
+    "commons": "Toutle River Bridge after 1980 Mount St. Helens eruption.jpg",
+    "license": "Public domain",
+    "credit": "J. Cummans, USGS",
+    "page": "https://commons.wikimedia.org/wiki/File:Toutle_River_Bridge_after_1980_Mount_St._Helens_eruption.jpg"
+   }
+  },
+  {
+   "text": "Then mud came down the river valleys, and buried roads and bridges.",
+   "claims": [
+    "c_lahar"
+   ],
+   "crop_x": 0.45,
+   "image": {
+    "commons": "Mount St. Helens mudflow deposit on State Highway 504 near Toutle, 1980.jpg",
+    "license": "Public domain",
+    "credit": "R.L. Schuster, USGS",
+    "page": "https://commons.wikimedia.org/wiki/File:Mount_St._Helens_mudflow_deposit_on_State_Highway_504_near_Toutle,_1980.jpg"
+   }
+  },
+  {
+   "text": "Fifty-seven people were killed.",
+   "claims": [
+    "c_deaths"
+   ],
+   "crop_x": 0.6,
+   "tail": 1.2,
+   "image": {
+    "commons": "MSH80 mudline muddy river with USGS scientist 10-23-80.jpg",
+    "license": "Public domain",
+    "credit": "Lyn Topinka, USGS",
+    "page": "https://commons.wikimedia.org/wiki/File:MSH80_mudline_muddy_river_with_USGS_scientist_10-23-80.jpg"
+   }
+  },
+  {
+   "text": "And the mountain was about four hundred metres shorter. It had not exploded upward. It had fallen sideways.",
+   "claims": [
+    "c_400"
+   ],
+   "crop_x": 0.5,
+   "image": {
+    "commons": "MSH80 st helens eruption plume 07-22-80.jpg",
+    "license": "Public domain",
+    "credit": "Mike Doukas, USGS",
+    "page": "https://commons.wikimedia.org/wiki/File:MSH80_st_helens_eruption_plume_07-22-80.jpg"
+   },
+   "pop": {
+    "text": "-400 M",
+    "sub": "OFF THE PEAK",
+    "says": "about four hundred metres shorter."
+   }
+  }
  ],
  "sources": [
-  {"id": "usgs_1980", "citation": "USGS Volcano Hazards Program, Mount St. Helens: 1980 Cataclysmic Eruption", "url": "https://www.usgs.gov/volcanoes/mount-st.-helens/science/1980-cataclysmic-eruption", "accessed": "2026-12-02"},
-  {"id": "usgs_lateral", "citation": "USGS, Mount St. Helens: Lateral 'blast' (General Interest Publication)", "url": "https://pubs.usgs.gov/gip/msh/lateral.html", "accessed": "2026-12-02"},
-  {"id": "usgs_impact", "citation": "USGS, Mount St. Helens: Impact and aftermath (General Interest Publication)", "url": "https://pubs.usgs.gov/gip/msh/impact.html", "accessed": "2026-12-02"},
-  {"id": "usgs_avalanche", "citation": "Glicken, H. (1996). Rockslide-debris avalanche of May 18, 1980, Mount St. Helens volcano, Washington. USGS Open-File Report 96-677", "url": "https://pubs.usgs.gov/of/1996/0677/pdf/of1996-0677text.pdf", "accessed": "2026-12-02"}
+  {
+   "id": "usgs_1980",
+   "citation": "USGS Volcano Hazards Program, Mount St. Helens: 1980 Cataclysmic Eruption",
+   "url": "https://www.usgs.gov/volcanoes/mount-st.-helens/science/1980-cataclysmic-eruption",
+   "accessed": "2026-12-02"
+  },
+  {
+   "id": "usgs_lateral",
+   "citation": "USGS, Mount St. Helens: Lateral 'blast' (General Interest Publication)",
+   "url": "https://pubs.usgs.gov/gip/msh/lateral.html",
+   "accessed": "2026-12-02"
+  },
+  {
+   "id": "usgs_impact",
+   "citation": "USGS, Mount St. Helens: Impact and aftermath (General Interest Publication)",
+   "url": "https://pubs.usgs.gov/gip/msh/impact.html",
+   "accessed": "2026-12-02"
+  },
+  {
+   "id": "usgs_avalanche",
+   "citation": "Glicken, H. (1996). Rockslide-debris avalanche of May 18, 1980, Mount St. Helens volcano, Washington. USGS Open-File Report 96-677",
+   "url": "https://pubs.usgs.gov/of/1996/0677/pdf/of1996-0677text.pdf",
+   "accessed": "2026-12-02"
+  }
  ],
  "claims": [
-  {"id": "c_slide", "text": "The collapse of Mount St. Helens' north flank on 18 May 1980 was the largest landslide (debris avalanche) in recorded history.", "sources": ["usgs_1980", "usgs_avalanche"], "note": "USGS: largest debris avalanche on Earth in recorded history, ~2.3 km3 (search excerpts of USGS pages)"},
-  {"id": "c_bulge", "text": "In the weeks before 18 May 1980 the north flank of Mount St. Helens bulged outward as magma intruded.", "sources": ["usgs_1980"], "note": "USGS 1980 eruption page (bulge on the north flank in spring 1980)"},
-  {"id": "c_832", "text": "At 8:32 a.m. PDT on 18 May 1980 a magnitude 5.1 earthquake triggered the collapse of the bulge and summit.", "sources": ["usgs_1980"], "note": "USGS caption reproduced on Commons (Austin Post photo) and USGS eruption page"},
-  {"id": "c_blast", "text": "The lateral blast accelerated to at least 480 km/h (300 mph).", "sources": ["usgs_lateral"], "note": "USGS GIP lateral blast page (search excerpt)"},
-  {"id": "c_area", "text": "The lateral blast devastated roughly 550-600 square kilometres; the script says 'more than five hundred'.", "sources": ["usgs_lateral", "usgs_1980"], "note": "USGS figures differ (600 km2 vs ~550 km2); the narration uses the lower bound"},
-  {"id": "c_lahar", "text": "Lahars (volcanic mudflows) travelled down river valleys such as the Toutle and destroyed roads and bridges.", "sources": ["usgs_impact"], "note": "USGS impact page; Commons USGS captions of the Toutle River bridge and SR 504"},
-  {"id": "c_deaths", "text": "Fifty-seven people were killed or remain missing.", "sources": ["usgs_impact"], "note": "USGS: 57 people killed or still missing"},
-  {"id": "c_400", "text": "About 400 m (1,300 ft) of the peak collapsed or was blown outward.", "sources": ["usgs_1980"], "note": "USGS: thirteen-hundred feet (400 m) of the peak collapsed or blew outwards"}
- ]
+  {
+   "id": "c_slide",
+   "text": "The collapse of Mount St. Helens' north flank on 18 May 1980 was the largest landslide (debris avalanche) in recorded history.",
+   "sources": [
+    "usgs_1980",
+    "usgs_avalanche"
+   ],
+   "note": "USGS: largest debris avalanche on Earth in recorded history, ~2.3 km3 (search excerpts of USGS pages)"
+  },
+  {
+   "id": "c_bulge",
+   "text": "In the weeks before 18 May 1980 the north flank of Mount St. Helens bulged outward as magma intruded.",
+   "sources": [
+    "usgs_1980"
+   ],
+   "note": "USGS 1980 eruption page (bulge on the north flank in spring 1980)"
+  },
+  {
+   "id": "c_832",
+   "text": "At 8:32 a.m. PDT on 18 May 1980 a magnitude 5.1 earthquake triggered the collapse of the bulge and summit.",
+   "sources": [
+    "usgs_1980"
+   ],
+   "note": "USGS caption reproduced on Commons (Austin Post photo) and USGS eruption page"
+  },
+  {
+   "id": "c_blast",
+   "text": "The lateral blast accelerated to at least 480 km/h (300 mph).",
+   "sources": [
+    "usgs_lateral"
+   ],
+   "note": "USGS GIP lateral blast page (search excerpt)"
+  },
+  {
+   "id": "c_area",
+   "text": "The lateral blast devastated roughly 550-600 square kilometres; the script says 'more than five hundred'.",
+   "sources": [
+    "usgs_lateral",
+    "usgs_1980"
+   ],
+   "note": "USGS figures differ (600 km2 vs ~550 km2); the narration uses the lower bound"
+  },
+  {
+   "id": "c_lahar",
+   "text": "Lahars (volcanic mudflows) travelled down river valleys such as the Toutle and destroyed roads and bridges.",
+   "sources": [
+    "usgs_impact"
+   ],
+   "note": "USGS impact page; Commons USGS captions of the Toutle River bridge and SR 504"
+  },
+  {
+   "id": "c_deaths",
+   "text": "Fifty-seven people were killed or remain missing.",
+   "sources": [
+    "usgs_impact"
+   ],
+   "note": "USGS: 57 people killed or still missing"
+  },
+  {
+   "id": "c_400",
+   "text": "About 400 m (1,300 ft) of the peak collapsed or was blown outward.",
+   "sources": [
+    "usgs_1980"
+   ],
+   "note": "USGS: thirteen-hundred feet (400 m) of the peak collapsed or blew outwards"
+  }
+ ],
+ "style": "kinetic"
 }

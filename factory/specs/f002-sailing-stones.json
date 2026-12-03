@@ -51,6 +51,11 @@
     "license": "Public domain",
     "credit": "NASA/GSFC, Lunar and Planetary Science Academy",
     "page": "https://commons.wikimedia.org/wiki/File:Mysterious_Roving_Rocks_of_Racetrack_Playa_(4882084241).jpg"
+   },
+   "pop": {
+    "text": "320 KG",
+    "sub": "THE HEAVIEST ROCKS",
+    "says": "three hundred and twenty kilograms."
    }
   },
   {
@@ -90,6 +95,11 @@
     "license": "Public domain",
     "credit": "NASA/GSFC, Lunar and Planetary Science Academy",
     "page": "https://commons.wikimedia.org/wiki/File:Mysterious_Roving_Rocks_of_Racetrack_Playa_(4882691196).jpg"
+   },
+   "pop": {
+    "text": "60+ ROCKS",
+    "sub": "MOVED AT ONCE",
+    "says": "more than sixty rocks move at once."
    }
   },
   {
@@ -241,5 +251,6 @@
    ],
    "note": "Quoted in the NPS news release"
   }
- ]
+ ],
+ "style": "kinetic"
 }
