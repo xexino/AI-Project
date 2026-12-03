@@ -33,11 +33,11 @@
   },
   {
    "text": "Toasters. Kites. Once, a violin.",
-   "scene": "broken old toaster, paper kite and violin piled on a wooden workbench",
+   "scene": "one single photo, broken old toaster, paper kite and violin piled together on a wooden workbench",
    "bram": false,
    "camera": "drift",
    "sfx": "clatter",
-   "seed": 1002
+   "seed": 1104
   },
   {
    "text": "Today, a music box.",
@@ -78,10 +78,10 @@
   },
   {
    "text": "So I opened her up.",
-   "scene": "leaning over an open teal tin box on a workbench, looking down at it closely, brass lamp",
-   "bram": true,
+   "scene": "open teal tin box with its tiny brass mechanism showing, under a brass lamp on a workbench, close-up",
+   "bram": false,
    "camera": "push",
-   "seed": 1008
+   "seed": 1108
   },
   {
    "text": "Spring, fine. Pins, fine.",
@@ -126,15 +126,15 @@
    "scene": "close-up portrait, deadpan face, one eyebrow raised, workshop bokeh",
    "bram": true,
    "camera": "arc",
-   "seed": 1014
+   "seed": 1114
   },
   {
    "text": "It did the exact opposite.",
-   "scene": "folded paper jammed in the silver comb of an open music box",
+   "scene": "one single photo, folded paper jammed in the silver comb of an open music box, close-up",
    "bram": false,
    "camera": "punch",
    "sfx": "boink",
-   "seed": 1015
+   "seed": 1116
   },
   {
    "text": "I laughed. Just a little.",

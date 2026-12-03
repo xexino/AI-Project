@@ -40,3 +40,4 @@ productions/006-*/stills/
 productions/006-*/look_test*.mp4
 # factory productions are generated from factory/specs in CI
 productions/f[0-9]*/
+productions/c[0-9]*/
