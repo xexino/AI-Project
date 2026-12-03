@@ -145,9 +145,13 @@ def visuals(ctx: Context) -> dict:
     renderer = ctx.provider("renderer", p.data["visual"].get("renderer", "threejs"))
     ctx.budget.check(renderer.info, 0.0)
     only = set(ctx.options.get("scenes") or [])
+    shard = ctx.options.get("shard")                    # "k/N": render only every N-th scene (parallel CI runners);
+    sk, sn = (int(x) for x in shard.split("/")) if shard else (0, 1)   # the frames are joined before assembly
     jobs = []
     outputs = {}
-    for seg in tl["scenes"]:
+    for si, seg in enumerate(tl["scenes"]):
+        if si % sn != sk:
+            continue
         # "uses_words": scene-local narration word timings; "uses_timeline": the global timeline (continuous worlds)
         s = scene_inputs(ctx, tl, seg)
         n = round(seg["clip"] * fps)

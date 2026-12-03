@@ -1,6 +1,7 @@
-# ODDLIGHT cartoons: renders every cartoon spec in factory/cartoons/ that has no video yet, on free GitHub-hosted runners.
-# Keyframes come from a free local open model (SDXL + SDXL-Lightning + IP-Adapter, CPU); nothing is paid for, posted or uploaded
-# anywhere except the QC-passed MP4 + sidecar on the `videos` branch under cartoons/.
+# ODDLIGHT cartoons: renders every cartoon spec in factory/cartoons/ that has no video yet, on free GitHub-hosted runners,
+# split across parallel jobs (keyframes in 4 parts, camera render in 4 shards) so one episode takes ~25 min instead of ~90.
+# Keyframes come from a free local open model (SDXL + SDXL-Lightning + IP-Adapter, CPU). Nothing is paid for or posted;
+# QC-passed MP4s + sidecars go to the `videos` branch under cartoons/.
 name: cartoon
 on:
   push:
@@ -12,6 +13,9 @@ on:
 permissions:
   contents: write
 concurrency: {group: cartoon, cancel-in-progress: false}
+env:
+  PARTS: 4
+  HF_HUB_DISABLE_PROGRESS_BARS: "1"
 jobs:
   plan:
     runs-on: ubuntu-latest
@@ -30,14 +34,102 @@ jobs:
           PY
           )
           echo "ids=$ids" >> "$GITHUB_OUTPUT"
-  render:
+
+  keyframes:                      # 4 runners per episode, each generates every 4th keyframe
     needs: plan
     if: needs.plan.outputs.ids != '[]'
     runs-on: ubuntu-latest
-    timeout-minutes: 340
+    timeout-minutes: 120
     strategy:
       fail-fast: false
-      max-parallel: 2
+      matrix: {id: "${{ fromJSON(needs.plan.outputs.ids) }}", part: [0, 1, 2, 3]}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - name: Free disk space for the image model
+        run: sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
+      - name: Image model runtime (CPU)
+        run: |
+          pip install -q torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q transformers==5.25.1 diffusers==0.43.0 accelerate safetensors peft pillow==13.0.0
+      - name: Keyframes (SDXL + Lightning + IP-Adapter, local CPU)
+        run: |
+          n=$(python3 -c "import json;print(len(json.load(open('factory/cartoons/${{ matrix.id }}.json'))['shots']))")
+          shots=$(python3 -c "print(','.join(str(i) for i in range(1, $n + 1) if (i - 1) % $PARTS == ${{ matrix.part }}))")
+          python tools/cartoon/gen.py factory/cartoons/${{ matrix.id }}.json --out stills --shots "$shots"
+          rm -f stills/ref.png
+      - uses: actions/upload-artifact@v4
+        with: {name: "stills-${{ matrix.id }}-${{ matrix.part }}", path: stills/, retention-days: 3}
+
+  prep:                           # depth maps, narration, word timing: everything the camera render needs
+    needs: [plan, keyframes]
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix: {id: "${{ fromJSON(needs.plan.outputs.ids) }}"}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - name: ffmpeg
+        run: sudo apt-get update -q && sudo apt-get install -y -q --no-install-recommends ffmpeg
+      - uses: actions/cache@v4
+        with: {path: models, key: oddlight-kokoro-v1}
+      - name: Python packages (engine + depth model runtime, CPU only)
+        run: |
+          pip install -q -r requirements.txt
+          pip install -q torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q transformers==5.25.1 pillow==13.0.0
+      - name: Kokoro model (Apache-2.0)
+        run: |
+          mkdir -p models && cd models
+          [ -f kokoro-v1.0.onnx ] || curl -sSLO https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx
+          [ -f voices-v1.0.bin ] || curl -sSLO https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
+      - uses: actions/download-artifact@v4
+        with: {pattern: "stills-${{ matrix.id }}-*", merge-multiple: true, path: "productions/${{ matrix.id }}/stills"}
+      - name: Build production, narration, timing
+        run: |
+          python tools/cartoon/build.py factory/cartoons/${{ matrix.id }}.json --depth python
+          python -m engine produce --project productions/${{ matrix.id }} --until timing
+      - uses: actions/upload-artifact@v4
+        with: {name: "prep-${{ matrix.id }}", path: "productions/${{ matrix.id }}/", include-hidden-files: true, retention-days: 3}
+
+  render:                         # 4 runners per episode, each renders every 4th scene with the stills-2.5D camera
+    needs: [plan, prep]
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix: {id: "${{ fromJSON(needs.plan.outputs.ids) }}", part: [0, 1, 2, 3]}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - uses: actions/setup-node@v4
+        with: {node-version: "22"}
+      - uses: actions/cache@v4
+        with: {path: ~/.cache/ms-playwright, key: oddlight-playwright-v1}
+      - name: Engine packages, three.js + Chromium
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q --no-install-recommends ffmpeg
+          pip install -q -r requirements.txt
+          cd engine/three && npm ci --silent && npx playwright install --with-deps chromium
+      - uses: actions/download-artifact@v4
+        with: {name: "prep-${{ matrix.id }}", path: "productions/${{ matrix.id }}"}
+      - name: Render this shard's scenes
+        run: python -m engine produce --project productions/${{ matrix.id }} --until visuals --shard ${{ matrix.part }}/$PARTS --jobs 2
+      - uses: actions/upload-artifact@v4
+        with: {name: "frames-${{ matrix.id }}-${{ matrix.part }}", path: "productions/${{ matrix.id }}/work/frames/", include-hidden-files: true,
+               compression-level: 0, retention-days: 2}
+
+  finish:                         # join the frames, music, captions, assembly, QC
+    needs: [plan, render]
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
       matrix: {id: "${{ fromJSON(needs.plan.outputs.ids) }}"}
     steps:
       - uses: actions/checkout@v4
@@ -45,34 +137,18 @@ jobs:
         with: {python-version: "3.12", cache: pip}
       - uses: actions/setup-node@v4
         with: {node-version: "22"}
-      - name: ffmpeg
-        run: sudo apt-get update -q && sudo apt-get install -y -q --no-install-recommends ffmpeg
-      - name: Free disk space for the image model
-        run: sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL && df -h /
       - uses: actions/cache@v4
-        with:
-          path: |
-            models
-            ~/.cache/ms-playwright
-          key: oddlight-cartoon-v1
-      - name: Python packages (engine + image/depth model runtime, CPU only)
+        with: {path: ~/.cache/ms-playwright, key: oddlight-playwright-v1}
+      - name: Engine packages, three.js + Chromium
         run: |
+          sudo apt-get update -q && sudo apt-get install -y -q --no-install-recommends ffmpeg
           pip install -q -r requirements.txt
-          pip install -q torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu
-          pip install -q transformers==5.25.1 diffusers==0.43.0 accelerate safetensors peft pillow==13.0.0
-      - name: Kokoro model (Apache-2.0)
-        run: |
-          mkdir -p models && cd models
-          [ -f kokoro-v1.0.onnx ] || curl -sSLO https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx
-          [ -f voices-v1.0.bin ] || curl -sSLO https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
-      - name: three.js + Chromium
-        run: cd engine/three && npm ci --silent && npx playwright install --with-deps chromium
-      - name: Keyframes (SDXL + Lightning + IP-Adapter, local CPU)
-        env: {HF_HUB_DISABLE_PROGRESS_BARS: "1"}
-        run: python tools/cartoon/gen.py factory/cartoons/${{ matrix.id }}.json --out productions/${{ matrix.id }}/stills --skip-existing
-      - name: Build production (depth maps, project.json)
-        run: python tools/cartoon/build.py factory/cartoons/${{ matrix.id }}.json --depth python
-      - name: Produce (narration, render, music, captions, assembly, QC)
+          cd engine/three && npm ci --silent && npx playwright install --with-deps chromium
+      - uses: actions/download-artifact@v4
+        with: {name: "prep-${{ matrix.id }}", path: "productions/${{ matrix.id }}"}
+      - uses: actions/download-artifact@v4
+        with: {pattern: "frames-${{ matrix.id }}-*", merge-multiple: true, path: "productions/${{ matrix.id }}/work/frames"}
+      - name: Produce (frames already rendered; music, captions, assembly, QC)
         run: python -m engine produce --project productions/${{ matrix.id }} --jobs 2
       - name: Collect
         if: always()
@@ -88,9 +164,10 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: failure()
         with: {name: "failed-${{ matrix.id }}", path: logs/, retention-days: 14}
+
   publish:
-    needs: render
-    if: always() && needs.render.result != 'skipped'
+    needs: finish
+    if: always() && needs.finish.result != 'skipped'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/download-artifact@v4

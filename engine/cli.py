@@ -87,6 +87,8 @@ def build_context(a) -> Context:
             opts[f"{k}_provider"] = getattr(a, k)
     if a.scenes:
         opts["scenes"] = a.scenes.split(",")
+    if getattr(a, "shard", None):
+        opts["shard"] = a.shard
     return Context(project=p, state=st, log=log, budget=providers.BudgetGuard(st, p.data["budget"]["max_paid_eur"]), options=opts)
 
 
@@ -178,6 +180,7 @@ def main(argv: list[str] | None = None) -> int:
     sp = sub.add_parser("produce")
     sp.add_argument("--project", required=True); sp.add_argument("--until"); sp.add_argument("--force", nargs="*")
     sp.add_argument("--jobs", type=int, default=2); sp.add_argument("--scenes")
+    sp.add_argument("--shard", help="k/N: in the visuals stage render only scenes with index %% N == k (use with --until visuals)")
     sp.add_argument("--renderer"); sp.add_argument("--tts"); sp.add_argument("--aligner")
     sp = sub.add_parser("deliver"); sp.add_argument("--project", required=True); sp.add_argument("--confirm", required=True)
     sp = sub.add_parser("queue"); sp.add_argument("action", choices=["add", "run", "status", "retry"])
