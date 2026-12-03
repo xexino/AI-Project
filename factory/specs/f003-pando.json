@@ -1,0 +1,232 @@
+{
+ "id": "f003-pando",
+ "series": "STILL HERE",
+ "title": "The Forest That Is One Tree",
+ "topic": "Pando, the quaking aspen clone on the Fishlake National Forest, Utah: one genetic individual of 40,000+ stems, and its decline",
+ "mood": "dark",
+ "voice": "bf_emma",
+ "lang": "en-gb",
+ "move_offset": 5,
+ "cover": {
+  "scene": "s01",
+  "lines": [
+   "The forest that",
+   "is one tree"
+  ]
+ },
+ "packaging": {
+  "first_frame_text": "This whole forest may be one living thing",
+  "caption": "Pando, Fishlake National Forest, Utah: over 40,000 aspen trunks, one root system, one individual. And it is struggling to regrow. US Forest Service and CC0 photographs, depth-animated.",
+  "hashtags": [
+   "#pando",
+   "#aspen",
+   "#nature",
+   "#science",
+   "#oddlight"
+  ],
+  "pinned_comment": "Sources: USDA Forest Service, Fishlake National Forest, 'Pando'; Utah State University Western Aspen Alliance, 'Pando FAQ'. Photos: US Forest Service (public domain) and Mx. Granger (CC0). AI narration."
+ },
+ "shots": [
+  {
+   "text": "This whole forest in Utah may be one single living thing.",
+   "claims": [
+    "c_one"
+   ],
+   "image": {
+    "commons": "20191007-FS-Fishlake-JZ-006 (48875693961).jpg",
+    "license": "Public domain",
+    "credit": "John Zapell, U.S. Forest Service (Intermountain Region)",
+    "page": "https://commons.wikimedia.org/wiki/File:20191007-FS-Fishlake-JZ-006_(48875693961).jpg"
+   }
+  },
+  {
+   "text": "It is called Pando, a stand of quaking aspen near Fish Lake.",
+   "claims": [
+    "c_where"
+   ],
+   "crop_x": 0.5,
+   "image": {
+    "commons": "20191007-FS-Fishlake-JZ-017 (48875155798).jpg",
+    "license": "Public domain",
+    "credit": "John Zapell, U.S. Forest Service (Intermountain Region)",
+    "page": "https://commons.wikimedia.org/wiki/File:20191007-FS-Fishlake-JZ-017_(48875155798).jpg"
+   }
+  },
+  {
+   "text": "Its name is Latin for, I spread.",
+   "claims": [
+    "c_name"
+   ],
+   "image": {
+    "commons": "Pando 1.jpg",
+    "license": "CC0",
+    "credit": "Mx. Granger",
+    "page": "https://commons.wikimedia.org/wiki/File:Pando_1.jpg"
+   }
+  },
+  {
+   "text": "Every trunk here sprouted from one shared root system, which grew from a single seed.",
+   "claims": [
+    "c_root"
+   ],
+   "image": {
+    "commons": "121003-FS-Fishlake-JZ-002 (30469976897).jpg",
+    "license": "Public domain",
+    "credit": "John Zapell, U.S. Forest Service (Intermountain Region)",
+    "page": "https://commons.wikimedia.org/wiki/File:121003-FS-Fishlake-JZ-002_(30469976897).jpg"
+   }
+  },
+  {
+   "text": "Geneticists confirmed it. More than forty thousand trees, and all of them one individual.",
+   "claims": [
+    "c_genetic"
+   ],
+   "image": {
+    "commons": "121003-FS-Fishlake-JZ-001 (45410482591).jpg",
+    "license": "Public domain",
+    "credit": "John Zapell, U.S. Forest Service (Intermountain Region)",
+    "page": "https://commons.wikimedia.org/wiki/File:121003-FS-Fishlake-JZ-001_(45410482591).jpg"
+   }
+  },
+  {
+   "text": "It spreads over about forty-three hectares, and is thought to weigh nearly six million kilograms.",
+   "claims": [
+    "c_size"
+   ],
+   "image": {
+    "commons": "20191007-FS-Fishlake-JZ-014 (48875691811).jpg",
+    "license": "Public domain",
+    "credit": "John Zapell, U.S. Forest Service (Intermountain Region)",
+    "page": "https://commons.wikimedia.org/wiki/File:20191007-FS-Fishlake-JZ-014_(48875691811).jpg"
+   }
+  },
+  {
+   "text": "The Forest Service believes it is the largest organism ever found, by weight.",
+   "claims": [
+    "c_largest"
+   ],
+   "image": {
+    "commons": "Pando 5.jpg",
+    "license": "CC0",
+    "credit": "Mx. Granger",
+    "page": "https://commons.wikimedia.org/wiki/File:Pando_5.jpg"
+   }
+  },
+  {
+   "text": "But old trunks are dying, and few young ones replace them. Deer, elk and cattle eating the shoots are the likely cause.",
+   "claims": [
+    "c_decline"
+   ],
+   "image": {
+    "commons": "Pando 6.jpg",
+    "license": "CC0",
+    "credit": "Mx. Granger",
+    "page": "https://commons.wikimedia.org/wiki/File:Pando_6.jpg"
+   }
+  },
+  {
+   "text": "So foresters now fence off the sprouts, to keep this whole forest one single living thing.",
+   "claims": [
+    "c_fence"
+   ],
+   "tail": 1.2,
+   "image": {
+    "commons": "Pando 7.jpg",
+    "license": "CC0",
+    "credit": "Mx. Granger",
+    "page": "https://commons.wikimedia.org/wiki/File:Pando_7.jpg"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "usfs_pando",
+   "citation": "USDA Forest Service, Fishlake National Forest, 'Pando'",
+   "url": "https://www.fs.usda.gov/r04/fishlake/recreation/explore-forest/pando",
+   "accessed": "2026-12-03"
+  },
+  {
+   "id": "usu_faq",
+   "citation": "Utah State University, Western Aspen Alliance, 'Pando: Frequently Asked Questions'",
+   "url": "https://qanr.usu.edu/western-aspen-alliance/pando/faq",
+   "accessed": "2026-12-03"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c_one",
+   "text": "Pando, a stand of thousands of aspen trunks, is a single clone (one organism).",
+   "sources": [
+    "usfs_pando"
+   ],
+   "note": "USFS: 'an aspen clone that originated from a single seed'; 'may be' hedges the definition of organism"
+  },
+  {
+   "id": "c_where",
+   "text": "Pando is a quaking aspen clone on the Fishlake National Forest, about 1 mile southwest of Fish Lake, Utah.",
+   "sources": [
+    "usfs_pando",
+    "usu_faq"
+   ],
+   "note": "Both pages"
+  },
+  {
+   "id": "c_name",
+   "text": "Pando is a Latin word meaning 'I spread'.",
+   "sources": [
+    "usfs_pando"
+   ],
+   "note": "USFS page"
+  },
+  {
+   "id": "c_root",
+   "text": "Pando originated from a single seed and spreads by sending up new shoots from its expanding root system.",
+   "sources": [
+    "usfs_pando"
+   ],
+   "note": "USFS page"
+  },
+  {
+   "id": "c_genetic",
+   "text": "Pando consists of over 40,000 individual trees; first recognized in the 1970s and more recently proven by geneticists.",
+   "sources": [
+    "usfs_pando"
+   ],
+   "note": "USFS page"
+  },
+  {
+   "id": "c_size",
+   "text": "Pando covers about 106 acres (43 ha) and weighs an estimated 13 million lb (5.8 million kg).",
+   "sources": [
+    "usu_faq",
+    "usfs_pando"
+   ],
+   "note": "USU FAQ gives metric; USFS: 'nearly 13 million pounds', '106 acres'"
+  },
+  {
+   "id": "c_largest",
+   "text": "The Forest Service says Pando is believed to be the largest organism ever found.",
+   "sources": [
+    "usfs_pando"
+   ],
+   "note": "USFS: 'believed to be the largest organism ever found at nearly 13 million pounds'; narration attributes the claim"
+  },
+  {
+   "id": "c_decline",
+   "text": "Many individual stems have died and few young stems replace them; browsing by elk, deer and cattle is probably the main problem.",
+   "sources": [
+    "usu_faq",
+    "usfs_pando"
+   ],
+   "note": "USU FAQ; USFS notes the decline"
+  },
+  {
+   "id": "c_fence",
+   "text": "The US Forest Service erects and maintains fences around much of the clone to keep young stems from being browsed.",
+   "sources": [
+    "usu_faq"
+   ],
+   "note": "USU FAQ"
+  }
+ ]
+}

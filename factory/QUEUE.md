@@ -1,0 +1,17 @@
+# ODDLIGHT factory topic queue
+
+True things that feel impossible, documented by USGS/NASA/NOAA/NPS/USFS/Smithsonian or peer-reviewed papers, illustratable with US-government PD photos on Wikimedia Commons.
+
+- [x] Mount St. Helens fell sideways (1980) -> f001
+- [x] Racetrack Playa sailing stones, first seen moving in 2013 -> f002
+- [x] Pando, the aspen forest that is one organism -> f003
+- [ ] New Madrid earthquakes (1811-12) made the Mississippi flow backward (USGS)
+- [ ] The Moon drifts about 3.8 cm farther from Earth every year (NASA lunar laser ranging)
+- [ ] Great Basin bristlecone pines nearly 5,000 years old (USFS/NPS)
+- [ ] Synchronous fireflies of Great Smoky Mountains (NPS)
+- [ ] Voyager 1, still sending data from interstellar space (NASA/JPL)
+- [ ] Mammoth Cave, the longest known cave system (NPS)
+- [ ] Old Faithful and the supervolcano underneath Yellowstone (USGS/NPS)
+- [ ] General Sherman, largest tree by volume (NPS)
+- [ ] Kīlauea's 2018 eruption added new land to Hawaiʻi (USGS)
+- [ ] Hawaiʻi creeps toward Japan on the Pacific Plate (USGS)
