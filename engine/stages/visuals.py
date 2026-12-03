@@ -6,6 +6,7 @@ same fingerprint resumes from its first missing frame; a scene whose inputs chan
 from __future__ import annotations
 
 import json
+import os
 import re
 import shutil
 import time
@@ -45,8 +46,49 @@ def scene_dependencies(project_dir: Path, module: str) -> list[Path]:
 
 def scene_fingerprint(ctx: Context, s: dict, clip: float) -> str:
     p = ctx.project
-    deps = scene_dependencies(p.dir, s["module"])
-    return fingerprint(s["module"], hash_tree(deps), round(clip, 4), p.fmt["fps"], p.fmt["width"], p.fmt["height"], s.get("params", {}))
+    deps = scene_dependencies(p.scene_dir, s["module"])
+    parts = [s["module"], hash_tree(deps), round(clip, 4), p.fmt["fps"], p.fmt["width"], p.fmt["height"], s.get("params", {})]
+    if s.get("references"):                      # reference images + metadata are dependencies of the scenes they guide
+        parts.append(_registry(ctx).fingerprint_parts(s["references"]))
+    return fingerprint(*parts)
+
+
+def _registry(ctx: Context):
+    from ..references import load_registry
+    if "_registry" not in ctx.options:
+        ctx.options["_registry"] = load_registry(ctx.project)
+    return ctx.options["_registry"]
+
+
+def reuse_frames(ctx: Context, sid: str, fp: str, n: int, dest: Path) -> bool:
+    """Copy (hard-link when possible) frames from another production whose scene has the identical fingerprint."""
+    for rel in ctx.project.data["visual"].get("reuse_frames_from") or []:
+        src = (ctx.project.dir / rel).resolve() / "work" / "frames" / sid
+        m = src / ".fingerprint"
+        if m.is_file() and m.read_text() == fp and len(list(src.glob("f*.png"))) == n:
+            if dest.exists():
+                shutil.rmtree(dest)
+            dest.mkdir(parents=True)
+            for f in sorted(src.glob("f*.png")):
+                try:
+                    os.link(f, dest / f.name)
+                except OSError:
+                    shutil.copy2(f, dest / f.name)
+            atomic_write_text(dest / ".fingerprint", fp)
+            ctx.log.info("scene_reused", scene=sid, source=str(src))
+            return True
+    return False
+
+
+def suspicious_frames(d: Path, ratio: float = 0.1) -> list[Path]:
+    """Frames far smaller than the scene's median size: a renderer that silently produced blank images. A uniformly
+    small scene (a flat end card) has a small median, so it is not flagged."""
+    frames = sorted(d.glob("f*.png"))
+    if len(frames) < 3:
+        return []
+    sizes = sorted(f.stat().st_size for f in frames)
+    median = sizes[len(sizes) // 2]
+    return [f for f in frames if f.stat().st_size < ratio * median]
 
 
 def scene_words(tl: dict, seg: dict) -> list[dict]:
@@ -54,21 +96,44 @@ def scene_words(tl: dict, seg: dict) -> list[dict]:
             for w in tl.get("words", []) if w["scene"] == seg["id"]]
 
 
+def scene_timeline(tl: dict, seg: dict) -> dict:
+    """For scenes with "uses_timeline": true (one continuous world rendered across several narration beats):
+    the scene's start on the global timeline plus every scene start and narrated word in global seconds, so the
+    module can place the camera at global time t0 + t and key events to words in any beat."""
+    return {"t0": round(seg["start"], 4), "duration": tl["duration"],
+            "scenes": [{"id": x["id"], "start": round(x["start"], 4), "slot": round(x["slot"], 4)} for x in tl["scenes"]],
+            "words": [{"word": w["word"], "scene": w["scene"], "start": w["start"], "end": w["end"]} for w in tl.get("words", [])]}
+
+
+def scene_inputs(ctx: Context, tl: dict, seg: dict) -> dict:
+    """The scene definition with every per-render parameter resolved (words, global timeline, references)."""
+    s = dict(ctx.project.scene(seg["id"]))
+    if s.get("uses_words"):
+        s["params"] = {**s.get("params", {}), "words": scene_words(tl, seg)}
+    if s.get("uses_timeline"):
+        s["params"] = {**s.get("params", {}), "timeline": scene_timeline(tl, seg)}
+    s["params"] = scene_params(ctx, s)
+    return s
+
+
 def scene_params(ctx: Context, s: dict) -> dict:
-    """Brand defaults for the builtin end card (wordmark, tagline, colours), overridden by the scene's own params."""
+    """Brand defaults for the builtin end card (wordmark, tagline, colours), overridden by the scene's own params.
+    Scenes that list visual references receive the project's visual look and the references' guidance."""
     if s["module"] == "builtin:endcard":
         return {**(ctx.project.data["brand"].get("endcard") or {}), **s.get("params", {})}
-    return s.get("params", {})
+    params = s.get("params", {})
+    if s.get("references"):
+        params = {**params, "refs": _registry(ctx).scene_guidance(s["references"])}
+        if ctx.project.data["visual"].get("look"):
+            params["look"] = ctx.project.data["visual"]["look"]
+    return params
 
 
 def config(ctx: Context) -> dict:
     tl = json.loads(ctx.work("timeline.json").read_text()) if ctx.work("timeline.json").exists() else {}
     out = {}
     for seg in tl.get("scenes", []):
-        s = dict(ctx.project.scene(seg["id"]))
-        if s.get("uses_words"):
-            s["params"] = {**s.get("params", {}), "words": scene_words(tl, seg)}
-        s["params"] = scene_params(ctx, s)
+        s = scene_inputs(ctx, tl, seg)
         out[s["id"]] = scene_fingerprint(ctx, s, seg["clip"])
     return out
 
@@ -83,11 +148,8 @@ def visuals(ctx: Context) -> dict:
     jobs = []
     outputs = {}
     for seg in tl["scenes"]:
-        s = dict(p.scene(seg["id"]))
-        # scenes that set "uses_words": true receive their narration word timings (scene-local seconds)
-        if s.get("uses_words"):
-            s["params"] = {**s.get("params", {}), "words": scene_words(tl, seg)}
-        s["params"] = scene_params(ctx, s)
+        # "uses_words": scene-local narration word timings; "uses_timeline": the global timeline (continuous worlds)
+        s = scene_inputs(ctx, tl, seg)
         n = round(seg["clip"] * fps)
         fp = scene_fingerprint(ctx, s, seg["clip"])
         d = ctx.work("frames", s["id"])
@@ -97,6 +159,8 @@ def visuals(ctx: Context) -> dict:
             t.unlink()                                   # never trust a partially written frame
         if marker.exists() and marker.read_text() == fp and len(have) == n:
             ctx.log.info("scene_cached", scene=s["id"], frames=n)
+        elif reuse_frames(ctx, s["id"], fp, n, d):
+            pass
         elif only and s["id"] not in only:
             raise EngineError(f"scene {s['id']} is not rendered/current but was excluded by --scenes")
         else:
@@ -117,11 +181,17 @@ def visuals(ctx: Context) -> dict:
         s, seg, n, d, start = job
         t0 = time.time()
         ctx.log.info("scene_render_start", scene=s["id"], frames=n, start=start)
-        renderer.render(project_dir=p.dir, module=s["module"], dur=seg["clip"], fps=fps, width=w, height=h,
+        renderer.render(project_dir=p.scene_dir, module=s["module"], dur=seg["clip"], fps=fps, width=w, height=h,
                         params=s.get("params", {}), out_dir=d, start=start, log=ctx.log)
         got = len(list(d.glob("f*.png")))
         if got != n:
             raise EngineError(f"scene {s['id']}: renderer produced {got}/{n} frames")
+        bad = suspicious_frames(d)
+        if bad:
+            for f in bad:
+                f.unlink()
+            raise EngineError(f"scene {s['id']}: {len(bad)} implausibly small frames (blank renders?) were deleted, "
+                              f"first {bad[0].name}; check free disk space and re-run (the scene resumes)")
         secs = round(time.time() - t0, 1)
         ctx.log.info("scene_render_done", scene=s["id"], seconds=secs)
         return s["id"], secs

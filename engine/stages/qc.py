@@ -14,7 +14,8 @@ from pathlib import Path
 
 from ..pipeline import Context
 from ..util import EngineError, atomic_write_json
-from .captions import chunk_words, chunk_windows
+from ..editorial_rules import voiced_indices
+from .captions import caption_chunks, chunk_windows
 
 
 def _sh(*c: str) -> subprocess.CompletedProcess:
@@ -76,6 +77,13 @@ def technical_checks(v: Path, tl: dict, fmt: dict, q: dict, brand_endcard: bool 
     fz = _sh("ffmpeg", "-hide_banner", "-i", str(v), "-vf", "freezedetect=n=0.0005:d=0.6", "-an", "-f", "null", "-").stderr
     freezes = re.findall(r"freeze_start: ([\d.]+)", fz)
     check("no frozen video > 0.6s", len(freezes) == 0, freezes or "none")
+    nb = _sh("ffprobe", "-v", "error", "-select_streams", "v:0", "-count_packets", "-show_entries", "stream=nb_read_packets,r_frame_rate", "-of", "json", str(v)).stdout
+    try:
+        st = json.loads(nb)["streams"][0]; num, den = (int(x) for x in st["r_frame_rate"].split("/")); vdur = int(st["nb_read_packets"]) * den / num
+    except (KeyError, IndexError, ValueError, ZeroDivisionError, json.JSONDecodeError):
+        vdur = -1.0
+    check(f"video stream covers the timeline (±{q.get('duration_tolerance_s', 0.1)}s)", abs(vdur - tl["duration"]) <= q.get("duration_tolerance_s", 0.1),
+          f"{vdur:.3f}s of video vs {tl['duration']:.3f}s timeline")
     vol = _sh("ffmpeg", "-hide_banner", "-i", str(v), "-af", "volumedetect", "-vn", "-f", "null", "-").stderr
     mx = re.findall(r"max_volume: (-?[\d.]+) dB", vol)
     check("audio is not silent", bool(mx) and float(mx[0]) > -30, f"max {mx[0] if mx else '?'} dB")
@@ -113,7 +121,7 @@ def structural_checks(ctx: Context, tl: dict) -> list[dict]:
     ws = tl["words"]
     order_bad = [w["word"] for a, w in zip(ws, ws[1:]) if w["start"] < a["start"] - 1e-6]
     outside = [w["word"] for w in ws if w["end"] > tl["duration"] or w["start"] < 0]
-    chunks = chunk_words(ws); wins = chunk_windows(chunks)
+    chunks = caption_chunks(tl, voiced_indices(tl, d.get("overlays", []))); wins = chunk_windows(chunks)   # what is burned in
     short = [" ".join(x["word"] for x in c) for c, (a, b) in zip(chunks, wins) if b - a < q.get("min_caption_s", 0.08)]
     overlap = [i for i in range(len(wins) - 1) if wins[i][1] > wins[i + 1][0] + 1e-6]
     check("caption timing monotonic, inside the video, no overlaps", not order_bad and not outside and not overlap,
@@ -136,6 +144,18 @@ def structural_checks(ctx: Context, tl: dict) -> list[dict]:
     check("source references valid (claims cite listed sources; sources have https URL or DOI)", not bad_src and not no_url,
           {"unknown": bad_src, "no_url": no_url} if (bad_src or no_url) else f"{len(src_ids)} sources (format checked; links not fetched)")
     return checks
+
+
+def _reference_record(ctx: Context) -> dict:
+    f = ctx.work("references", "reference_report.json")
+    if not f.exists():
+        return {"configured": False}
+    r = json.loads(f.read_text())
+    if not r.get("configured"):
+        return {"configured": False}
+    return {"configured": True, "warnings": r["warnings"], "frames_with_images": [x["id"] for x in r["frames"] if x.get("image_status") == "present"],
+            "frames_without_images": [x["id"] for x in r["frames"] if x.get("image_status") != "present"],
+            "note": "References guide art direction only. Similarity to a reference is judged by a human, not by these checks."}
 
 
 def qc(ctx: Context) -> dict:
@@ -161,6 +181,7 @@ def qc(ctx: Context) -> dict:
             "claims_checked": fc["claims_checked"], "claims_unresolved": fc["unresolved"],
             "licensing_open_items": lic,
             "ai_disclosure_missing_in": disclosure_missing,
+            "visual_references": _reference_record(ctx),
         },
     }
     rep["checks"] = rep["technical"]["checks"]           # v1-compatible keys
