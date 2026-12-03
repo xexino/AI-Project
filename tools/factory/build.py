@@ -104,8 +104,8 @@ def split_shot(text: str, pop: dict | None) -> list[str]:
 
 
 # kinetic look: (move, amount, dir) for the first and second part of each shot; transitions between shots
-K_MOVES = [(("punch", 0.17, 1), ("drift", 0.10, -1)), (("pullback", 0.14, 1), ("punch", 0.15, -1)),
-           (("drift", 0.12, 1), ("push", 0.12, 1)), (("punch", 0.18, -1), ("arc", 0.09, 1))]
+K_MOVES = [(("punch", 0.28, 1), ("drift", 0.24, -1)), (("pullback", 0.26, 1), ("punch", 0.26, -1)),
+           (("drift", 0.26, 1), ("push", 0.24, 1)), (("punch", 0.30, -1), ("arc", 0.20, 1))]
 K_TRANSITIONS = [("zoomin", 0.30), ("wipeleft", 0.24), ("fadewhite", 0.20), ("slideup", 0.24), ("circleopen", 0.28), ("smoothup", 0.26)]
 
 
@@ -176,8 +176,8 @@ def build(spec: dict, do_fetch: bool, depth_py: str | None) -> Path:
             lead = 0.3 if (i == 0 and j == 0) else (0.12 if j == 0 else 0.06)
             tail = (sh.get("tail", 1.0) if last_shot else 0.32) if j == len(parts) - 1 else 0.1
             if pop and find_phrase(txt, pop["says"]) == 0:          # the pop lands on this cut: slam + hit + shake
-                cam = {"move": "punch", "amount": 0.2, "dir": dr, "handheld": 1, "snap": 0.22,
-                       "shake": [{"at": lead + 0.02, "amp": 18, "d": 0.5}]}
+                cam = {"move": "punch", "amount": 0.32, "dir": dr, "handheld": 1, "snap": 0.2,
+                       "shake": [{"at": lead + 0.02, "amp": 26, "d": 0.5}]}
                 overlays.append({"type": "big", "text": pop["text"], **({"sub": pop["sub"]} if pop.get("sub") else {}), "slam": True,
                                  "at": {"scene_start": sid, "offset": lead}, "until": {"scene_start": sid, "offset": lead + 2.2},
                                  "voices": {"scene": sid, "text": pop["says"]}})
