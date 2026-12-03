@@ -117,7 +117,9 @@ def image_url(img: dict, width: int = 1920) -> str:
 
 
 def fetch(url: str, dest: Path) -> None:
-    for attempt in range(6):
+    """Download with patient back-off: Wikimedia answers bursts with HTTP 429, so retry for up to ~25 minutes."""
+    import random
+    for attempt in range(9):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA})
             with urllib.request.urlopen(req, timeout=60) as r:
@@ -127,9 +129,9 @@ def fetch(url: str, dest: Path) -> None:
             dest.write_bytes(data)
             return
         except Exception as e:  # rate limits (429) and transient errors: back off
-            if attempt == 5:
+            if attempt == 8:
                 raise RuntimeError(f"download failed for {url}: {e}")
-            time.sleep(5 * 2 ** attempt)
+            time.sleep(min(300, 10 * 2 ** attempt) + random.uniform(0, 10))
 
 
 def build(spec: dict, do_fetch: bool, depth_py: str | None) -> Path:
@@ -141,7 +143,7 @@ def build(spec: dict, do_fetch: bool, depth_py: str | None) -> Path:
     for i, sh in enumerate(spec["shots"]):
         f = d / "stills" / f"s{i+1:02d}.jpg"
         if do_fetch and not f.exists():
-            fetch(image_url(sh["image"]), f); time.sleep(1.5)
+            fetch(image_url(sh["image"]), f); time.sleep(4)
         imgs.append(f)
     if depth_py and do_fetch:
         subprocess.run([depth_py, str(ROOT / "tools/stills/depth.py")] + [str(f) for f in imgs], check=True)
