@@ -9,3 +9,5 @@ Rendered by GitHub Actions from `factory/specs` (code branches). AI narration; p
 | [f003-pando.mp4](f003-pando.mp4) | The Forest That Is One Tree | 51.6 s | 25/25 |
 | [f004-moon-drift.mp4](f004-moon-drift.mp4) | The Moon Is Leaving | 56.1 s | 25/25 |
 | [f005-new-madrid.mp4](f005-new-madrid.mp4) | The River That Ran Backward? | 60.0 s | 25/25 |
+| [f006-voyager-light-day.mp4](f006-voyager-light-day.mp4) | One Light-Day Away | 48.8 s | 25/25 |
+| [f007-general-sherman.mp4](f007-general-sherman.mp4) | The Biggest Tree on Earth, by Volume | 43.2 s | 25/25 |

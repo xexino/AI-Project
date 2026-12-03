@@ -1,0 +1,72 @@
+{
+ "id": "f007-general-sherman",
+ "title": "The Biggest Tree on Earth, by Volume",
+ "series": "STILL HERE",
+ "duration_s": 43.2,
+ "qc": "25/25",
+ "packaging": {
+  "first_frame_text": "More wood than any tree on Earth",
+  "caption": "General Sherman, Sequoia National Park: the largest tree in the world by volume, about 52,500 cubic feet of trunk. NPS figures; public-domain and CC0 photographs, depth-animated. AI narration.",
+  "hashtags": [
+   "#generalsherman",
+   "#sequoia",
+   "#nationalpark",
+   "#trees",
+   "#oddlight"
+  ],
+  "pinned_comment": "Source: National Park Service, Sequoia & Kings Canyon, 'The General Sherman Tree'. Photos: Daniel G. Rego and Drakonfly (CC0), U.S. National Archives, NPS, Tichnor Brothers postcard and Ernest Haskell print (public domain). AI narration."
+ },
+ "ai_disclosure": "AI narration voice (Kokoro). Public-domain photographs, depth-animated: not original footage.",
+ "image_credits": [
+  "Daniel G. Rego",
+  "Drakonfly",
+  "Elizabeth Wu, National Park Service",
+  "Ernest Haskell (Metropolitan Museum of Art)",
+  "Gene Daniels (U.S. National Archives)",
+  "Tichnor Brothers, publisher"
+ ],
+ "sources": [
+  {
+   "citation": "National Park Service, Sequoia & Kings Canyon National Parks, 'The General Sherman Tree'",
+   "url": "https://www.nps.gov/seki/learn/nature/sherman.htm"
+  }
+ ],
+ "claims": [
+  {
+   "text": "General Sherman is the largest tree by volume in the world.",
+   "sources": [
+    "nps_sherman"
+   ]
+  },
+  {
+   "text": "General Sherman is a giant sequoia at the north end of Giant Forest in Sequoia National Park, California.",
+   "sources": [
+    "nps_sherman"
+   ]
+  },
+  {
+   "text": "Height above base 274.9 ft (83.8 m); circumference at ground 102.6 ft (31.1 m).",
+   "sources": [
+    "nps_sherman"
+   ]
+  },
+  {
+   "text": "Estimated volume 52,500 cubic feet (1,486.6 cubic metres).",
+   "sources": [
+    "nps_sherman"
+   ]
+  },
+  {
+   "text": "The trunk weighs nearly 1,400 tons, roughly equivalent to 15 adult blue whales.",
+   "sources": [
+    "nps_sherman"
+   ]
+  },
+  {
+   "text": "In September 2021, as the KNP Complex Fire burned toward Giant Forest, General Sherman was wrapped in protective aluminum foil around its lower 10-15 feet. The foil minimized the likelihood that fire would ignite exposed areas like old fire scars.",
+   "sources": [
+    "nps_sherman"
+   ]
+  }
+ ]
+}

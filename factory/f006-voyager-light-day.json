@@ -1,0 +1,77 @@
+{
+ "id": "f006-voyager-light-day",
+ "title": "One Light-Day Away",
+ "series": "STILL HERE",
+ "duration_s": 48.8,
+ "qc": "25/25",
+ "packaging": {
+  "first_frame_text": "Light takes a full day to reach it",
+  "caption": "On Nov 18, 2026, Voyager 1 became the first spacecraft one light-day from Earth: about 25.9 billion km. Signals take 24 hours each way. NASA photographs, depth-animated. AI narration.",
+  "hashtags": [
+   "#voyager1",
+   "#nasa",
+   "#space",
+   "#interstellar",
+   "#oddlight"
+  ],
+  "pinned_comment": "Source: NASA, 'NASA's Voyager 1 Makes History Reaching One Light-Day From Earth' (Release 26-098, Nov 19, 2026). Photos: NASA, NASA/JPL-Caltech, NASA/JPL/Björn Jónsson; public domain. AI narration."
+ },
+ "ai_disclosure": "AI narration voice (Kokoro). Public-domain photographs, depth-animated: not original footage.",
+ "image_credits": [
+  "NASA",
+  "NASA / JPL / Björn Jónsson",
+  "NASA, Caltech/JPL",
+  "NASA/JPL-Caltech",
+  "NASA/KSC"
+ ],
+ "sources": [
+  {
+   "citation": "NASA, 'NASA's Voyager 1 Makes History Reaching One Light-Day From Earth', Release 26-098, Nov 19, 2026",
+   "url": "https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/"
+  }
+ ],
+ "claims": [
+  {
+   "text": "Voyager 1 reached one light-day from Earth (about 25.9 billion km / 16.1 billion miles; the distance light travels in 24 hours) on Nov 18, 2026.",
+   "sources": [
+    "nasa_ld"
+   ]
+  },
+  {
+   "text": "Voyager 1 and 2 launched in 1977 to take advantage of a rare planetary alignment and visited Jupiter and Saturn.",
+   "sources": [
+    "nasa_ld"
+   ]
+  },
+  {
+   "text": "The Voyagers were the first spacecraft to return high-resolution imagery of Jupiter and Saturn.",
+   "sources": [
+    "nasa_ld"
+   ]
+  },
+  {
+   "text": "In 2012 Voyager 1 became the first human-made spacecraft to enter interstellar space.",
+   "sources": [
+    "nasa_ld"
+   ]
+  },
+  {
+   "text": "Signals now take 24 hours to reach the spacecraft and 24 hours to reach Earth.",
+   "sources": [
+    "nasa_ld"
+   ]
+  },
+  {
+   "text": "The team has not received science and engineering data from Voyager 1 since Nov 14; the spacecraft is still sending its carrier signal and engineers continue to analyze the issue.",
+   "sources": [
+    "nasa_ld"
+   ]
+  },
+  {
+   "text": "Voyager 1 reached the milestone after more than 49 years of travel.",
+   "sources": [
+    "nasa_ld"
+   ]
+  }
+ ]
+}
