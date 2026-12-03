@@ -1,0 +1,224 @@
+{
+ "id": "c001-music-box",
+ "series": "Small Repairs",
+ "title": "The Music Box",
+ "kind": "cartoon",
+ "topic": "Small Repairs ep. 1: a clay repairman finds why a child's music box stopped (original fiction)",
+ "voice": "bm_george",
+ "lang": "en-gb",
+ "speed": 0.96,
+ "mood": "wonder",
+ "char": "Bram, chubby bald old clay man, round black glasses, white hair tufts, mustard yellow cardigan, navy trousers",
+ "style": "claymation stop-motion film still, plasticine with fingerprints, miniature handmade set, warm lamp light, soft bokeh",
+ "packaging": {
+  "first_frame_text": "Someone leaves a broken thing at my window",
+  "caption": "Small Repairs, ep. 1: The Music Box. An original clay short. AI-generated images and AI narration.",
+  "hashtags": [
+   "#claymation",
+   "#stopmotion",
+   "#shortfilm",
+   "#wholesome",
+   "#smallrepairs"
+  ],
+  "pinned_comment": "Original fiction. Images generated locally with an open model (SDXL + SDXL-Lightning), animated in 2.5D; AI narration. Part 2 next: The Watched Kettle."
+ },
+ "shots": [
+  {
+   "text": "Someone leaves a broken thing at my window every morning.",
+   "scene": "dented teal tin music box on dewy windowsill, teal wooden shutters, dawn light",
+   "bram": false,
+   "camera": "punch",
+   "sfx": "creak",
+   "seed": 1001
+  },
+  {
+   "text": "Toasters. Kites. Once, a violin.",
+   "scene": "broken old toaster, paper kite and violin piled on a wooden workbench",
+   "bram": false,
+   "camera": "drift",
+   "sfx": "clatter",
+   "seed": 1002
+  },
+  {
+   "text": "Today, a music box.",
+   "scene": "sitting at a wooden workbench under a brass lamp, holding up a small teal tin box, side view",
+   "bram": true,
+   "camera": "push",
+   "seed": 1003
+  },
+  {
+   "text": "The note said: \"My nan's. Stopped when I was six.\"",
+   "scene": "folded blank cream paper note tied with red string to a small teal tin box",
+   "bram": false,
+   "camera": "arc",
+   "seed": 1004
+  },
+  {
+   "text": "I'm Bram. Forty years in this window.",
+   "scene": "standing inside the glowing window of a tiny crooked clay shop at dawn, seen from the street, wide shot",
+   "bram": true,
+   "camera": "pullback",
+   "seed": 1005
+  },
+  {
+   "text": "Music boxes are simple: a drum, some pins, a steel comb.",
+   "scene": "open music box mechanism, big brass cylinder with pins, silver comb, macro close-up",
+   "bram": false,
+   "camera": "drift",
+   "sfx": "tick",
+   "seed": 1006
+  },
+  {
+   "text": "Wind it. Nothing.",
+   "scene": "big brass winding key on the side of a teal tin box, close-up",
+   "bram": false,
+   "camera": "punch",
+   "sfx": "click",
+   "seed": 1007
+  },
+  {
+   "text": "So I opened her up.",
+   "scene": "leaning over an open teal tin box on a workbench, looking down at it closely, brass lamp",
+   "bram": true,
+   "camera": "push",
+   "seed": 1008
+  },
+  {
+   "text": "Spring, fine. Pins, fine.",
+   "scene": "large coiled brass spring seen through a round magnifying glass, macro",
+   "bram": false,
+   "camera": "arc",
+   "sfx": "tick",
+   "seed": 1009
+  },
+  {
+   "text": "But something was wedged under the comb.",
+   "scene": "corner of blank paper stuck under a silver music box comb, dramatic side light",
+   "bram": false,
+   "camera": "punch",
+   "sfx": "sting",
+   "seed": 1010
+  },
+  {
+   "text": "Paper. Folded eight times.",
+   "scene": "small thick folded paper square on an oak workbench, spotlight",
+   "bram": false,
+   "camera": "drift",
+   "seed": 1011
+  },
+  {
+   "text": "A child's pencil.",
+   "scene": "cream paper with colourful crayon swirls, lying on wood",
+   "bram": false,
+   "camera": "push",
+   "sfx": "whoosh",
+   "seed": 1012
+  },
+  {
+   "text": "\"Nan, I hid this so your song never stops.\"",
+   "scene": "holding up a sheet of paper and reading it, warm lamp glow behind him, side view",
+   "bram": true,
+   "camera": "pullback",
+   "seed": 1013
+  },
+  {
+   "text": "Well.",
+   "scene": "close-up portrait, deadpan face, one eyebrow raised, workshop bokeh",
+   "bram": true,
+   "camera": "arc",
+   "seed": 1014
+  },
+  {
+   "text": "It did the exact opposite.",
+   "scene": "folded paper jammed in the silver comb of an open music box",
+   "bram": false,
+   "camera": "punch",
+   "sfx": "boink",
+   "seed": 1015
+  },
+  {
+   "text": "I laughed. Just a little.",
+   "scene": "laughing with eyes closed, hand on his belly, workbench, lamp glow",
+   "bram": true,
+   "camera": "drift",
+   "seed": 1016
+  },
+  {
+   "text": "Then I cleaned the comb, one tooth at a time.",
+   "scene": "small paintbrush on a silver music box comb, glowing dust, macro",
+   "bram": false,
+   "camera": "push",
+   "sfx": "tick",
+   "seed": 1017
+  },
+  {
+   "text": "A drop of oil. A quarter turn.",
+   "scene": "golden oil drop falling onto a brass gear, macro",
+   "bram": false,
+   "camera": "punch",
+   "sfx": "drip",
+   "seed": 1018
+  },
+  {
+   "text": "And there it was.",
+   "scene": "open music box glowing gold, rising sparkles, dark workshop",
+   "bram": false,
+   "camera": "pullback",
+   "sfx": "chime",
+   "seed": 1019
+  },
+  {
+   "text": "I pressed the note flat and tucked it in the lid, where songs can't get stuck.",
+   "scene": "blank paper note inside a red velvet music box lid, soft glow",
+   "bram": false,
+   "camera": "arc",
+   "sfx": "chime",
+   "seed": 1020
+  },
+  {
+   "text": "Next morning, the box was gone.",
+   "scene": "empty windowsill, teal shutters, morning mist",
+   "bram": false,
+   "camera": "drift",
+   "sfx": "birds",
+   "seed": 1021
+  },
+  {
+   "text": "In its place: cake, and a new note.",
+   "scene": "slice of cake on a plate beside a folded blank note, windowsill",
+   "bram": false,
+   "camera": "push",
+   "sfx": "clink",
+   "seed": 1022
+  },
+  {
+   "text": "\"It plays again. I'm six again. Thank you.\"",
+   "scene": "sitting at a table eating a slice of cake with a fork, crumbs on his cardigan, happy",
+   "bram": true,
+   "camera": "pullback",
+   "sfx": "chime",
+   "seed": 1023
+  },
+  {
+   "text": "I don't really fix things. I find what got stuck.",
+   "scene": "standing at a window looking out at the dawn, side view, warm rim light",
+   "bram": true,
+   "camera": "drift",
+   "seed": 1024
+  },
+  {
+   "text": "So tomorrow I'll open the shutters again, because...",
+   "scene": "teal wooden shutters swinging open, a new broken object on the sill, dawn",
+   "bram": false,
+   "camera": "punch",
+   "sfx": "creak",
+   "seed": 1025
+  }
+ ],
+ "ref": {
+  "prompt": "full body front view of a short chubby bald old clay man, round wire glasses, white tufts of hair above his ears, clean-shaven, mustard yellow knitted cardigan, navy blue apron, brown trousers, brown shoes, gentle smile",
+  "style": "claymation stop-motion character puppet, plasticine with fingerprints, studio photo, plain warm beige background, soft light",
+  "seed": 61
+ },
+ "ref_scale": 0.22
+}
