@@ -9,9 +9,9 @@ True things that feel impossible, documented by USGS/NASA/NOAA/NPS/USFS/Smithson
 - [x] The Moon drifts about 3.8 cm farther from Earth every year (NASA lunar laser ranging) -> f004
 - [ ] Great Basin bristlecone pines nearly 5,000 years old (USFS/NPS)
 - [ ] Synchronous fireflies of Great Smoky Mountains (NPS)
-- [ ] Voyager 1, still sending data from interstellar space (NASA/JPL)
+- [x] Voyager 1, one light-day from Earth (NASA/JPL) -> f006
 - [ ] Mammoth Cave, the longest known cave system (NPS)
 - [ ] Old Faithful and the supervolcano underneath Yellowstone (USGS/NPS)
-- [ ] General Sherman, largest tree by volume (NPS)
+- [x] General Sherman, largest tree by volume (NPS) -> f007
 - [ ] Kīlauea's 2018 eruption added new land to Hawaiʻi (USGS)
 - [ ] Hawaiʻi creeps toward Japan on the Pacific Plate (USGS)

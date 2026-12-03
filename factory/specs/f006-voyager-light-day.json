@@ -1,0 +1,206 @@
+{
+ "id": "f006-voyager-light-day",
+ "series": "STILL HERE",
+ "title": "One Light-Day Away",
+ "style": "kinetic",
+ "topic": "Voyager 1 reaches one light-day from Earth on 18 Nov 2026, 49 years after launch",
+ "mood": "wonder",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "move_offset": 2,
+ "cover": {
+  "scene": "s01",
+  "lines": [
+   "One light-day",
+   "away"
+  ]
+ },
+ "packaging": {
+  "first_frame_text": "Light takes a full day to reach it",
+  "caption": "On Nov 18, 2026, Voyager 1 became the first spacecraft one light-day from Earth: about 25.9 billion km. Signals take 24 hours each way. NASA photographs, depth-animated. AI narration.",
+  "hashtags": [
+   "#voyager1",
+   "#nasa",
+   "#space",
+   "#interstellar",
+   "#oddlight"
+  ],
+  "pinned_comment": "Source: NASA, 'NASA's Voyager 1 Makes History Reaching One Light-Day From Earth' (Release 26-098, Nov 19, 2026). Photos: NASA, NASA/JPL-Caltech, NASA/JPL/Björn Jónsson; public domain. AI narration."
+ },
+ "shots": [
+  {
+   "text": "Light from Earth now takes a full day to reach this spacecraft.",
+   "claims": [
+    "c_lightday"
+   ],
+   "image": {
+    "commons": "Voyager 1 Launch.jpg",
+    "license": "Public domain",
+    "credit": "NASA",
+    "page": "https://commons.wikimedia.org/wiki/File:Voyager_1_Launch.jpg"
+   }
+  },
+  {
+   "text": "Voyager one launched in nineteen seventy-seven, to fly past Jupiter and Saturn.",
+   "claims": [
+    "c_launch"
+   ],
+   "image": {
+    "commons": "Voyager 1 reencapsulated.jpg",
+    "license": "Public domain",
+    "credit": "NASA/KSC",
+    "page": "https://commons.wikimedia.org/wiki/File:Voyager_1_reencapsulated.jpg"
+   }
+  },
+  {
+   "text": "It sent back the first high-resolution pictures of those giant worlds.",
+   "claims": [
+    "c_images"
+   ],
+   "image": {
+    "commons": "Voyager 1 Image of Jupiter with Io and Europa.jpg",
+    "license": "Public domain",
+    "credit": "NASA / JPL / Björn Jónsson",
+    "page": "https://commons.wikimedia.org/wiki/File:Voyager_1_Image_of_Jupiter_with_Io_and_Europa.jpg"
+   }
+  },
+  {
+   "text": "Then it kept going. In twenty twelve, it became the first spacecraft to enter interstellar space.",
+   "claims": [
+    "c_2012"
+   ],
+   "image": {
+    "commons": "Jupiter from Voyager 1.jpg",
+    "license": "Public domain",
+    "credit": "NASA, Caltech/JPL",
+    "page": "https://commons.wikimedia.org/wiki/File:Jupiter_from_Voyager_1.jpg"
+   }
+  },
+  {
+   "text": "On November the eighteenth, twenty twenty-six, it reached about twenty-six billion kilometres from Earth. One light-day.",
+   "claims": [
+    "c_lightday"
+   ],
+   "pop": {
+    "text": "~26 BILLION KM",
+    "sub": "ONE LIGHT-DAY AWAY",
+    "says": "about twenty-six billion kilometres from Earth."
+   },
+   "image": {
+    "commons": "PIA23214.jpg",
+    "license": "Public domain",
+    "credit": "NASA/JPL-Caltech",
+    "page": "https://commons.wikimedia.org/wiki/File:PIA23214.jpg"
+   }
+  },
+  {
+   "text": "Now a command takes twenty-four hours to get there, and the reply takes twenty-four hours to come back.",
+   "claims": [
+    "c_delay"
+   ],
+   "pop": {
+    "text": "24 HOURS",
+    "sub": "EACH WAY",
+    "says": "twenty-four hours to get there,"
+   },
+   "image": {
+    "commons": "Deep Space Station 43 (DSS-43) Antenna.png",
+    "license": "Public domain",
+    "credit": "NASA/JPL-Caltech",
+    "page": "https://commons.wikimedia.org/wiki/File:Deep_Space_Station_43_(DSS-43)_Antenna.png"
+   }
+  },
+  {
+   "text": "As of NASA's November nineteenth update, its data had been quiet since November the fourteenth. Engineers could still hear its carrier signal, and were working on the problem.",
+   "claims": [
+    "c_quiet"
+   ],
+   "image": {
+    "commons": "Canberra Deep Dish Communications Complex - GPN-2000-000502.jpg",
+    "license": "Public domain",
+    "credit": "NASA",
+    "page": "https://commons.wikimedia.org/wiki/File:Canberra_Deep_Dish_Communications_Complex_-_GPN-2000-000502.jpg"
+   }
+  },
+  {
+   "text": "Forty-nine years after launch, light from home takes a full day to reach it.",
+   "claims": [
+    "c_49",
+    "c_lightday"
+   ],
+   "tail": 1.2,
+   "image": {
+    "commons": "Titan 3E with Voyager 1.jpg",
+    "license": "Public domain",
+    "credit": "NASA",
+    "page": "https://commons.wikimedia.org/wiki/File:Titan_3E_with_Voyager_1.jpg"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "nasa_ld",
+   "citation": "NASA, 'NASA's Voyager 1 Makes History Reaching One Light-Day From Earth', Release 26-098, Nov 19, 2026",
+   "url": "https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/",
+   "accessed": "2026-12-03"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c_lightday",
+   "text": "Voyager 1 reached one light-day from Earth (about 25.9 billion km / 16.1 billion miles; the distance light travels in 24 hours) on Nov 18, 2026.",
+   "sources": [
+    "nasa_ld"
+   ],
+   "note": "Narration rounds 25.9 to 'about twenty-six billion'"
+  },
+  {
+   "id": "c_launch",
+   "text": "Voyager 1 and 2 launched in 1977 to take advantage of a rare planetary alignment and visited Jupiter and Saturn.",
+   "sources": [
+    "nasa_ld"
+   ],
+   "note": "NASA release"
+  },
+  {
+   "id": "c_images",
+   "text": "The Voyagers were the first spacecraft to return high-resolution imagery of Jupiter and Saturn.",
+   "sources": [
+    "nasa_ld"
+   ],
+   "note": "NASA: 'the first to return high-resolution imagery'"
+  },
+  {
+   "id": "c_2012",
+   "text": "In 2012 Voyager 1 became the first human-made spacecraft to enter interstellar space.",
+   "sources": [
+    "nasa_ld"
+   ],
+   "note": "NASA release"
+  },
+  {
+   "id": "c_delay",
+   "text": "Signals now take 24 hours to reach the spacecraft and 24 hours to reach Earth.",
+   "sources": [
+    "nasa_ld"
+   ],
+   "note": "Quote from Suzanne Dodd in the release"
+  },
+  {
+   "id": "c_quiet",
+   "text": "The team has not received science and engineering data from Voyager 1 since Nov 14; the spacecraft is still sending its carrier signal and engineers continue to analyze the issue.",
+   "sources": [
+    "nasa_ld"
+   ],
+   "note": "NASA release"
+  },
+  {
+   "id": "c_49",
+   "text": "Voyager 1 reached the milestone after more than 49 years of travel.",
+   "sources": [
+    "nasa_ld"
+   ],
+   "note": "NASA: 'after more than 49 years of constant travel'"
+  }
+ ]
+}
