@@ -5,8 +5,8 @@ True things that feel impossible, documented by USGS/NASA/NOAA/NPS/USFS/Smithson
 - [x] Mount St. Helens fell sideways (1980) -> f001
 - [x] Racetrack Playa sailing stones, first seen moving in 2013 -> f002
 - [x] Pando, the aspen forest that is one organism -> f003
-- [ ] New Madrid earthquakes (1811-12) made the Mississippi flow backward (USGS)
-- [ ] The Moon drifts about 3.8 cm farther from Earth every year (NASA lunar laser ranging)
+- [x] New Madrid earthquakes (1811-12) made the Mississippi flow backward (USGS) -> f005
+- [x] The Moon drifts about 3.8 cm farther from Earth every year (NASA lunar laser ranging) -> f004
 - [ ] Great Basin bristlecone pines nearly 5,000 years old (USFS/NPS)
 - [ ] Synchronous fireflies of Great Smoky Mountains (NPS)
 - [ ] Voyager 1, still sending data from interstellar space (NASA/JPL)

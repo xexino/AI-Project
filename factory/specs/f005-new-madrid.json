@@ -1,0 +1,184 @@
+{
+ "id": "f005-new-madrid",
+ "series": "STILL HERE",
+ "title": "The River That Ran Backward?",
+ "topic": "The 1811-1812 New Madrid earthquakes: reports of the Mississippi flowing backward, and the birth of Reelfoot Lake",
+ "mood": "tense",
+ "voice": "bm_george",
+ "lang": "en-gb",
+ "move_offset": 6,
+ "cover": {
+  "scene": "s05",
+  "lines": [
+   "The river that",
+   "ran backward?"
+  ]
+ },
+ "packaging": {
+  "first_frame_text": "Did the Mississippi really run backward?",
+  "caption": "1811-1812: three earthquakes above magnitude 7 hit the New Madrid seismic zone. People said the Mississippi ran backward. That part may have been an illusion. The lake it left is real. Archive photographs, depth-animated.",
+  "hashtags": [
+   "#mississippiriver",
+   "#earthquake",
+   "#history",
+   "#geology",
+   "#oddlight"
+  ],
+  "pinned_comment": "Source: NASA Earth Observatory, 'A Lake Born out of an Earthquake' (Dec 22, 2023). Photos: M.L. Fuller/USGS via Popular Science Monthly (1906), U.S. National Archives aerial photographs, and Mason Brock (public domain). AI narration."
+ },
+ "shots": [
+  {
+   "text": "In eighteen twelve, people said the Mississippi River ran backward.",
+   "claims": [
+    "c_lore"
+   ],
+   "image": {
+    "commons": "PSM V69 D086 Sunken land formed by the new madrid earthquake in missouri.png",
+    "license": "Public domain",
+    "credit": "M.L. Fuller, USGS",
+    "page": "https://commons.wikimedia.org/wiki/File:PSM_V69_D086_Sunken_land_formed_by_the_new_madrid_earthquake_in_missouri.png"
+   }
+  },
+  {
+   "text": "Between December eighteen eleven and February eighteen twelve, three earthquakes stronger than magnitude seven struck near New Madrid, Missouri.",
+   "claims": [
+    "c_three"
+   ],
+   "image": {
+    "commons": "PSM V69 D087 Cypress growth in reelfoot lake tenn after new madrid earthquake.png",
+    "license": "Public domain",
+    "credit": "M.L. Fuller, USGS",
+    "page": "https://commons.wikimedia.org/wiki/File:PSM_V69_D087_Cypress_growth_in_reelfoot_lake_tenn_after_new_madrid_earthquake.png"
+   }
+  },
+  {
+   "text": "Witnesses saw trees uprooted, and the ground rise, fall, and crack open. People reported feeling it as far away as Boston and New Orleans.",
+   "claims": [
+    "c_witness"
+   ],
+   "image": {
+    "commons": "PSM V69 D084 Earthquake crack in new madrid region.png",
+    "license": "Public domain",
+    "credit": "M.L. Fuller, USGS",
+    "page": "https://commons.wikimedia.org/wiki/File:PSM_V69_D084_Earthquake_crack_in_new_madrid_region.png"
+   }
+  },
+  {
+   "text": "The last quake, on February the seventh, dammed the Reelfoot River, and water filled a low stretch of Tennessee.",
+   "claims": [
+    "c_feb7"
+   ],
+   "image": {
+    "commons": "Tennessee - Reelfoot Lake - NARA - 68149010.jpg",
+    "license": "Public domain",
+    "credit": "U.S. National Archives (NARA), aerial photograph",
+    "page": "https://commons.wikimedia.org/wiki/File:Tennessee_-_Reelfoot_Lake_-_NARA_-_68149010.jpg"
+   }
+  },
+  {
+   "text": "It became Reelfoot Lake. More than two centuries later, it is still there.",
+   "claims": [
+    "c_lake"
+   ],
+   "image": {
+    "commons": "Tennessee - Reelfoot Lake - NARA - 68148986.jpg",
+    "license": "Public domain",
+    "credit": "U.S. National Archives (NARA), aerial photograph",
+    "page": "https://commons.wikimedia.org/wiki/File:Tennessee_-_Reelfoot_Lake_-_NARA_-_68148986.jpg"
+   }
+  },
+  {
+   "text": "The shaking did briefly reroute the Mississippi. But the backward flow may have been an illusion, made by earthquake waves racing upriver.",
+   "claims": [
+    "c_reroute",
+    "c_illusion"
+   ],
+   "image": {
+    "commons": "Tennessee - Reelfoot Lake - NARA - 68148994 (page 1).jpg",
+    "license": "Public domain",
+    "credit": "U.S. National Archives (NARA), aerial photograph",
+    "page": "https://commons.wikimedia.org/wiki/File:Tennessee_-_Reelfoot_Lake_-_NARA_-_68148994_(page_1).jpg"
+   }
+  },
+  {
+   "text": "So maybe the river never really ran backward. But the lake it left behind is real.",
+   "claims": [
+    "c_lake",
+    "c_illusion"
+   ],
+   "tail": 1.2,
+   "image": {
+    "commons": "Reelfoot Lake Samburg.jpg",
+    "license": "Public domain",
+    "credit": "Mason Brock (Masebrock), released into the public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Reelfoot_Lake_Samburg.jpg"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "nasa_eo",
+   "citation": "NASA Earth Observatory, 'A Lake Born out of an Earthquake', Image of the Day, December 22, 2023",
+   "url": "https://science.nasa.gov/earth/earth-observatory/a-lake-born-out-of-an-earthquake-152214/",
+   "accessed": "2026-12-03"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c_lore",
+   "text": "Lore has it that the shaking made the Mississippi flow in reverse for a time.",
+   "sources": [
+    "nasa_eo"
+   ],
+   "note": "NASA EO; narration says 'people said', i.e. reports, not fact"
+  },
+  {
+   "id": "c_three",
+   "text": "Between December 1811 and February 1812, three earthquakes with magnitudes greater than 7 occurred in the New Madrid seismic zone.",
+   "sources": [
+    "nasa_eo"
+   ],
+   "note": "NASA EO"
+  },
+  {
+   "id": "c_witness",
+   "text": "Eyewitnesses near the epicenter described trees being uprooted and the ground rising, falling and cracking open; people in Boston, Detroit and New Orleans reportedly felt the shaking.",
+   "sources": [
+    "nasa_eo"
+   ],
+   "note": "NASA EO"
+  },
+  {
+   "id": "c_feb7",
+   "text": "The February 7, 1812 quake permanently dammed the Reelfoot River and directed water to fill a low-lying area, forming Reelfoot Lake (Tennessee).",
+   "sources": [
+    "nasa_eo"
+   ],
+   "note": "NASA EO"
+  },
+  {
+   "id": "c_lake",
+   "text": "More than two centuries later, Reelfoot Lake remains a persistent feature on the Tennessee landscape.",
+   "sources": [
+    "nasa_eo"
+   ],
+   "note": "NASA EO"
+  },
+  {
+   "id": "c_reroute",
+   "text": "The February 7, 1812 quake temporarily rerouted the Mississippi River.",
+   "sources": [
+    "nasa_eo"
+   ],
+   "note": "NASA EO"
+  },
+  {
+   "id": "c_illusion",
+   "text": "The reported reverse flow may have been an illusion from earthquake-generated water waves traveling upriver.",
+   "sources": [
+    "nasa_eo"
+   ],
+   "note": "NASA EO"
+  }
+ ]
+}
