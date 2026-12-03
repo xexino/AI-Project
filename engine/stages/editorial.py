@@ -11,7 +11,8 @@ from ..util import EngineError, atomic_write_json, atomic_write_text
 
 def research(ctx: Context) -> dict:
     d = ctx.project.data
-    if not d["sources"]:
+    fiction = all(s.get("non_factual") for s in d["scenes"] if s.get("text", "").strip())
+    if not d["sources"] and not fiction:                 # original fiction (every narrated scene non_factual) needs no sources
         llm = ctx.provider("llm", "manual")
         llm.generate(f"Collect reliable sources about: {d['topic']}")  # manual provider raises a clear error
     out = ctx.work("editorial", "sources.json")
