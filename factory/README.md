@@ -13,3 +13,4 @@ Rendered by GitHub Actions from `factory/specs` (code branches). AI narration; p
 | [f007-general-sherman.mp4](f007-general-sherman.mp4) | The Biggest Tree on Earth, by Volume | 43.2 s | 25/25 |
 | [f008-kilauea-new-land.mp4](f008-kilauea-new-land.mp4) | The Island That Grew | 50.2 s | 25/25 |
 | [f009-mammoth-cave.mp4](f009-mammoth-cave.mp4) | Four Hundred Miles Under Kentucky | 52.7 s | 25/25 |
+| [f010-old-faithful.mp4](f010-old-faithful.mp4) | The Geyser You Can Predict | 43.6 s | 25/25 |

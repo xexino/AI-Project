@@ -1,0 +1,74 @@
+{
+ "id": "f010-old-faithful",
+ "title": "The Geyser You Can Predict",
+ "series": "STILL HERE",
+ "duration_s": 43.6,
+ "qc": "25/25",
+ "packaging": {
+  "first_frame_text": "Rangers can predict this geyser",
+  "caption": "Old Faithful, Yellowstone: eruptions of 1.5-5 minutes, up to 8,400 gallons, predicted by rangers (about 90% within 10 minutes). NPS figures; NPS photographs, depth-animated. AI narration.",
+  "hashtags": [
+   "#oldfaithful",
+   "#yellowstone",
+   "#geyser",
+   "#nationalpark",
+   "#oddlight"
+  ],
+  "pinned_comment": "Sources: National Park Service, Yellowstone, 'Old Faithful' and 'Hydrothermal Features'. Photos: Yellowstone National Park / NPS, public domain. AI narration."
+ },
+ "ai_disclosure": "AI narration voice (Kokoro). Public-domain photographs, depth-animated: not original footage.",
+ "image_credits": [
+  "NPS / Jacob W. Frank",
+  "NPS / Jim Peaco",
+  "Yellowstone National Park (NPS)"
+ ],
+ "sources": [
+  {
+   "citation": "National Park Service, Yellowstone National Park, 'Old Faithful' (Explore Old Faithful)",
+   "url": "https://www.nps.gov/yell/planyourvisit/exploreoldfaithful.htm"
+  },
+  {
+   "citation": "National Park Service, Yellowstone National Park, 'Hydrothermal Features'",
+   "url": "https://www.nps.gov/yell/learn/nature/hydrothermal-features.htm"
+  }
+ ],
+ "claims": [
+  {
+   "text": "Old Faithful can be predicted with a 90 percent confidence rate within a 10-minute variation.",
+   "sources": [
+    "nps_hydro"
+   ]
+  },
+  {
+   "text": "Eruptions normally last 1.5 to 5 minutes and expel 3,700 to 8,400 gallons of water; water at the vent is 203 F.",
+   "sources": [
+    "nps_of"
+   ]
+  },
+  {
+   "text": "Yellowstone possesses close to 60 percent of the world's geysers.",
+   "sources": [
+    "nps_of"
+   ]
+  },
+  {
+   "text": "Because of changes in circulation from the 1959 Hebgen Lake and 1983 Borah Peak earthquakes and other quakes, the average interval has been lengthening.",
+   "sources": [
+    "nps_hydro",
+    "nps_of"
+   ]
+  },
+  {
+   "text": "As of January 2025 the median interval is 102 minutes plus or minus 10 minutes.",
+   "sources": [
+    "nps_of"
+   ]
+  },
+  {
+   "text": "Yellowstone has more than 10,000 hydrothermal features, of which more than 500 are geysers.",
+   "sources": [
+    "nps_hydro"
+   ]
+  }
+ ]
+}
