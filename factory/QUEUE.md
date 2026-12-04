@@ -15,9 +15,9 @@ True things that feel impossible, documented by USGS/NASA/NOAA/NPS/USFS/Smithson
 - [x] General Sherman, largest tree by volume (NPS) -> f007
 - [x] Kīlauea's 2018 eruption added new land to Hawaiʻi (USGS) -> f008
 - [x] Hawaiian hotspot: every island born in the same spot (USGS) -> f011
-- [ ] Grand Prismatic Spring's rainbow is made by microbes (NPS)
+- [x] Grand Prismatic Spring's colours are made by microbes (NPS) -> f012
 - [ ] Devils Tower's giant rock columns (NPS/USGS)
-- [ ] Crater Lake, the deepest lake in the US, filled only by rain and snow (NPS)
+- [x] Crater Lake, the deepest lake in the US, filled only by rain and snow (NPS) -> f013
 - [ ] Carlsbad Caverns' nightly bat flight (NPS)
 - [ ] Petrified Forest: logs turned to stone (NPS)
 - [ ] White Sands: the world's largest gypsum dunefield (NPS)

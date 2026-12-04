@@ -1,0 +1,187 @@
+{
+ "id": "f012-grand-prismatic",
+ "series": "STILL HERE",
+ "title": "The Rainbow That Is Alive",
+ "style": "kinetic",
+ "topic": "Grand Prismatic Spring, Yellowstone: its colour bands are made by heat-loving microbes (thermophiles)",
+ "mood": "wonder",
+ "voice": "am_michael",
+ "lang": "en-us",
+ "move_offset": 2,
+ "cover": {
+  "scene": "s01",
+  "lines": [
+   "The rainbow",
+   "that is alive"
+  ]
+ },
+ "packaging": {
+  "first_frame_text": "These bright colours are alive",
+  "caption": "Grand Prismatic Spring, Yellowstone: 370 ft across, 121+ ft deep. Its bright bands are mats of trillions of heat-loving microbes, each type living at its own temperature. NPS figures; NPS/USGS photographs, depth-animated. AI narration.",
+  "hashtags": [
+   "#yellowstone",
+   "#grandprismatic",
+   "#microbes",
+   "#nature",
+   "#oddlight"
+  ],
+  "pinned_comment": "Sources: National Park Service, Yellowstone, 'Hydrothermal Features' and 'Old Faithful' (Midway Geyser Basin). Photos: NPS and USGS, public domain. AI narration."
+ },
+ "shots": [
+  {
+   "text": "The bright colours around this hot spring are alive.",
+   "claims": [
+    "c_microbes"
+   ],
+   "image": {
+    "commons": "Grand prismatic spring.jpg",
+    "license": "Public domain",
+    "credit": "Jim Peaco, National Park Service",
+    "page": "https://commons.wikimedia.org/wiki/File:Grand_prismatic_spring.jpg"
+   }
+  },
+  {
+   "text": "This is Grand Prismatic Spring, the largest hot spring in Yellowstone.",
+   "claims": [
+    "c_gp"
+   ],
+   "image": {
+    "commons": "Grand Prismatic Spring (121040).jpg",
+    "license": "Public domain",
+    "credit": "USGS",
+    "page": "https://commons.wikimedia.org/wiki/File:Grand_Prismatic_Spring_(121040).jpg"
+   }
+  },
+  {
+   "text": "It's three hundred and seventy feet across, and more than a hundred and twenty-one feet deep.",
+   "claims": [
+    "c_gp"
+   ],
+   "pop": {
+    "text": "370 FT",
+    "sub": "ACROSS",
+    "says": "three hundred and seventy feet across,"
+   },
+   "image": {
+    "commons": "Grand Prismatic Spring and Excelsior Geyser Crater steaming on a spring morning (42107875492).jpg",
+    "license": "Public domain",
+    "credit": "Yellowstone National Park (NPS)",
+    "page": "https://commons.wikimedia.org/wiki/File:Grand_Prismatic_Spring_and_Excelsior_Geyser_Crater_steaming_on_a_spring_morning_(42107875492).jpg"
+   }
+  },
+  {
+   "text": "The bright bands around it are made by microbes called thermophiles. Heat lovers.",
+   "claims": [
+    "c_microbes"
+   ],
+   "image": {
+    "commons": "Midway Geyser Basin (8284587241).jpg",
+    "license": "Public domain",
+    "credit": "Yellowstone National Park (NPS)",
+    "page": "https://commons.wikimedia.org/wiki/File:Midway_Geyser_Basin_(8284587241).jpg"
+   }
+  },
+  {
+   "text": "Each one is far too small to see. But trillions of them grow together into mats of colour, here and at the crater next door.",
+   "claims": [
+    "c_microbes"
+   ],
+   "pop": {
+    "text": "TRILLIONS",
+    "sub": "OF MICROBES",
+    "says": "trillions of them"
+   },
+   "image": {
+    "commons": "Excelsior Geyser Crater (52374871799).jpg",
+    "license": "Public domain",
+    "credit": "NPS / Jacob W. Frank",
+    "page": "https://commons.wikimedia.org/wiki/File:Excelsior_Geyser_Crater_(52374871799).jpg"
+   }
+  },
+  {
+   "text": "Different kinds live at different temperatures, so each colour marks where one group's limit is reached and the next takes over.",
+   "claims": [
+    "c_bands"
+   ],
+   "image": {
+    "commons": "Excelsior Geyser Crater on a spring afternoon (52873158183).jpg",
+    "license": "Public domain",
+    "credit": "Yellowstone National Park (NPS)",
+    "page": "https://commons.wikimedia.org/wiki/File:Excelsior_Geyser_Crater_on_a_spring_afternoon_(52873158183).jpg"
+   }
+  },
+  {
+   "text": "And the deep blue middle? In deep, clear springs, that's sunlight. Blue is scattered the most.",
+   "claims": [
+    "c_blue"
+   ],
+   "image": {
+    "commons": "People explore the boardwalks at Grand Prismatic Spring (54642491836).jpg",
+    "license": "Public domain",
+    "credit": "Yellowstone National Park (NPS)",
+    "page": "https://commons.wikimedia.org/wiki/File:People_explore_the_boardwalks_at_Grand_Prismatic_Spring_(54642491836).jpg"
+   }
+  },
+  {
+   "text": "So next time you see this rainbow from above, remember: its bright bands are alive.",
+   "claims": [
+    "c_microbes"
+   ],
+   "tail": 1.2,
+   "image": {
+    "commons": "Grand prismatic spring.jpg",
+    "license": "Public domain",
+    "credit": "Jim Peaco, National Park Service",
+    "page": "https://commons.wikimedia.org/wiki/File:Grand_prismatic_spring.jpg"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "nps_hydro",
+   "citation": "National Park Service, Yellowstone National Park, 'Hydrothermal Features'",
+   "url": "https://www.nps.gov/yell/learn/nature/hydrothermal-features.htm",
+   "accessed": "2026-12-04"
+  },
+  {
+   "id": "nps_of",
+   "citation": "National Park Service, Yellowstone National Park, 'Old Faithful' (Midway Geyser Basin section)",
+   "url": "https://www.nps.gov/yell/planyourvisit/exploreoldfaithful.htm",
+   "accessed": "2026-12-04"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c_gp",
+   "text": "Grand Prismatic Spring, Yellowstone's largest hot spring, is 370 feet (113 m) in diameter and more than 121 feet (37 m) deep.",
+   "sources": [
+    "nps_of"
+   ],
+   "note": "NPS Old Faithful page, Midway Geyser Basin section"
+  },
+  {
+   "id": "c_microbes",
+   "text": "Many of the bright colours in Yellowstone's hydrothermal basins come from thermophiles; individually invisible, trillions grouped together appear as mats of colour.",
+   "sources": [
+    "nps_hydro"
+   ],
+   "note": "NPS hydrothermal page; 'most of the colours' = the bands, the blue centre is explained separately"
+  },
+  {
+   "id": "c_bands",
+   "text": "Different types of thermophiles live at different specific temperatures; distinct gradations of colour appear where one group's temperature limit is reached and another takes over.",
+   "sources": [
+    "nps_hydro"
+   ],
+   "note": "NPS hydrothermal page"
+  },
+  {
+   "id": "c_blue",
+   "text": "The intense blue of some springs results when sunlight passes into their deep, clear water; blue is scattered the most.",
+   "sources": [
+    "nps_hydro"
+   ],
+   "note": "NPS hydrothermal page (general explanation)"
+  }
+ ]
+}
