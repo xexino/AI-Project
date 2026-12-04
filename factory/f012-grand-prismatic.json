@@ -1,0 +1,62 @@
+{
+ "id": "f012-grand-prismatic",
+ "title": "The Rainbow That Is Alive",
+ "series": "STILL HERE",
+ "duration_s": 48.7,
+ "qc": "25/25",
+ "packaging": {
+  "first_frame_text": "These bright colours are alive",
+  "caption": "Grand Prismatic Spring, Yellowstone: 370 ft across, 121+ ft deep. Its bright bands are mats of trillions of heat-loving microbes, each type living at its own temperature. NPS figures; NPS/USGS photographs, depth-animated. AI narration.",
+  "hashtags": [
+   "#yellowstone",
+   "#grandprismatic",
+   "#microbes",
+   "#nature",
+   "#oddlight"
+  ],
+  "pinned_comment": "Sources: National Park Service, Yellowstone, 'Hydrothermal Features' and 'Old Faithful' (Midway Geyser Basin). Photos: NPS and USGS, public domain. AI narration."
+ },
+ "ai_disclosure": "AI narration voice (Kokoro). Public-domain photographs, depth-animated: not original footage.",
+ "image_credits": [
+  "Jim Peaco, National Park Service",
+  "NPS / Jacob W. Frank",
+  "USGS",
+  "Yellowstone National Park (NPS)"
+ ],
+ "sources": [
+  {
+   "citation": "National Park Service, Yellowstone National Park, 'Hydrothermal Features'",
+   "url": "https://www.nps.gov/yell/learn/nature/hydrothermal-features.htm"
+  },
+  {
+   "citation": "National Park Service, Yellowstone National Park, 'Old Faithful' (Midway Geyser Basin section)",
+   "url": "https://www.nps.gov/yell/planyourvisit/exploreoldfaithful.htm"
+  }
+ ],
+ "claims": [
+  {
+   "text": "Grand Prismatic Spring, Yellowstone's largest hot spring, is 370 feet (113 m) in diameter and more than 121 feet (37 m) deep.",
+   "sources": [
+    "nps_of"
+   ]
+  },
+  {
+   "text": "Many of the bright colours in Yellowstone's hydrothermal basins come from thermophiles; individually invisible, trillions grouped together appear as mats of colour.",
+   "sources": [
+    "nps_hydro"
+   ]
+  },
+  {
+   "text": "Different types of thermophiles live at different specific temperatures; distinct gradations of colour appear where one group's temperature limit is reached and another takes over.",
+   "sources": [
+    "nps_hydro"
+   ]
+  },
+  {
+   "text": "The intense blue of some springs results when sunlight passes into their deep, clear water; blue is scattered the most.",
+   "sources": [
+    "nps_hydro"
+   ]
+  }
+ ]
+}

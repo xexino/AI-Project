@@ -1,0 +1,79 @@
+{
+ "id": "f013-crater-lake",
+ "title": "The Lake No River Fills",
+ "series": "STILL HERE",
+ "duration_s": 50.7,
+ "qc": "25/25",
+ "packaging": {
+  "first_frame_text": "No river flows into this lake",
+  "caption": "Crater Lake, Oregon: 1,943 ft deep, the deepest lake in the US, sitting in the caldera of Mount Mazama, which collapsed 7,700 years ago. No inlets or outlets: rain and snow fill it. NPS/USGS figures; NPS and CC0 photographs, depth-animated. AI narration.",
+  "hashtags": [
+   "#craterlake",
+   "#oregon",
+   "#volcano",
+   "#nationalpark",
+   "#oddlight"
+  ],
+  "pinned_comment": "Sources: National Park Service, 'Crater Lake' and Crater Lake NP home page; USGS Fact Sheet 092-02, 'Mount Mazama and Crater Lake'. Photos: NPS (public domain) and Vulturesong (CC0). AI narration."
+ },
+ "ai_disclosure": "AI narration voice (Kokoro). Public-domain photographs, depth-animated: not original footage.",
+ "image_credits": [
+  "National Park Service",
+  "Vulturesong"
+ ],
+ "sources": [
+  {
+   "citation": "National Park Service, 'Crater Lake' (place page)",
+   "url": "https://www.nps.gov/places/crater-lake.htm"
+  },
+  {
+   "citation": "National Park Service, Crater Lake National Park (home page)",
+   "url": "https://www.nps.gov/crla/index.htm"
+  },
+  {
+   "citation": "USGS Fact Sheet 092-02, 'Mount Mazama and Crater Lake: Growth and Destruction of a Cascades Volcano'",
+   "url": "https://pubs.usgs.gov/fs/2002/fs092-02/"
+  }
+ ],
+ "claims": [
+  {
+   "text": "Crater Lake, 1,943 ft (592 m) deep, is the deepest lake in the United States.",
+   "sources": [
+    "nps_place",
+    "nps_home"
+   ]
+  },
+  {
+   "text": "The caldera formed when the 12,000-ft Mount Mazama collapsed 7,700 years ago following a large eruption.",
+   "sources": [
+    "nps_place",
+    "usgs_fs"
+   ]
+  },
+  {
+   "text": "So much molten rock was expelled that the summit collapsed into a caldera about 5 miles (8 km) in diameter and one mile (1.6 km) deep.",
+   "sources": [
+    "usgs_fs"
+   ]
+  },
+  {
+   "text": "Rain and snowmelt began to fill the caldera after the eruption.",
+   "sources": [
+    "usgs_fs",
+    "nps_home"
+   ]
+  },
+  {
+   "text": "Annual average snowfall is 42 feet (13 m); average precipitation 67 inches supplies the lake.",
+   "sources": [
+    "nps_place"
+   ]
+  },
+  {
+   "text": "There are no inlets or outlets; evaporation and seepage prevent the lake from becoming any deeper.",
+   "sources": [
+    "nps_place"
+   ]
+  }
+ ]
+}
