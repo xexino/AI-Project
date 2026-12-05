@@ -4,7 +4,7 @@
 name: factory
 on:
   push:
-    branches: [claude/tender-dirac-duack6]
+    branches: [claude/tender-dirac-duack6, codex/factory-download-retries]
     paths: ["factory/specs/**", "tools/factory/**", ".github/workflows/factory.yml"]
   workflow_dispatch:
     inputs:
