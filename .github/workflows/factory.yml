@@ -50,6 +50,7 @@ jobs:
             productions
             assets
             requirements.txt
+            requirements-core.txt
       - uses: actions/setup-python@v5
         with: {python-version: "3.12", cache: pip}
       - name: ffmpeg
@@ -92,6 +93,7 @@ jobs:
             productions
             assets
             requirements.txt
+            requirements-core.txt
       - uses: actions/setup-python@v5
         with: {python-version: "3.12", cache: pip}
       - uses: actions/setup-node@v4
@@ -127,6 +129,7 @@ jobs:
             tools/factory
             assets
             requirements.txt
+            requirements-core.txt
       - uses: actions/setup-python@v5
         with: {python-version: "3.12", cache: pip}
       - uses: actions/setup-node@v4
