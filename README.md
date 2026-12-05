@@ -19,6 +19,7 @@ python -m engine produce --project productions/002-tunguska
 - Installation: [docs/INSTALL.md](docs/INSTALL.md)
 - Pipeline and resumability: [docs/pipeline.md](docs/pipeline.md)
 - QC rules: [docs/qc.md](docs/qc.md)
+- Talking-avatar generation: [docs/avatar.md](docs/avatar.md)
 - Layout: `engine/` (Python package and the `three/` renderer), `productions/<id>/` (project.json, scenes, assets.json), `customers/<id>/` (brand), `tests/`, `.github/workflows/ci.yml`
 
 ## Phase 1 deliverables
