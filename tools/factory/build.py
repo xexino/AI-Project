@@ -121,8 +121,14 @@ def image_url(img: dict, width: int = 1920) -> str:
 
 
 def fetch(url: str, dest: Path) -> None:
-    """Download with patient back-off: Wikimedia answers bursts with HTTP 429, so retry for up to ~25 minutes."""
+    """Download an image, retrying transient failures but failing fast on bad source URLs.
+
+    Wikimedia can rate-limit bursts (429), so retry rate limits and network errors.
+    Permanent client errors such as 404 and ordinary 403 responses need a corrected
+    source, not another 20 minutes of retries.
+    """
     import random
+    retryable_statuses = {408, 425, 429, 500, 502, 503, 504}
     for attempt in range(9):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA})
@@ -132,10 +138,22 @@ def fetch(url: str, dest: Path) -> None:
                 raise RuntimeError(f"suspiciously small download ({len(data)} bytes)")
             dest.write_bytes(data)
             return
-        except Exception as e:  # rate limits (429) and transient errors: back off
-            if attempt == 8:
-                raise RuntimeError(f"download failed for {url}: {e}")
-            time.sleep(min(300, 10 * 2 ** attempt) + random.uniform(0, 10))
+        except urllib.error.HTTPError as e:
+            headers = e.headers or {}
+            rate_limited_403 = e.code == 403 and (
+                bool(headers.get("Retry-After")) or headers.get("X-RateLimit-Remaining") == "0"
+            )
+            if e.code not in retryable_statuses and not rate_limited_403:
+                raise RuntimeError(
+                    f"permanent HTTP {e.code} downloading {url}; verify the source URL "
+                    "and that the image is publicly accessible"
+                ) from e
+            error = e
+        except (urllib.error.URLError, TimeoutError, ConnectionError, OSError) as e:
+            error = e
+        if attempt == 8:
+            raise RuntimeError(f"download failed after {attempt + 1} attempts for {url}: {error}") from error
+        time.sleep(min(300, 10 * 2 ** attempt) + random.uniform(0, 10))
 
 
 def build(spec: dict, do_fetch: bool, depth_py: str | None) -> Path:
