@@ -20,7 +20,10 @@ jobs:
       - uses: actions/checkout@v4
       - id: p
         run: |
-          git fetch --depth=1 origin videos && done=$(git ls-tree -r --name-only FETCH_HEAD -- factory | sed -n 's#^factory/\(f[0-9][^/]*\)\.mp4$#\1#p' | tr '\n' ' ') || done=""
+          git fetch --depth=1 origin videos
+          done_videos=$(git ls-tree -r --name-only FETCH_HEAD -- factory | sed -n 's#^factory/\\(f[0-9][^/]*\\)\\.mp4$#\\1#p' | tr '\\n' ' ')
+          done_branch=$(git ls-tree -r --name-only HEAD -- factory | sed -n 's#^factory/\\(f[0-9][^/]*\\)\\.mp4$#\\1#p' | tr '\\n' ' ')
+          done="$done_videos $done_branch"
           echo "already rendered: $done"
           echo "ids=$(python3 tools/factory/plan.py --done "$done" --only "${{ inputs.specs }}")" >> "$GITHUB_OUTPUT"
   prep:                           # photos, depth maps, narration, word timing
