@@ -1,0 +1,92 @@
+{
+ "id": "m002-safety-last",
+ "title": "No Trick Shots",
+ "series": "ONE TAKE",
+ "duration_s": 39.9,
+ "qc": "25/25",
+ "packaging": {
+  "first_frame_text": "No trick shots. He was really up there.",
+  "caption": "Safety Last! (1923): no mirrors, no glass shots, no double exposures. The crew filmed on top of real buildings with a padded platform below. Picture from a public-domain print on the Internet Archive; new music; AI narration.",
+  "hashtags": [
+   "#silentfilm",
+   "#safetylast",
+   "#filmhistory",
+   "#stunts",
+   "#oddlight"
+  ],
+  "pinned_comment": "Film: Safety Last! (1923), dir. Fred Newmeyer and Sam Taylor, public domain in the US (published before 1931). Facts: Richard W. Bann, 'Safety Last', National Film Registry essay, Library of Congress. Picture only, from archive.org/details/silent-safety-last; music is new; AI narration."
+ },
+ "ai_disclosure": "AI narration voice (Kokoro). Picture only from a public-domain film print; original synth score.",
+ "film": {
+  "title": "Safety Last!",
+  "year": 1923,
+  "director": "Fred Newmeyer, Sam Taylor",
+  "credit": "Safety Last! (1923), directed by Fred Newmeyer and Sam Taylor, produced by Hal Roach. Public domain in the US.",
+  "pd_basis": "Published in the United States in 1923: published before 1931, copyright expired (in the public domain since 1 January 2019)",
+  "pd_checked": [
+   "https://copyright.cornell.edu/publicdomain",
+   "https://www.loc.gov/static/programs/national-film-preservation-board/documents/safety_last.pdf",
+   "https://archive.org/details/silent-safety-last"
+  ],
+  "source": {
+   "url": "https://archive.org/download/silent-safety-last/Safety%20Last%21.mp4",
+   "page": "https://archive.org/details/silent-safety-last",
+   "license_field": "item in the Internet Archive silent_films collection, date 1923-04-01 (checked 2026-12-05)"
+  },
+  "audio": "stripped",
+  "notes": "Only the film's title and the performers' names appear in captions; no studio or estate logos. The performer's look is used only as it appears in the public-domain picture."
+ },
+ "image_credits": [
+  "Safety Last! (1923), directed by Fred Newmeyer and Sam Taylor, produced by Hal Roach. Public domain in the US."
+ ],
+ "sources": [
+  {
+   "citation": "Richard W. Bann, 'Safety Last', National Film Registry essay, Library of Congress",
+   "url": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/safety_last.pdf"
+  }
+ ],
+ "claims": [
+  {
+   "text": "There was no trick photography in Safety Last!: no mirrors, animation, glass shots, double exposures or rear-screen projection.",
+   "sources": [
+    "loc_bann"
+   ]
+  },
+  {
+   "text": "Most of the time we are watching Harold Lloyd perform these feats, always as high above the street as he appears to be; Bill Strother doubled for certain stunts.",
+   "sources": [
+    "loc_bann"
+   ]
+  },
+  {
+   "text": "Harold Lloyd actually hated heights.",
+   "sources": [
+    "loc_bann"
+   ]
+  },
+  {
+   "text": "The crew worked on top of several successively taller buildings, keeping the street below in full view.",
+   "sources": [
+    "loc_bann"
+   ]
+  },
+  {
+   "text": "Cameras were angled to miss the safety platform below; anyone who fell would drop two or three stories onto thick mattresses.",
+   "sources": [
+    "loc_bann"
+   ]
+  },
+  {
+   "text": "The crew dropped a dummy onto a platform to test it; it bounced off and down into the street.",
+   "sources": [
+    "loc_bann"
+   ]
+  },
+  {
+   "text": "A prop bomb had exploded in Lloyd's hand, costing him the thumb and forefinger of his right hand, concealed by gloves.",
+   "sources": [
+    "loc_bann"
+   ]
+  }
+ ]
+}
