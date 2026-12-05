@@ -11,13 +11,17 @@ on:
       specs: {description: "space-separated spec ids to (re)render; blank = every spec without a video", required: false, default: ""}
 permissions:
   contents: write
-concurrency: {group: "factory-${{ github.ref }}", cancel-in-progress: false}
+concurrency: {group: "factory-${{ github.ref }}", cancel-in-progress: true}
 jobs:
   plan:
     runs-on: ubuntu-latest
     outputs: {ids: "${{ steps.p.outputs.ids }}"}
     steps:
       - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            factory/specs
+            tools/factory
       - id: p
         run: |
           git fetch --depth=1 origin videos
@@ -37,6 +41,15 @@ jobs:
       matrix: {id: "${{ fromJSON(needs.plan.outputs.ids) }}"}
     steps:
       - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            factory/specs
+            tools/factory
+            tools/stills
+            engine
+            productions
+            assets
+            requirements.txt
       - uses: actions/setup-python@v5
         with: {python-version: "3.12", cache: pip}
       - name: ffmpeg
@@ -73,6 +86,12 @@ jobs:
       matrix: {id: "${{ fromJSON(needs.plan.outputs.ids) }}", part: [0, 1, 2, 3, 4, 5, 6, 7]}
     steps:
       - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            engine
+            productions
+            assets
+            requirements.txt
       - uses: actions/setup-python@v5
         with: {python-version: "3.12", cache: pip}
       - uses: actions/setup-node@v4
@@ -101,6 +120,13 @@ jobs:
       matrix: {id: "${{ fromJSON(needs.plan.outputs.ids) }}"}
     steps:
       - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            engine
+            productions
+            tools/factory
+            assets
+            requirements.txt
       - uses: actions/setup-python@v5
         with: {python-version: "3.12", cache: pip}
       - uses: actions/setup-node@v4
@@ -142,8 +168,10 @@ jobs:
       - name: Commit to this isolated studio branch
         run: |
           ls new/*.mp4 >/dev/null 2>&1 || { echo "nothing passed QC"; exit 0; }
-          git clone -q --depth 1 --branch "${GITHUB_REF_NAME}" "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" vb
-          cd vb && mkdir -p factory && cp ../new/* factory/
+          git clone -q --filter=blob:none --depth 1 --sparse --branch "${GITHUB_REF_NAME}" "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" vb
+          cd vb
+          git sparse-checkout set --no-cone '/factory/*.json' '/factory/README.md'
+          mkdir -p factory && cp ../new/* factory/
           python3 - <<'PY'
           import json, pathlib
           rows = []
@@ -155,5 +183,7 @@ jobs:
               "| Video | Title | Length | QC |\n|---|---|---|---|\n" + "\n".join(rows) + "\n")
           PY
           git config user.name "oddlight-factory[bot]"; git config user.email "factory@users.noreply.github.com"
-          git add factory && git commit -q -m "factory: $(ls ../new/*.mp4 | xargs -n1 basename | tr '\n' ' ')"
+          git add factory/*.json factory/README.md
+          git add -f factory/*.mp4 factory/*.jpg 2>/dev/null || true
+          git commit -q -m "factory: $(ls ../new/*.mp4 | xargs -n1 basename | tr '\n' ' ')"
           for i in 1 2 3 4; do git push -q origin videos && break; git pull -q --no-rebase --no-edit origin videos; sleep $((i*5)); done
