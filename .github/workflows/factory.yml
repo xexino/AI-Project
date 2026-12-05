@@ -1,6 +1,6 @@
 # ODDLIGHT factory: renders every spec in factory/specs/ that has no video yet, on free GitHub-hosted runners
 # (public repository), and commits the QC-passed MP4s to the `videos` branch under factory/.
-# It never posts anything anywhere. Failed renders upload their logs as artifacts and are retried on the next push.
+# Isolated studio runs publish only to this branch; they never post or write to Claude's branch or videos. Failed renders upload logs.
 name: factory
 on:
   push:
