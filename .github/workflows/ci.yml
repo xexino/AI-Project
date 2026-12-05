@@ -8,6 +8,17 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            engine
+            tests
+            productions
+            customers
+            factory/specs
+            assets
+            requirements-dev.txt
+            requirements-core.txt
+            requirements.txt
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
