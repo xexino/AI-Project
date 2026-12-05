@@ -35,3 +35,17 @@ True things that feel impossible, documented by USGS/NASA/NOAA/NPS/USFS/Smithson
 - [ ] Yellowstone's grizzlies and the 1988 fires: how the forest regrew (NPS)
 - [ ] Kilauea's lava lake and Pele's hair (USGS)
 - [ ] The Great Salt Lake is pink in its north arm because of microbes (USGS)
+
+## football
+Facts only from governing bodies (The FA, IFAB, FIFA, national FAs) or peer-reviewed work; images only PD/CC0 (check the
+Commons licence field: most player photos are CC BY-SA and NOT allowed; pre-1900 engravings, annuals and match notices are).
+- [x] Scotland 0-0 England, 1872: the first official international (The FA history) -> f020
+- [x] 1863: football's first FA laws allowed catching the ball, and banned hacking (The FA history) -> f021
+- [ ] The penalty kick arrived in 1891 (IFAB Laws history)
+- [ ] Until 1912 goalkeepers could handle the ball anywhere in their own half (IFAB Laws history)
+- [ ] The first FA Cup Final, 1872: Wanderers 1-0 Royal Engineers at the Oval before 2,000 people (The FA history)
+- [ ] The Football League began in 1888 with 12 clubs, after just two meetings (The FA history)
+- [ ] Referee and linesmen became the on-field officials only in 1891 (IFAB Laws history)
+- [ ] FIFA was founded in Paris in 1904 (FIFA / The FA history)
+- [ ] Substitutes: for decades only injured players could be replaced, and only in friendlies (IFAB Laws history)
+- [ ] The halfway line, goal area, penalty area and penalty mark have barely changed since 1902 (IFAB Laws history)
