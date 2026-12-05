@@ -92,6 +92,7 @@ jobs:
           sparse-checkout: |
             engine
             productions
+            customers
             assets
             requirements.txt
             requirements-core.txt
@@ -127,6 +128,7 @@ jobs:
           sparse-checkout: |
             engine
             productions
+            customers
             tools/factory
             assets
             requirements.txt
