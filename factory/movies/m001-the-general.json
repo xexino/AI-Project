@@ -1,0 +1,57 @@
+{
+ "id": "m001-the-general",
+ "series": "ONE TAKE",
+ "title": "The Train That Really Fell",
+ "topic": "The General (1926): the bridge-collapse shot, filmed once, for real, with six cameras",
+ "mood": "tense",
+ "voice": "am_michael",
+ "lang": "en-us",
+ "speed": 1.02,
+ "framing": "fit",
+ "film": {
+  "title": "The General",
+  "year": 1926,
+  "director": "Clyde Bruckman, Buster Keaton",
+  "credit": "The General (1926), directed by Clyde Bruckman and Buster Keaton, Buster Keaton Productions. Public domain in the US.",
+  "pd_basis": "Published in the United States in 1926-27 (premiere December 1926, national release February 1927): published before 1931, copyright expired",
+  "pd_checked": ["https://copyright.cornell.edu/publicdomain", "https://silentfilm.org/the-general/", "https://archive.org/details/The_General_Buster_Keaton"],
+  "source": {
+   "url": "https://archive.org/download/The_General_Buster_Keaton/The_General.mp4",
+   "page": "https://archive.org/details/The_General_Buster_Keaton",
+   "license_field": "http://creativecommons.org/licenses/publicdomain/ (Internet Archive item metadata, checked 2026-12-05)"
+  },
+  "audio": "stripped"
+ },
+ "cover": {"scene": "s02", "lines": ["This train", "really fell"]},
+ "packaging": {
+  "first_frame_text": "This train really fell. One take.",
+  "caption": "The General (1926): the bridge collapse was a real stunt trestle, filmed once with six cameras. Picture from a public-domain print on the Internet Archive; new music; AI narration.",
+  "hashtags": ["#silentfilm", "#busterkeaton", "#thegeneral", "#filmhistory", "#oddlight"],
+  "pinned_comment": "Film: The General (1926), dir. Clyde Bruckman and Buster Keaton, public domain in the US (published before 1931). Facts: San Francisco Silent Film Festival essay on The General (silentfilm.org/the-general). Picture only, from archive.org/details/The_General_Buster_Keaton; music is new; AI narration."
+ },
+ "sources": [
+  {"id": "sfsff", "citation": "San Francisco Silent Film Festival, program essay 'The General'", "url": "https://silentfilm.org/the-general/", "accessed": "2026-12-05"}
+ ],
+ "claims": [
+  {"id": "c_trestle", "text": "For the bridge-burning scene Keaton had Fred Gabourie construct a stunt trestle designed to collapse under the train's weight.", "sources": ["sfsff"], "note": "SFSFF essay"},
+  {"id": "c_once", "text": "He had only one shot at the scene and ran six cameras to capture it.", "sources": ["sfsff"], "note": "SFSFF essay"},
+  {"id": "c_cost", "text": "It has been called the most expensive single shot in silent film history; Keaton biographies put the cost at $42,000.", "sources": ["sfsff"], "note": "SFSFF essay, attributed to Keaton biographies"},
+  {"id": "c_real", "text": "There are no miniatures or rear-projection backdrops: every scene plays out on real engines in Cottage Grove's forests and hills.", "sources": ["sfsff"], "note": "SFSFF essay"},
+  {"id": "c_guard", "text": "500 members of the Oregon National Guard were outfitted as Confederate and Union soldiers for the battle scenes.", "sources": ["sfsff"], "note": "SFSFF essay"},
+  {"id": "c_river", "text": "The engine that plunged into the river was a double; it rested in the water for 15 years until it was hauled out for salvage in the scrap drives of World War II.", "sources": ["sfsff"], "note": "SFSFF essay"}
+ ],
+ "shots": [
+  {"text": "This train really fell. Nobody faked it, and they got one take.", "claims": ["c_trestle", "c_once"], "clip": {"in": 4095.0, "out": 4103.6}, "camera": "push"},
+  {"text": "Buster Keaton had a bridge built to collapse under its weight.", "claims": ["c_trestle"], "clip": {"in": 4103.0, "out": 4111.0}, "camera": "punch"},
+  {"text": "There was only one shot at it, so he ran six cameras.", "claims": ["c_once"], "clip": {"in": 4122.0, "out": 4130.0}, "camera": "drift",
+   "pop": {"text": "6 CAMERAS", "sub": "ONE TAKE", "says": "six cameras."}},
+  {"text": "Keaton biographies put the cost at forty-two thousand dollars.", "claims": ["c_cost"], "clip": {"in": 4111.2, "out": 4121.0}, "camera": "push",
+   "pop": {"text": "$42,000", "sub": "FOR ONE SHOT", "says": "forty-two thousand dollars."}},
+  {"text": "It has been called the most expensive single shot of the silent era.", "claims": ["c_cost"], "clip": {"in": 4130.0, "out": 4140.0}, "camera": "pullback"},
+  {"text": "No miniatures, no projected backdrops. Real engines in real Oregon forests.", "claims": ["c_real"], "clip": {"in": 3620.0, "out": 3633.0}, "camera": "punch"},
+  {"text": "Five hundred Oregon National Guardsmen played both armies.", "claims": ["c_guard"], "clip": {"in": 4154.0, "out": 4161.5}, "camera": "drift",
+   "pop": {"text": "500", "sub": "NATIONAL GUARDSMEN", "says": "Five hundred Oregon National Guardsmen"}},
+  {"text": "The wrecked engine, a double, lay in that river for fifteen years.", "claims": ["c_river"], "clip": {"in": 3636.0, "out": 3647.5}, "camera": "push"},
+  {"text": "Then wartime scrap drives hauled it out. And yes, this train really fell.", "claims": ["c_river", "c_trestle"], "clip": {"in": 4099.0, "out": 4111.0}, "camera": "punch"}
+ ]
+}

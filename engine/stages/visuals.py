@@ -185,8 +185,13 @@ def visuals(ctx: Context) -> dict:
         s, seg, n, d, start = job
         t0 = time.time()
         ctx.log.info("scene_render_start", scene=s["id"], frames=n, start=start)
-        renderer.render(project_dir=p.scene_dir, module=s["module"], dur=seg["clip"], fps=fps, width=w, height=h,
-                        params=s.get("params", {}), out_dir=d, start=start, log=ctx.log)
+        if s["module"] == "builtin:clip":                # real footage (tools/movies): FFmpeg, no browser
+            from ..providers.clip import render_clip
+            render_clip(project_dir=p.dir, dur=seg["clip"], fps=fps, width=w, height=h,
+                        params=s.get("params", {}), out_dir=d, log=ctx.log)
+        else:
+            renderer.render(project_dir=p.scene_dir, module=s["module"], dur=seg["clip"], fps=fps, width=w, height=h,
+                            params=s.get("params", {}), out_dir=d, start=start, log=ctx.log)
         got = len(list(d.glob("f*.png")))
         if got != n:
             raise EngineError(f"scene {s['id']}: renderer produced {got}/{n} frames")
