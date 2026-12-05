@@ -1,0 +1,81 @@
+{
+ "id": "f015-petrified-forest",
+ "title": "Trees Made of Stone",
+ "series": "STILL HERE",
+ "duration_s": 44.2,
+ "qc": "25/25",
+ "packaging": {
+  "first_frame_text": "These logs are almost solid quartz",
+  "caption": "Petrified Forest National Park, Arizona: logs buried over 200 million years ago, their wood replaced by silica from volcanic ash. Today they are almost solid quartz. NPS facts; NPS and CC0 photographs, depth-animated. AI narration.",
+  "hashtags": [
+   "#petrifiedforest",
+   "#arizona",
+   "#fossils",
+   "#geology",
+   "#oddlight"
+  ],
+  "pinned_comment": "Source: National Park Service, Petrified Forest NP, 'Petrified Wood' and park home page. Photos: NPS and C.C. Pierce (public domain); Pciet, PenNamePicasso and Mike Goad (CC0). AI narration."
+ },
+ "ai_disclosure": "AI narration voice (Kokoro). Public-domain photographs, depth-animated: not original footage.",
+ "image_credits": [
+  "C.C. Pierce",
+  "Mike Goad",
+  "NPS staff",
+  "National Park Service",
+  "National Park Service Digital Image Archives",
+  "Pciet",
+  "PenNamePicasso"
+ ],
+ "sources": [
+  {
+   "citation": "National Park Service, Petrified Forest NP, 'Petrified Wood'",
+   "url": "https://www.nps.gov/pefo/learn/nature/petrified-wood.htm"
+  },
+  {
+   "citation": "National Park Service, Petrified Forest National Park (home page)",
+   "url": "https://www.nps.gov/pefo/index.htm"
+  },
+  {
+   "citation": "C.C. Pierce, 'Mammoth petrified log in the petrified forest of Arizona, ca.1900' (CHS-1296), via Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Mammoth_petrified_log_in_the_petrified_forest_of_Arizona,_ca.1900_(CHS-1296).jpg"
+  }
+ ],
+ "claims": [
+  {
+   "text": "Petrified wood in the park and surrounding region is made up of almost solid quartz.",
+   "sources": [
+    "nps_pw"
+   ]
+  },
+  {
+   "text": "Petrified Forest National Park, Arizona, protects one of the world's largest and most vivid collections of petrified wood.",
+   "sources": [
+    "nps_home"
+   ]
+  },
+  {
+   "text": "Over 200 million years ago the logs washed into an ancient river system and were buried quickly and deeply by sediment, cutting off oxygen and slowing decay.",
+   "sources": [
+    "nps_pw"
+   ]
+  },
+  {
+   "text": "Minerals including silica dissolved from volcanic ash absorbed into the porous wood and crystallized within its cellular structure, replacing the organic material as it broke down.",
+   "sources": [
+    "nps_pw"
+   ]
+  },
+  {
+   "text": "Each piece is like a giant crystal; the rainbow of colours is produced by impurities in the quartz such as iron, carbon and manganese.",
+   "sources": [
+    "nps_pw"
+   ]
+  },
+  {
+   "text": "Visitors photographed the petrified logs around 1900 (C.C. Pierce photograph, ca. 1900).",
+   "sources": [
+    "chs1296"
+   ]
+  }
+ ]
+}

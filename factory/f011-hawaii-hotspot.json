@@ -1,0 +1,64 @@
+{
+ "id": "f011-hawaii-hotspot",
+ "title": "Born in the Same Spot",
+ "series": "STILL HERE",
+ "duration_s": 46.5,
+ "qc": "25/25",
+ "packaging": {
+  "first_frame_text": "Every Hawaiian island was born in the same spot",
+  "caption": "The Hawaiian chain formed over one hotspot while the Pacific Plate moved northwest (about 9 cm/yr in one USGS estimate). Kauai's oldest rocks: ~5.5 million years; the Big Island's: under 0.7 million. USGS figures; NASA/USGS images and a CC0 photo. AI narration.",
+  "hashtags": [
+   "#hawaii",
+   "#geology",
+   "#volcano",
+   "#platetectonics",
+   "#oddlight"
+  ],
+  "pinned_comment": "Sources: USGS, 'This Dynamic Earth: Hotspots'; USGS, 'Volcanoes of the United States: Hawaiian Islands'. Images: NASA, USGS (public domain), Na Pali photo by Christian Joudrey (CC0). AI narration."
+ },
+ "ai_disclosure": "AI narration voice (Kokoro). Public-domain photographs, depth-animated: not original footage.",
+ "image_credits": [
+  "Christian Joudrey",
+  "Joel E. Robinson, USGS",
+  "NASA",
+  "NASA, STS-125 crew",
+  "United States Geological Survey"
+ ],
+ "sources": [
+  {
+   "citation": "USGS, 'This Dynamic Earth: Hotspots'",
+   "url": "https://pubs.usgs.gov/gip/dynamic/hotspots.html"
+  },
+  {
+   "citation": "USGS, 'Volcanoes of the United States: Hawaiian Islands'",
+   "url": "https://pubs.usgs.gov/gip/volcus/page09.html"
+  }
+ ],
+ "claims": [
+  {
+   "text": "The Hawaiian chain formed as the Pacific Plate moved over a deep, relatively stationary hotspot, now beneath the Island of Hawaii; each volcano was rafted away from it.",
+   "sources": [
+    "usgs_hotspots",
+    "usgs_volcus"
+   ]
+  },
+  {
+   "text": "The Pacific Plate moves northwestward at about 9 cm per year (USGS, 1997 page).",
+   "sources": [
+    "usgs_volcus"
+   ]
+  },
+  {
+   "text": "The oldest volcanic rocks on Kauai are about 5.5 million years old; on the Big Island the oldest exposed rocks are less than 0.7 million years old.",
+   "sources": [
+    "usgs_hotspots"
+   ]
+  },
+  {
+   "text": "The volcanoes stretch 2,500 km across the north Pacific and become progressively older to the northwest.",
+   "sources": [
+    "usgs_volcus"
+   ]
+  }
+ ]
+}

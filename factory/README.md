@@ -14,5 +14,8 @@ Rendered by GitHub Actions from `factory/specs` (code branches). AI narration; p
 | [f008-kilauea-new-land.mp4](f008-kilauea-new-land.mp4) | The Island That Grew | 50.2 s | 25/25 |
 | [f009-mammoth-cave.mp4](f009-mammoth-cave.mp4) | Four Hundred Miles Under Kentucky | 52.7 s | 25/25 |
 | [f010-old-faithful.mp4](f010-old-faithful.mp4) | The Geyser You Can Predict | 43.6 s | 25/25 |
+| [f011-hawaii-hotspot.mp4](f011-hawaii-hotspot.mp4) | Born in the Same Spot | 46.5 s | 25/25 |
 | [f012-grand-prismatic.mp4](f012-grand-prismatic.mp4) | The Rainbow That Is Alive | 48.7 s | 25/25 |
 | [f013-crater-lake.mp4](f013-crater-lake.mp4) | The Lake No River Fills | 50.7 s | 25/25 |
+| [f014-carlsbad-bats.mp4](f014-carlsbad-bats.mp4) | The Cave That Breathes Out Bats | 46.8 s | 25/25 |
+| [f015-petrified-forest.mp4](f015-petrified-forest.mp4) | Trees Made of Stone | 44.2 s | 25/25 |

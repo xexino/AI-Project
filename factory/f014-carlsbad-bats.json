@@ -1,0 +1,67 @@
+{
+ "id": "f014-carlsbad-bats",
+ "title": "The Cave That Breathes Out Bats",
+ "series": "STILL HERE",
+ "duration_s": 46.8,
+ "qc": "25/25",
+ "packaging": {
+  "first_frame_text": "Every evening, this cave releases a colony of bats",
+  "caption": "Carlsbad Caverns, New Mexico: from spring through fall, Brazilian free-tailed bats fly out every evening. About 400,000 in summer 2005, up to 793,000 during that year's migration. NPS figures; NPS/USFWS photographs, depth-animated. AI narration.",
+  "hashtags": [
+   "#carlsbadcaverns",
+   "#bats",
+   "#newmexico",
+   "#nationalpark",
+   "#oddlight"
+  ],
+  "pinned_comment": "Source: National Park Service, Carlsbad Caverns NP, 'Bats'. Photos: NPS and U.S. Fish and Wildlife Service (the flying-bats photo is from Texas), public domain. AI narration."
+ },
+ "ai_disclosure": "AI narration voice (Kokoro). Public-domain photographs, depth-animated: not original footage.",
+ "image_credits": [
+  "Ann Froschauer / USFWS",
+  "NPS / Andy Rankin",
+  "NPS / Daniel Leifheit",
+  "NPS / Eymard Bangcoro",
+  "NPS / Peter Jones",
+  "National Park Service Digital Image Archives",
+  "U.S. Fish and Wildlife Service"
+ ],
+ "sources": [
+  {
+   "citation": "National Park Service, Carlsbad Caverns National Park, 'Bats'",
+   "url": "https://www.nps.gov/cave/learn/nature/bats.htm"
+  }
+ ],
+ "claims": [
+  {
+   "text": "The large colony of Brazilian free-tailed bats wows visitors every evening from spring through fall with its spectacular outflights.",
+   "sources": [
+    "nps_bats"
+   ]
+  },
+  {
+   "text": "Carlsbad Cavern is in Carlsbad Caverns National Park, New Mexico; the bats exit through the Natural Entrance.",
+   "sources": [
+    "nps_bats"
+   ]
+  },
+  {
+   "text": "The resident colony was around 400,000 in summer 2005; during spring and fall migration numbers were documented as high as 793,000 in 2005.",
+   "sources": [
+    "nps_bats"
+   ]
+  },
+  {
+   "text": "Brazilian free-tailed bats weigh about 1/2 ounce (13 g), the weight of three nickels; wingspan about 11 inches (28 cm).",
+   "sources": [
+    "nps_bats"
+   ]
+  },
+  {
+   "text": "All the bats in the area around Carlsbad Caverns National Park are insectivores; bats are the only true flying mammals.",
+   "sources": [
+    "nps_bats"
+   ]
+  }
+ ]
+}
