@@ -18,8 +18,8 @@ True things that feel impossible, documented by USGS/NASA/NOAA/NPS/USFS/Smithson
 - [x] Grand Prismatic Spring's colours are made by microbes (NPS) -> f012
 - [ ] Devils Tower's giant rock columns (NPS/USGS)
 - [x] Crater Lake, the deepest lake in the US, filled only by rain and snow (NPS) -> f013
-- [ ] Carlsbad Caverns' nightly bat flight (NPS)
-- [ ] Petrified Forest: logs turned to stone (NPS)
+- [x] Carlsbad Caverns' evening bat flight (NPS) -> f014
+- [x] Petrified Forest: logs turned to stone (NPS) -> f015
 - [ ] White Sands: the world's largest gypsum dunefield (NPS)
 - [ ] Death Valley's 134 F record (NPS/NOAA)
 - [ ] Apollo 15: a hammer and a feather fall at the same speed on the Moon (NASA)

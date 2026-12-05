@@ -1,0 +1,189 @@
+{
+ "id": "f014-carlsbad-bats",
+ "series": "STILL HERE",
+ "title": "The Cave That Breathes Out Bats",
+ "style": "kinetic",
+ "topic": "Carlsbad Caverns: the Brazilian free-tailed bat colony's evening outflights",
+ "mood": "wonder",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "move_offset": 4,
+ "cover": {
+  "scene": "s01",
+  "lines": [
+   "The cave that",
+   "breathes out bats"
+  ]
+ },
+ "packaging": {
+  "first_frame_text": "Every evening, this cave releases a colony of bats",
+  "caption": "Carlsbad Caverns, New Mexico: from spring through fall, Brazilian free-tailed bats fly out every evening. About 400,000 in summer 2005, up to 793,000 during that year's migration. NPS figures; NPS/USFWS photographs, depth-animated. AI narration.",
+  "hashtags": [
+   "#carlsbadcaverns",
+   "#bats",
+   "#newmexico",
+   "#nationalpark",
+   "#oddlight"
+  ],
+  "pinned_comment": "Source: National Park Service, Carlsbad Caverns NP, 'Bats'. Photos: NPS and U.S. Fish and Wildlife Service (the flying-bats photo is from Texas), public domain. AI narration."
+ },
+ "shots": [
+  {
+   "text": "Every evening, from spring to fall, this cave releases a colony of bats.",
+   "claims": [
+    "c_flight"
+   ],
+   "image": {
+    "commons": "Sunset at Bat Flight Amphitheater (51202500026).jpg",
+    "license": "Public domain",
+    "credit": "NPS / Daniel Leifheit",
+    "page": "https://commons.wikimedia.org/wiki/File:Sunset_at_Bat_Flight_Amphitheater_(51202500026).jpg"
+   }
+  },
+  {
+   "text": "This is the natural entrance of Carlsbad Cavern, in New Mexico.",
+   "claims": [
+    "c_park"
+   ],
+   "image": {
+    "commons": "Natural Entrance, Carlsbad Cavern (51202726098).jpg",
+    "license": "Public domain",
+    "credit": "NPS / Andy Rankin",
+    "page": "https://commons.wikimedia.org/wiki/File:Natural_Entrance,_Carlsbad_Cavern_(51202726098).jpg"
+   }
+  },
+  {
+   "text": "Inside lives a huge colony of Brazilian free-tailed bats, and every evening from spring to fall they fly out, while people watch from the amphitheater.",
+   "claims": [
+    "c_flight"
+   ],
+   "image": {
+    "commons": "Bat Flight Amphitheater (51337697399).jpg",
+    "license": "Public domain",
+    "credit": "NPS / Peter Jones",
+    "page": "https://commons.wikimedia.org/wiki/File:Bat_Flight_Amphitheater_(51337697399).jpg"
+   }
+  },
+  {
+   "text": "In the summer of two thousand five, the colony was around four hundred thousand bats.",
+   "claims": [
+    "c_count"
+   ],
+   "pop": {
+    "text": "400,000",
+    "sub": "BATS, SUMMER 2005",
+    "says": "around four hundred thousand bats."
+   },
+   "image": {
+    "commons": "Carlsbad Caverns National Park P1012854.jpg",
+    "license": "Public domain",
+    "credit": "National Park Service Digital Image Archives",
+    "page": "https://commons.wikimedia.org/wiki/File:Carlsbad_Caverns_National_Park_P1012854.jpg"
+   }
+  },
+  {
+   "text": "During that year's migration, counts reached seven hundred and ninety-three thousand.",
+   "claims": [
+    "c_count"
+   ],
+   "pop": {
+    "text": "793,000",
+    "sub": "DURING MIGRATION",
+    "says": "seven hundred and ninety-three thousand."
+   },
+   "image": {
+    "commons": "Natural Entrance, Carlsbad Cavern (51202707938).jpg",
+    "license": "Public domain",
+    "credit": "NPS / Eymard Bangcoro",
+    "page": "https://commons.wikimedia.org/wiki/File:Natural_Entrance,_Carlsbad_Cavern_(51202707938).jpg"
+   }
+  },
+  {
+   "text": "Each bat weighs about half an ounce, the weight of three nickels, with wings about eleven inches across.",
+   "claims": [
+    "c_size"
+   ],
+   "image": {
+    "commons": "Tadarida brasiliensis 2.jpg",
+    "license": "Public domain",
+    "credit": "U.S. Fish and Wildlife Service",
+    "page": "https://commons.wikimedia.org/wiki/File:Tadarida_brasiliensis_2.jpg"
+   }
+  },
+  {
+   "text": "All the bats around this park eat insects. Bats are the only true flying mammals.",
+   "claims": [
+    "c_diet"
+   ],
+   "image": {
+    "commons": "Mexican free-tailed bats Texas 22 July 2013.png",
+    "license": "Public domain",
+    "credit": "Ann Froschauer / USFWS",
+    "page": "https://commons.wikimedia.org/wiki/File:Mexican_free-tailed_bats_Texas_22_July_2013.png"
+   }
+  },
+  {
+   "text": "So every evening, from spring to fall, this cave releases a colony of bats into the sky.",
+   "claims": [
+    "c_flight"
+   ],
+   "tail": 1.2,
+   "image": {
+    "commons": "Bat Flight Amphitheater (51337965255).jpg",
+    "license": "Public domain",
+    "credit": "NPS / Peter Jones",
+    "page": "https://commons.wikimedia.org/wiki/File:Bat_Flight_Amphitheater_(51337965255).jpg"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "nps_bats",
+   "citation": "National Park Service, Carlsbad Caverns National Park, 'Bats'",
+   "url": "https://www.nps.gov/cave/learn/nature/bats.htm",
+   "accessed": "2026-12-05"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c_flight",
+   "text": "The large colony of Brazilian free-tailed bats wows visitors every evening from spring through fall with its spectacular outflights.",
+   "sources": [
+    "nps_bats"
+   ],
+   "note": "NPS bats page"
+  },
+  {
+   "id": "c_park",
+   "text": "Carlsbad Cavern is in Carlsbad Caverns National Park, New Mexico; the bats exit through the Natural Entrance.",
+   "sources": [
+    "nps_bats"
+   ],
+   "note": "NPS bats page (park, Carlsbad Cavern)"
+  },
+  {
+   "id": "c_count",
+   "text": "The resident colony was around 400,000 in summer 2005; during spring and fall migration numbers were documented as high as 793,000 in 2005.",
+   "sources": [
+    "nps_bats"
+   ],
+   "note": "NPS bats page"
+  },
+  {
+   "id": "c_size",
+   "text": "Brazilian free-tailed bats weigh about 1/2 ounce (13 g), the weight of three nickels; wingspan about 11 inches (28 cm).",
+   "sources": [
+    "nps_bats"
+   ],
+   "note": "NPS bats page"
+  },
+  {
+   "id": "c_diet",
+   "text": "All the bats in the area around Carlsbad Caverns National Park are insectivores; bats are the only true flying mammals.",
+   "sources": [
+    "nps_bats"
+   ],
+   "note": "NPS bats page"
+  }
+ ]
+}
