@@ -1,0 +1,208 @@
+{
+ "id": "f018-iss-sunrises",
+ "series": "STILL HERE",
+ "title": "Sixteen Sunrises a Day",
+ "style": "kinetic",
+ "topic": "The International Space Station: 16 orbits and 16 sunrises a day at five miles per second",
+ "mood": "wonder",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "move_offset": 7,
+ "cover": {
+  "scene": "s01",
+  "lines": [
+   "Sixteen sunrises",
+   "a day"
+  ]
+ },
+ "packaging": {
+  "first_frame_text": "The crew up here sees 16 sunrises a day",
+  "caption": "The International Space Station orbits Earth about every 90 minutes at five miles per second: 16 orbits, 16 sunrises and 16 sunsets in 24 hours. It took 42 assembly flights to build. NASA facts and photographs, depth-animated. AI narration.",
+  "hashtags": [
+   "#iss",
+   "#space",
+   "#nasa",
+   "#sunrise",
+   "#oddlight"
+  ],
+  "pinned_comment": "Source: NASA, 'International Space Station Facts and Figures'. Photos: NASA (images.nasa.gov), public domain. AI narration."
+ },
+ "shots": [
+  {
+   "text": "The people on this station see sixteen sunrises every day.",
+   "claims": [
+    "c_16"
+   ],
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/s114e7246/s114e7246~large.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA",
+    "page": "https://images.nasa.gov/details/s114e7246"
+   }
+  },
+  {
+   "text": "The International Space Station circles Earth about every ninety minutes.",
+   "claims": [
+    "c_90"
+   ],
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/sts105-707-022/sts105-707-022~large.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA",
+    "page": "https://images.nasa.gov/details/sts105-707-022"
+   }
+  },
+  {
+   "text": "It moves at five miles per second.",
+   "claims": [
+    "c_90"
+   ],
+   "pop": {
+    "text": "5 MILES/SEC",
+    "sub": "ORBITAL SPEED",
+    "says": "five miles per second."
+   },
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/iss072e574663/iss072e574663~large.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA",
+    "page": "https://images.nasa.gov/details/iss072e574663"
+   }
+  },
+  {
+   "text": "So in twenty-four hours, it makes sixteen orbits, through sixteen sunrises and sixteen sunsets.",
+   "claims": [
+    "c_16"
+   ],
+   "pop": {
+    "text": "16 SUNRISES",
+    "sub": "EVERY 24 HOURS",
+    "says": "sixteen sunrises and sixteen sunsets."
+   },
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/iss040e080833/iss040e080833~large.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA",
+    "page": "https://images.nasa.gov/details/iss040e080833"
+   }
+  },
+  {
+   "text": "Building it took forty-two assembly flights, thirty-seven of them on space shuttles.",
+   "claims": [
+    "c_build"
+   ],
+   "pop": {
+    "text": "42 FLIGHTS",
+    "sub": "TO BUILD IT",
+    "says": "forty-two assembly flights,"
+   },
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/iss018e043350/iss018e043350~large.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA",
+    "page": "https://images.nasa.gov/details/iss018e043350"
+   }
+  },
+  {
+   "text": "Inside, the living space is bigger than a six-bedroom house, with a gym and a window with a view all the way around.",
+   "claims": [
+    "c_house"
+   ],
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/iss027e007033/iss027e007033~large.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA",
+    "page": "https://images.nasa.gov/details/iss027e007033"
+   }
+  },
+  {
+   "text": "End to end, it's three hundred and fifty-six feet long, one yard short of an American football field.",
+   "claims": [
+    "c_length"
+   ],
+   "pop": {
+    "text": "356 FT",
+    "sub": "END TO END",
+    "says": "three hundred and fifty-six feet long,"
+   },
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/s134e010137/s134e010137~large.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA",
+    "page": "https://images.nasa.gov/details/s134e010137"
+   }
+  },
+  {
+   "text": "People have lived aboard without a break since November two thousand. And every day, they see sixteen sunrises.",
+   "claims": [
+    "c_crew",
+    "c_16"
+   ],
+   "tail": 1.2,
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/s134e010137/s134e010137~large.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA",
+    "page": "https://images.nasa.gov/details/s134e010137"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "nasa_facts",
+   "citation": "NASA, 'International Space Station Facts and Figures'",
+   "url": "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/",
+   "accessed": "2026-12-05"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c_16",
+   "text": "In 24 hours the space station makes 16 orbits of Earth, traveling through 16 sunrises and sunsets.",
+   "sources": [
+    "nasa_facts"
+   ],
+   "note": "NASA facts page"
+  },
+  {
+   "id": "c_90",
+   "text": "The station travels at five miles per second, orbiting Earth about every 90 minutes.",
+   "sources": [
+    "nasa_facts"
+   ],
+   "note": "NASA facts page"
+  },
+  {
+   "id": "c_build",
+   "text": "The large modules were delivered on 42 assembly flights, 37 on U.S. space shuttles and five on Russian Proton/Soyuz rockets.",
+   "sources": [
+    "nasa_facts"
+   ],
+   "note": "NASA facts page"
+  },
+  {
+   "id": "c_house",
+   "text": "The living and working space is larger than a six-bedroom house, with a gym and a 360-degree view bay window.",
+   "sources": [
+    "nasa_facts"
+   ],
+   "note": "NASA facts page"
+  },
+  {
+   "id": "c_length",
+   "text": "The station is 356 feet (109 m) end-to-end, one yard shy of the full length of an American football field including end zones.",
+   "sources": [
+    "nasa_facts"
+   ],
+   "note": "NASA facts page"
+  },
+  {
+   "id": "c_crew",
+   "text": "The space station has been continuously occupied since November 2000.",
+   "sources": [
+    "nasa_facts"
+   ],
+   "note": "NASA facts page"
+  }
+ ]
+}

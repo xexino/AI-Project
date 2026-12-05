@@ -21,7 +21,17 @@ True things that feel impossible, documented by USGS/NASA/NOAA/NPS/USFS/Smithson
 - [x] Carlsbad Caverns' evening bat flight (NPS) -> f014
 - [x] Petrified Forest: logs turned to stone (NPS) -> f015
 - [x] White Sands: the world's largest gypsum dunefield (NPS) -> f017
-- [ ] Death Valley's 134 F record (NPS/NOAA)
+- [x] Death Valley's 134 F record (NPS) -> f019
 - [x] Apollo 15: a hammer and a feather fall at the same speed on the Moon (NASA) -> f016
-- [ ] The ISS circles Earth about 16 times a day (NASA)
+- [x] The ISS circles Earth about 16 times a day (NASA) -> f018
 - [ ] Monarch butterflies migrate thousands of miles (USFS)
+- [ ] Old Faithful's neighbour: Steamboat, the world's tallest active geyser (NPS)
+- [ ] Mount Washington's 231 mph wind gust record (NOAA)
+- [ ] Sequoia trees need fire to release their seeds (NPS)
+- [ ] Lightning strikes the US about 20 million times a year (NOAA)
+- [ ] Earth's oldest rocks: zircon crystals 4.4 billion years old (USGS)
+- [ ] Saturn's rings are thinner than a football field is long in places (NASA)
+- [ ] Hubble's Deep Field: thousands of galaxies in a tiny patch of sky (NASA)
+- [ ] Yellowstone's grizzlies and the 1988 fires: how the forest regrew (NPS)
+- [ ] Kilauea's lava lake and Pele's hair (USGS)
+- [ ] The Great Salt Lake is pink in its north arm because of microbes (USGS)
