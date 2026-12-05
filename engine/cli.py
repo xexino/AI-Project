@@ -12,6 +12,7 @@
   python -m engine compare --a A.mp4 --b B.mp4 --out DIR    visual comparison package (evenly sampled frames)
   python -m engine beats    --project productions/<id>      timed beat table + on-screen text rule check (needs timing)
   python -m engine animatic --project productions/<id> [--scale 0.25 --fps 8]   low-cost preview (never the final render)
+  python -m engine avatar --image portrait.png --audio narration.wav --out avatar.mp4 --sadtalker-home /path/to/SadTalker
 Publishing is not implemented as an action: packages are prepared for manual upload only."""
 from __future__ import annotations
 
@@ -128,6 +129,19 @@ def cmd_produce(a) -> int:
     return 0
 
 
+def cmd_avatar(a) -> int:
+    from .avatar import generate
+    try:
+        output = generate(Path(a.image), Path(a.audio), Path(a.out), Path(a.sadtalker_home),
+                          python=a.python, enhancer=a.enhancer, cpu=a.cpu)
+    except (EngineError, OSError, Exception) as e:
+        print(f"ERROR: avatar generation failed: {e}", file=sys.stderr)
+        return 1
+    print(f"OK: talking avatar -> {output}")
+    print(f"AI disclosure sidecar -> {output.with_suffix('.json')}")
+    return 0
+
+
 def cmd_status(a) -> int:
     p, st, _ = open_project(a.project, quiet=True)
     print(f"{p.id}  status={st.status}  paid={st.paid_total():.2f} EUR")
@@ -195,6 +209,10 @@ def main(argv: list[str] | None = None) -> int:
     sp = sub.add_parser("beats"); sp.add_argument("--project", required=True); sp.add_argument("--out")
     sp = sub.add_parser("animatic"); sp.add_argument("--project", required=True); sp.add_argument("--scale", type=float, default=0.25)
     sp.add_argument("--fps", type=int, default=8); sp.add_argument("--scenes"); sp.add_argument("--renderer")
+    sp = sub.add_parser("avatar", help="animate an authorized portrait from narration audio")
+    sp.add_argument("--image", required=True); sp.add_argument("--audio", required=True); sp.add_argument("--out", required=True)
+    sp.add_argument("--sadtalker-home", required=True); sp.add_argument("--python", default="python")
+    sp.add_argument("--enhancer", choices=["gfpgan", "RestoreFormer"]); sp.add_argument("--cpu", action="store_true")
     a = ap.parse_args(argv)
     try:
         if a.cmd == "doctor":
@@ -216,6 +234,8 @@ def main(argv: list[str] | None = None) -> int:
             return 0
         if a.cmd == "beats":
             return cmd_beats(a)
+        if a.cmd == "avatar":
+            return cmd_avatar(a)
         if a.cmd == "animatic":
             from .animatic import animatic
             ctx = build_context(Namespace(project=a.project, jobs=1, scenes=None, renderer=a.renderer, tts=None, aligner=None))
