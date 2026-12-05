@@ -1,202 +1,202 @@
 {
- "id": "f019-death-valley-heat",
- "series": "STILL HERE",
- "title": "The Hottest Air Ever Measured",
- "style": "kinetic",
- "topic": "Death Valley: the world-record 134 F air temperature (Furnace Creek, 1913) and why the valley is so hot",
- "mood": "tense",
- "voice": "bf_emma",
- "lang": "en-gb",
- "move_offset": 2,
- "cover": {
-  "scene": "s01",
-  "lines": [
-   "The hottest air",
-   "ever measured"
-  ]
- },
- "packaging": {
-  "first_frame_text": "The hottest air ever recorded was measured here",
-  "caption": "Death Valley: the world record air temperature, 134 F (57 C), was recorded at Furnace Creek on July 10, 1913. The valley dips to 282 ft below sea level, and the ground once hit 201 F. NPS figures; NASA and NPS images, depth-animated. AI narration.",
-  "hashtags": [
-   "#deathvalley",
-   "#heat",
-   "#weather",
-   "#nationalpark",
-   "#oddlight"
+  "id": "f019-death-valley-heat",
+  "series": "STILL HERE",
+  "title": "The Hottest Air Ever Measured",
+  "style": "kinetic",
+  "topic": "Death Valley: the world-record 134 F air temperature (Furnace Creek, 1913) and why the valley is so hot",
+  "mood": "tense",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "move_offset": 2,
+  "cover": {
+    "scene": "s01",
+    "lines": [
+      "The hottest air",
+      "ever measured"
+    ]
+  },
+  "packaging": {
+    "first_frame_text": "The hottest air ever recorded was measured here",
+    "caption": "Death Valley: the world record air temperature, 134 F (57 C), was recorded at Furnace Creek on July 10, 1913. The valley dips to 282 ft below sea level, and the ground once hit 201 F. NPS figures; NASA and NPS images, depth-animated. AI narration.",
+    "hashtags": [
+      "#deathvalley",
+      "#heat",
+      "#weather",
+      "#nationalpark",
+      "#oddlight"
+    ],
+    "pinned_comment": "Source: National Park Service, Death Valley NP, 'Weather and Climate'. Images: NASA/JPL (images.nasa.gov) and NPS, public domain. AI narration."
+  },
+  "shots": [
+    {
+      "text": "The hottest air temperature ever recorded on Earth was measured in this valley.",
+      "claims": [
+        "c_record"
+      ],
+      "image": {
+        "url": "https://images-assets.nasa.gov/image/PIA26677/PIA26677~large.jpg",
+        "license": "Public domain (NASA)",
+        "credit": "NASA/JPL-Caltech",
+        "page": "https://images.nasa.gov/details/PIA26677"
+      }
+    },
+    {
+      "text": "Death Valley, California. At Furnace Creek, on July the tenth, nineteen thirteen, it hit one hundred and thirty-four degrees Fahrenheit.",
+      "claims": [
+        "c_record"
+      ],
+      "pop": {
+        "text": "134 DEGREES",
+        "sub": "FAHRENHEIT, 1913",
+        "says": "one hundred and thirty-four degrees Fahrenheit."
+      },
+      "image": {
+        "commons": "Furnace Creek Visitor Center park rangers digitial thermometer sign 20 July 2020.png",
+        "license": "Public domain",
+        "credit": "E. Deldin / National Park Service",
+        "page": "https://commons.wikimedia.org/wiki/File:Furnace_Creek_Visitor_Center_park_rangers_digitial_thermometer_sign_20_July_2020.png"
+      }
+    },
+    {
+      "text": "The valley sinks to two hundred and eighty-two feet below sea level, and is walled in by high, steep mountains.",
+      "claims": [
+        "c_basin"
+      ],
+      "pop": {
+        "text": "-282 FT",
+        "sub": "BELOW SEA LEVEL",
+        "says": "two hundred and eighty-two feet below sea level,"
+      },
+      "image": {
+        "url": "https://npgallery.nps.gov/GetAsset/980be802887040a0af9e807fd1921968/original.jpg",
+        "license": "Public domain",
+        "credit": "National Park Service",
+        "page": "https://npgallery.nps.gov/AssetDetail/980be802887040a0af9e807fd1921968"
+      }
+    },
+    {
+      "text": "Clear, dry air and few plants let sunlight heat the bare ground, and the heat radiates back from the rocks.",
+      "claims": [
+        "c_why"
+      ],
+      "image": {
+        "url": "https://images-assets.nasa.gov/image/PIA25482/PIA25482~large.jpg",
+        "license": "Public domain (NASA)",
+        "credit": "NASA/JPL-Caltech",
+        "page": "https://images.nasa.gov/details/PIA25482"
+      }
+    },
+    {
+      "text": "Summer temperatures often top one hundred and twenty degrees in the shade.",
+      "claims": [
+        "c_summer"
+      ],
+      "image": {
+        "url": "https://images-assets.nasa.gov/image/PIA26676/PIA26676~large.jpg",
+        "license": "Public domain (NASA)",
+        "credit": "NASA/JPL-Caltech",
+        "page": "https://images.nasa.gov/details/PIA26676"
+      }
+    },
+    {
+      "text": "The ground gets hotter still. In nineteen seventy-two it reached two hundred and one degrees.",
+      "claims": [
+        "c_ground"
+      ],
+      "pop": {
+        "text": "201 DEGREES",
+        "sub": "THE GROUND, 1972",
+        "says": "two hundred and one degrees."
+      },
+      "image": {
+        "commons": "Drink before you are thirsty! (97d2d142-cc7c-4627-92c0-cd8cbf004d5a).jpg",
+        "license": "Public domain",
+        "credit": "NPS",
+        "page": "https://commons.wikimedia.org/wiki/File:Drink_before_you_are_thirsty!_(97d2d142-cc7c-4627-92c0-cd8cbf004d5a).jpg"
+      }
+    },
+    {
+      "text": "Rain is rare here, less than two inches a year on average. But when storms do come, they can cause flash floods.",
+      "claims": [
+        "c_rain"
+      ],
+      "image": {
+        "url": "https://images-assets.nasa.gov/image/PIA26197/PIA26197~large.jpg",
+        "license": "Public domain (NASA)",
+        "credit": "NASA/JPL-Caltech",
+        "page": "https://images.nasa.gov/details/PIA26197"
+      }
+    },
+    {
+      "text": "So remember: the hottest air temperature ever recorded on Earth was measured in this valley.",
+      "claims": [
+        "c_record"
+      ],
+      "tail": 1.2,
+      "image": {
+        "url": "https://images-assets.nasa.gov/image/PIA26677/PIA26677~large.jpg",
+        "license": "Public domain (NASA)",
+        "credit": "NASA/JPL-Caltech",
+        "page": "https://images.nasa.gov/details/PIA26677"
+      }
+    }
   ],
-  "pinned_comment": "Source: National Park Service, Death Valley NP, 'Weather and Climate'. Images: NASA/JPL (images.nasa.gov) and NPS, public domain. AI narration."
- },
- "shots": [
-  {
-   "text": "The hottest air temperature ever recorded on Earth was measured in this valley.",
-   "claims": [
-    "c_record"
-   ],
-   "image": {
-    "url": "https://images-assets.nasa.gov/image/PIA26677/PIA26677~large.jpg",
-    "license": "Public domain (NASA)",
-    "credit": "NASA/JPL-Caltech",
-    "page": "https://images.nasa.gov/details/PIA26677"
-   }
-  },
-  {
-   "text": "Death Valley, California. At Furnace Creek, on July the tenth, nineteen thirteen, it hit one hundred and thirty-four degrees Fahrenheit.",
-   "claims": [
-    "c_record"
-   ],
-   "pop": {
-    "text": "134 DEGREES",
-    "sub": "FAHRENHEIT, 1913",
-    "says": "one hundred and thirty-four degrees Fahrenheit."
-   },
-   "image": {
-    "commons": "Furnace Creek Visitor Center park rangers digitial thermometer sign 20 July 2020.png",
-    "license": "Public domain",
-    "credit": "E. Deldin / National Park Service",
-    "page": "https://commons.wikimedia.org/wiki/File:Furnace_Creek_Visitor_Center_park_rangers_digitial_thermometer_sign_20_July_2020.png"
-   }
-  },
-  {
-   "text": "The valley sinks to two hundred and eighty-two feet below sea level, and is walled in by high, steep mountains.",
-   "claims": [
-    "c_basin"
-   ],
-   "pop": {
-    "text": "-282 FT",
-    "sub": "BELOW SEA LEVEL",
-    "says": "two hundred and eighty-two feet below sea level,"
-   },
-   "image": {
-    "url": "https://images-assets.nasa.gov/image/PIA12091/PIA12091~large.jpg",
-    "license": "Public domain (NASA)",
-    "credit": "NASA/JPL",
-    "page": "https://images.nasa.gov/details/PIA12091"
-   }
-  },
-  {
-   "text": "Clear, dry air and few plants let sunlight heat the bare ground, and the heat radiates back from the rocks.",
-   "claims": [
-    "c_why"
-   ],
-   "image": {
-    "url": "https://images-assets.nasa.gov/image/PIA25482/PIA25482~large.jpg",
-    "license": "Public domain (NASA)",
-    "credit": "NASA/JPL-Caltech",
-    "page": "https://images.nasa.gov/details/PIA25482"
-   }
-  },
-  {
-   "text": "Summer temperatures often top one hundred and twenty degrees in the shade.",
-   "claims": [
-    "c_summer"
-   ],
-   "image": {
-    "url": "https://images-assets.nasa.gov/image/PIA26676/PIA26676~large.jpg",
-    "license": "Public domain (NASA)",
-    "credit": "NASA/JPL-Caltech",
-    "page": "https://images.nasa.gov/details/PIA26676"
-   }
-  },
-  {
-   "text": "The ground gets hotter still. In nineteen seventy-two it reached two hundred and one degrees.",
-   "claims": [
-    "c_ground"
-   ],
-   "pop": {
-    "text": "201 DEGREES",
-    "sub": "THE GROUND, 1972",
-    "says": "two hundred and one degrees."
-   },
-   "image": {
-    "commons": "Drink before you are thirsty! (97d2d142-cc7c-4627-92c0-cd8cbf004d5a).jpg",
-    "license": "Public domain",
-    "credit": "NPS",
-    "page": "https://commons.wikimedia.org/wiki/File:Drink_before_you_are_thirsty!_(97d2d142-cc7c-4627-92c0-cd8cbf004d5a).jpg"
-   }
-  },
-  {
-   "text": "Rain is rare here, less than two inches a year on average. But when storms do come, they can cause flash floods.",
-   "claims": [
-    "c_rain"
-   ],
-   "image": {
-    "url": "https://images-assets.nasa.gov/image/PIA26197/PIA26197~large.jpg",
-    "license": "Public domain (NASA)",
-    "credit": "NASA/JPL-Caltech",
-    "page": "https://images.nasa.gov/details/PIA26197"
-   }
-  },
-  {
-   "text": "So remember: the hottest air temperature ever recorded on Earth was measured in this valley.",
-   "claims": [
-    "c_record"
-   ],
-   "tail": 1.2,
-   "image": {
-    "url": "https://images-assets.nasa.gov/image/PIA26677/PIA26677~large.jpg",
-    "license": "Public domain (NASA)",
-    "credit": "NASA/JPL-Caltech",
-    "page": "https://images.nasa.gov/details/PIA26677"
-   }
-  }
- ],
- "sources": [
-  {
-   "id": "nps_wx",
-   "citation": "National Park Service, Death Valley National Park, 'Weather and Climate'",
-   "url": "https://www.nps.gov/deva/learn/nature/weather-and-climate.htm",
-   "accessed": "2026-12-05"
-  }
- ],
- "claims": [
-  {
-   "id": "c_record",
-   "text": "The world record highest air temperature of 134 F (57 C) was recorded at Furnace Creek on July 10, 1913.",
-   "sources": [
-    "nps_wx"
-   ],
-   "note": "NPS weather page"
-  },
-  {
-   "id": "c_basin",
-   "text": "The valley is a long, narrow basin 282 feet (86 m) below sea level, walled by high, steep mountain ranges.",
-   "sources": [
-    "nps_wx"
-   ],
-   "note": "NPS weather page"
-  },
-  {
-   "id": "c_why",
-   "text": "Clear, dry air and sparse plant cover allow sunlight to heat the desert surface; heat radiates back from the rocks and soil.",
-   "sources": [
-    "nps_wx"
-   ],
-   "note": "NPS weather page"
-  },
-  {
-   "id": "c_summer",
-   "text": "Summer temperatures often top 120 F (49 C) in the shade.",
-   "sources": [
-    "nps_wx"
-   ],
-   "note": "NPS weather page"
-  },
-  {
-   "id": "c_ground",
-   "text": "The highest ground temperature recorded was 201 F at Furnace Creek on July 15, 1972.",
-   "sources": [
-    "nps_wx"
-   ],
-   "note": "NPS weather page"
-  },
-  {
-   "id": "c_rain",
-   "text": "Average rainfall is less than 2 inches (5 cm); occasional thunderstorms can cause flash floods.",
-   "sources": [
-    "nps_wx"
-   ],
-   "note": "NPS weather page; image: NASA PIA26197, Badwater Basin with a temporary lake after Hurricane Hilary (2023)"
-  }
- ]
+  "sources": [
+    {
+      "id": "nps_wx",
+      "citation": "National Park Service, Death Valley National Park, 'Weather and Climate'",
+      "url": "https://www.nps.gov/deva/learn/nature/weather-and-climate.htm",
+      "accessed": "2026-12-05"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c_record",
+      "text": "The world record highest air temperature of 134 F (57 C) was recorded at Furnace Creek on July 10, 1913.",
+      "sources": [
+        "nps_wx"
+      ],
+      "note": "NPS weather page"
+    },
+    {
+      "id": "c_basin",
+      "text": "The valley is a long, narrow basin 282 feet (86 m) below sea level, walled by high, steep mountain ranges.",
+      "sources": [
+        "nps_wx"
+      ],
+      "note": "NPS weather page"
+    },
+    {
+      "id": "c_why",
+      "text": "Clear, dry air and sparse plant cover allow sunlight to heat the desert surface; heat radiates back from the rocks and soil.",
+      "sources": [
+        "nps_wx"
+      ],
+      "note": "NPS weather page"
+    },
+    {
+      "id": "c_summer",
+      "text": "Summer temperatures often top 120 F (49 C) in the shade.",
+      "sources": [
+        "nps_wx"
+      ],
+      "note": "NPS weather page"
+    },
+    {
+      "id": "c_ground",
+      "text": "The highest ground temperature recorded was 201 F at Furnace Creek on July 15, 1972.",
+      "sources": [
+        "nps_wx"
+      ],
+      "note": "NPS weather page"
+    },
+    {
+      "id": "c_rain",
+      "text": "Average rainfall is less than 2 inches (5 cm); occasional thunderstorms can cause flash floods.",
+      "sources": [
+        "nps_wx"
+      ],
+      "note": "NPS weather page; image: NASA PIA26197, Badwater Basin with a temporary lake after Hurricane Hilary (2023)"
+    }
+  ]
 }
