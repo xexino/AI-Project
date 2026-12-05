@@ -2,7 +2,7 @@
  "id": "m002-safety-last",
  "title": "No Trick Shots",
  "series": "ONE TAKE",
- "duration_s": 39.9,
+ "duration_s": 46.1,
  "qc": "25/25",
  "packaging": {
   "first_frame_text": "No trick shots. He was really up there.",
@@ -84,6 +84,12 @@
   },
   {
    "text": "A prop bomb had exploded in Lloyd's hand, costing him the thumb and forefinger of his right hand, concealed by gloves.",
+   "sources": [
+    "loc_bann"
+   ]
+  },
+  {
+   "text": "Lloyd said he was scared at first, but after a while up there he became over-confident and would walk out beyond the platform.",
    "sources": [
     "loc_bann"
    ]

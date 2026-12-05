@@ -2,7 +2,7 @@
  "id": "m001-the-general",
  "title": "The Train That Really Fell",
  "series": "ONE TAKE",
- "duration_s": 43.0,
+ "duration_s": 46.4,
  "qc": "25/25",
  "packaging": {
   "first_frame_text": "This train really fell. One take.",
@@ -77,6 +77,12 @@
   },
   {
    "text": "The engine that plunged into the river was a double; it rested in the water for 15 years until it was hauled out for salvage in the scrap drives of World War II.",
+   "sources": [
+    "sfsff"
+   ]
+  },
+  {
+   "text": "Keaton learned to drive the engine himself.",
    "sources": [
     "sfsff"
    ]
