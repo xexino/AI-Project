@@ -25,7 +25,7 @@
    "#history",
    "#oddlight"
   ],
-  "pinned_comment": "Source: The Football Association, 'The History of The FA' (thefa.com). Images: Bell's Life in London reports (1863), John Nixon's watercolour of the Freemasons' Tavern, an 1875 engraving of its hall and a 1913 photograph of Ebenezer Morley, all public domain via Wikimedia Commons. AI narration."
+  "pinned_comment": "Source: The Football Association, 'The History of The FA' (thefa.com). Images: Bell's Life in London reports (1863), John Nixon's watercolour of the Freemasons' Tavern, an 1875 engraving of its hall, a 1913 photograph of Ebenezer Morley, and William Ralston's engravings of the 1872 Scotland v England match (shown for the look of early football, not of 1863), all public domain via Wikimedia Commons. AI narration."
  },
  "sources": [
   {
@@ -92,11 +92,12 @@
     "c_catch"
    ],
    "image": {
-    "commons": "The Football Association (Bells Life in London) 1863-11-28.png",
+    "commons": "1872 engl v scotland ralston.jpg",
     "license": "Public domain",
-    "credit": "Bell's Life in London, 28 November 1863",
-    "page": "https://commons.wikimedia.org/wiki/File:The_Football_Association_(Bells_Life_in_London)_1863-11-28.png"
-   }
+    "credit": "William Ralston (1848-1911), The Graphic, 1872",
+    "page": "https://commons.wikimedia.org/wiki/File:1872_engl_v_scotland_ralston.jpg"
+   },
+   "crop_x": 0.5
   },
   {
    "text": "London, the twenty-sixth of October, at the Freemasons' Tavern on Great Queen Street.",
@@ -162,12 +163,12 @@
     "c_catch"
    ],
    "image": {
-    "commons": "The Football Association (Bells Life in London) 1863-11-28.png",
+    "commons": "1872 engl v scotland-4.jpg",
     "license": "Public domain",
-    "credit": "Bell's Life in London, 28 November 1863",
-    "page": "https://commons.wikimedia.org/wiki/File:The_Football_Association_(Bells_Life_in_London)_1863-11-28.png"
+    "credit": "William Ralston (1848-1911), The Graphic, 1872",
+    "page": "https://commons.wikimedia.org/wiki/File:1872_engl_v_scotland-4.jpg"
    },
-   "crop_x": 0.6
+   "crop_x": 0.5
   },
   {
    "text": "The real fight was hacking, kicking an opponent's legs. Blackheath wanted to keep it.",
@@ -175,12 +176,12 @@
     "c_hack"
    ],
    "image": {
-    "commons": "The Football Association (Bell's Life in London), 1863-12-05.png",
+    "commons": "1872 engl v scotland-2.jpg",
     "license": "Public domain",
-    "credit": "Bell's Life in London, 5 December 1863",
-    "page": "https://commons.wikimedia.org/wiki/File:The_Football_Association_(Bell's_Life_in_London),_1863-12-05.png"
+    "credit": "William Ralston (1848-1911), The Graphic, 1872",
+    "page": "https://commons.wikimedia.org/wiki/File:1872_engl_v_scotland-2.jpg"
    },
-   "crop_x": 0.35
+   "crop_x": 0.4
   },
   {
    "text": "On the eighth of December, the laws were approved. No hacking.",
@@ -205,12 +206,12 @@
     "c_first"
    ],
    "image": {
-    "commons": "Football Association (Bell's Life in London) 1863 12 12.png",
+    "commons": "1872 engl v scotland ralston.jpg",
     "license": "Public domain",
-    "credit": "Bell's Life in London, 12 December 1863",
-    "page": "https://commons.wikimedia.org/wiki/File:Football_Association_(Bell's_Life_in_London)_1863_12_12.png"
+    "credit": "William Ralston (1848-1911), The Graphic, 1872",
+    "page": "https://commons.wikimedia.org/wiki/File:1872_engl_v_scotland_ralston.jpg"
    },
-   "crop_x": 0.65
+   "crop_x": 0.7
   },
   {
    "text": "So yes, in eighteen sixty-three, football's rule makers let you catch the ball.",
