@@ -19,3 +19,4 @@ Rendered by GitHub Actions from `factory/specs` (code branches). AI narration; p
 | [f013-crater-lake.mp4](f013-crater-lake.mp4) | The Lake No River Fills | 50.7 s | 25/25 |
 | [f014-carlsbad-bats.mp4](f014-carlsbad-bats.mp4) | The Cave That Breathes Out Bats | 46.8 s | 25/25 |
 | [f015-petrified-forest.mp4](f015-petrified-forest.mp4) | Trees Made of Stone | 44.2 s | 25/25 |
+| [f017-white-sands.mp4](f017-white-sands.mp4) | Dunes Made of Gypsum | 52.9 s | 25/25 |

@@ -1,0 +1,60 @@
+{
+ "id": "f017-white-sands",
+ "title": "Dunes Made of Gypsum",
+ "series": "STILL HERE",
+ "duration_s": 52.9,
+ "qc": "25/25",
+ "packaging": {
+  "first_frame_text": "These dunes aren't normal sand",
+  "caption": "White Sands, New Mexico: 275 square miles of gypsum dunes, the world's largest gypsum dunefield. The gypsum dissolved from the mountains, collected in ancient Lake Otero and crystallised as the lake dried. NPS facts; CC0 and NPS photographs, depth-animated. AI narration.",
+  "hashtags": [
+   "#whitesands",
+   "#newmexico",
+   "#geology",
+   "#nationalpark",
+   "#oddlight"
+  ],
+  "pinned_comment": "Sources: National Park Service, White Sands NP (home page; 'Geology of White Sands'). Photos: Z3lvs (CC0) and NPS (public domain). AI narration."
+ },
+ "ai_disclosure": "AI narration voice (Kokoro). Public-domain photographs, depth-animated: not original footage.",
+ "image_credits": [
+  "National Park Service Digital Image Archives",
+  "Z3lvs"
+ ],
+ "sources": [
+  {
+   "citation": "National Park Service, White Sands National Park (home page)",
+   "url": "https://www.nps.gov/whsa/index.htm"
+  },
+  {
+   "citation": "National Park Service, White Sands NP, 'Geology of White Sands'",
+   "url": "https://www.nps.gov/whsa/learn/geology-of-white-sands.htm"
+  }
+ ],
+ "claims": [
+  {
+   "text": "Wave-like dunes of gypsum sand have engulfed 275 square miles of desert, creating the world's largest gypsum dunefield.",
+   "sources": [
+    "nps_home"
+   ]
+  },
+  {
+   "text": "Rain and snowmelt carried dissolved gypsum from the surrounding mountain ranges into the Tularosa Basin.",
+   "sources": [
+    "nps_geo"
+   ]
+  },
+  {
+   "text": "Sediments eventually blocked the basin's outlet to the sea; trapped water formed Lake Otero, an ancient 1,600-square-mile lake.",
+   "sources": [
+    "nps_geo"
+   ]
+  },
+  {
+   "text": "With the end of the last Ice Age (~12,000 years ago) Lake Otero began to evaporate and most of it dried up; selenite crystals formed on Alkali Flat and strong winds broke them into small grains, polishing them brilliant white.",
+   "sources": [
+    "nps_geo"
+   ]
+  }
+ ]
+}
