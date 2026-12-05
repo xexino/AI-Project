@@ -28,7 +28,7 @@ python -m engine avatar \
   --python /path/to/sadtalker-env/bin/python
 ```
 
-The command normalizes audio to mono 16 kHz WAV, invokes SadTalker's still/full-image mode, copies the generated MP4 to the requested path, and writes a neighbouring JSON disclosure sidecar. Add `--enhancer gfpgan` only if that optional model is installed. Add `--cpu` to force CPU inference (expect it to be very slow).
+The command normalizes audio to mono 16 kHz WAV, invokes SadTalker's still/full-image mode, copies the generated MP4 to the requested path, and writes a neighbouring JSON disclosure sidecar. This is exposed as an ODDLIGHT CLI command and writes into the same project delivery tree; it is currently a standalone optional render, not an automatic stage in `engine produce`. Add `--enhancer gfpgan` only if that optional model is installed. Add `--cpu` to force CPU inference (expect it to be very slow).
 
 The output is a standalone talking-head clip. It is not yet a first-class scene stage in `engine produce`; it can be assembled with the normal FFmpeg/editing workflow after generation. Do not put face images, audio, model checkpoints, or generated personal data in Git.
 
