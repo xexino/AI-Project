@@ -64,6 +64,10 @@ def lint(spec: dict) -> list[str]:
                 errs.append(f"shot {i+1}: pop.says must be a phrase of the shot's text")
     if spec.get("style", "kinetic") not in ("kinetic", "documentary"):
         errs.append("style must be 'kinetic' or 'documentary'")
+        if re.search(r"\d", sh.get("text", "")):
+            errs.append(f"shot {i+1}: write numbers in words (the aligner needs words, not digits)")
+        if re.search(r"\bpoint (one|two|three|four|five|six|seven|eight|nine|zero) (one|two|three|four|five|six|seven|eight|nine|zero)\b", sh.get("text", ""), re.I):
+            errs.append(f"shot {i+1}: avoid two-digit decimals like 'one point three two' (Whisper writes them as digits); round them in words")
     words = sum(len(s["text"].split()) for s in spec["shots"])
     if not 60 <= words <= 330:
         errs.append(f"narration is {words} words (60-330)")
