@@ -1,0 +1,224 @@
+{
+ "id": "f004-moon-drift",
+ "series": "STILL HERE",
+ "title": "The Moon Is Leaving",
+ "topic": "Lunar laser ranging off Apollo retroreflectors shows the Moon receding from Earth by about 3.8 cm per year",
+ "mood": "wonder",
+ "voice": "am_michael",
+ "lang": "en-us",
+ "move_offset": 1,
+ "cover": {
+  "scene": "s01",
+  "lines": [
+   "The Moon is",
+   "leaving"
+  ]
+ },
+ "packaging": {
+  "first_frame_text": "The Moon moves 3.8 cm farther away each year",
+  "caption": "Apollo crews left mirrors on the Moon. Fifty years of laser echoes off them show the Moon drifting away about 3.8 cm a year, roughly as fast as fingernails grow. NASA photographs, depth-animated.",
+  "hashtags": [
+   "#moon",
+   "#apollo",
+   "#space",
+   "#science",
+   "#oddlight"
+  ],
+  "pinned_comment": "Sources: NASA, 'Laser Beams Reflected Between Earth and Moon Boost Science'; NASA GSFC, 'Measuring the Moon's Distance' (LPI Bulletin 72, 1994). Photos: NASA (public domain) and Smithsonian NASM (CC0). AI narration."
+ },
+ "shots": [
+  {
+   "text": "The Moon is drifting away from us, about three point eight centimetres every year.",
+   "claims": [
+    "c_rate"
+   ],
+   "image": {
+    "commons": "NASA Earthrise AS08-14-2383 Apollo 8 1968-12-24.jpg",
+    "license": "Public domain",
+    "credit": "NASA/Bill Anders",
+    "page": "https://commons.wikimedia.org/wiki/File:NASA_Earthrise_AS08-14-2383_Apollo_8_1968-12-24.jpg"
+   },
+   "pop": {
+    "text": "3.8 CM",
+    "sub": "EVERY YEAR",
+    "says": "about three point eight centimetres every year."
+   }
+  },
+  {
+   "text": "We know because in nineteen sixty-nine, Apollo eleven astronauts set this on the surface.",
+   "claims": [
+    "c_a11"
+   ],
+   "image": {
+    "commons": "AS11-40-5952 - Apollo 11 - Apollo 11 Mission image - The Laser Ranging Retroreflector (LRRR) - NARA - 16685293.jpg",
+    "license": "Public domain",
+    "credit": "NASA",
+    "page": "https://commons.wikimedia.org/wiki/File:AS11-40-5952_-_Apollo_11_-_Apollo_11_Mission_image_-_The_Laser_Ranging_Retroreflector_(LRRR)_-_NARA_-_16685293.jpg"
+   }
+  },
+  {
+   "text": "A panel of one hundred glass corner cubes. Each one sends light straight back the way it came.",
+   "claims": [
+    "c_cubes"
+   ],
+   "image": {
+    "commons": "Laser Ranging Retro-Reflector, Apollo (NASM2020-00365).jpg",
+    "license": "CC0",
+    "credit": "Smithsonian National Air and Space Museum/Mark Avino",
+    "page": "https://commons.wikimedia.org/wiki/File:Laser_Ranging_Retro-Reflector,_Apollo_(NASM2020-00365).jpg"
+   }
+  },
+  {
+   "text": "Apollo fourteen and fifteen crews left more.",
+   "claims": [
+    "c_more"
+   ],
+   "image": {
+    "commons": "AS14-67-9386 - Apollo 14 - Apollo 14 Mission image - Close-up view of the Laser Ranging Retroreflector (LRRR) - NARA - 16697919.jpg",
+    "license": "Public domain",
+    "credit": "NASA",
+    "page": "https://commons.wikimedia.org/wiki/File:AS14-67-9386_-_Apollo_14_-_Apollo_14_Mission_image_-_Close-up_view_of_the_Laser_Ranging_Retroreflector_(LRRR)_-_NARA_-_16697919.jpg"
+   }
+  },
+  {
+   "text": "From Earth, observatories fire a laser at them, and time how long the light takes to come back.",
+   "claims": [
+    "c_method"
+   ],
+   "image": {
+    "commons": "Earthrise over Compton crater -LRO full res.jpg",
+    "license": "Public domain",
+    "credit": "NASA / Goddard Space Flight Center / Arizona State University",
+    "page": "https://commons.wikimedia.org/wiki/File:Earthrise_over_Compton_crater_-LRO_full_res.jpg"
+   }
+  },
+  {
+   "text": "By the time it reaches the Moon, the beam is about four miles wide. Scientists compare aiming it to hitting a moving dime, two miles away, with a rifle.",
+   "claims": [
+    "c_beam"
+   ],
+   "image": {
+    "commons": "ALSEP AS15-85-11468.jpg",
+    "license": "Public domain",
+    "credit": "Dave Scott, NASA",
+    "page": "https://commons.wikimedia.org/wiki/File:ALSEP_AS15-85-11468.jpg"
+   },
+   "pop": {
+    "text": "4 MILES WIDE",
+    "sub": "WHEN IT HITS THE MOON",
+    "says": "about four miles wide."
+   }
+  },
+  {
+   "text": "In the nineteen-nineties, even on a good night, only about one photon came back every few seconds.",
+   "claims": [
+    "c_photon"
+   ],
+   "image": {
+    "commons": "AS11-40-5950 - Apollo 11 - Apollo 11 Mission image - Deployed experiments and Lunar Module - NARA - 16685286.jpg",
+    "license": "Public domain",
+    "credit": "NASA",
+    "page": "https://commons.wikimedia.org/wiki/File:AS11-40-5950_-_Apollo_11_-_Apollo_11_Mission_image_-_Deployed_experiments_and_Lunar_Module_-_NARA_-_16685286.jpg"
+   }
+  },
+  {
+   "text": "After fifty years of those echoes, the answer is in. About as fast as your fingernails grow, the Moon is drifting away, three point eight centimetres every year.",
+   "claims": [
+    "c_rate",
+    "c_50"
+   ],
+   "tail": 1.2,
+   "image": {
+    "commons": "Earth-moon.jpg",
+    "license": "Public domain",
+    "credit": "NASA/Bill Anders",
+    "page": "https://commons.wikimedia.org/wiki/File:Earth-moon.jpg"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "nasa_lro",
+   "citation": "NASA, 'Laser Beams Reflected Between Earth and Moon Boost Science'",
+   "url": "https://www.nasa.gov/missions/lro/laser-beams-reflected-between-earth-and-moon-boost-science/",
+   "accessed": "2026-12-03"
+  },
+  {
+   "id": "gsfc_llr",
+   "citation": "NASA GSFC, 'Measuring the Moon's Distance: Apollo Laser Ranging Experiments Yield Results' (from LPI Bulletin No. 72, 1994)",
+   "url": "https://eclipse.gsfc.nasa.gov/help/ApolloLaser.html",
+   "accessed": "2026-12-03"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c_rate",
+   "text": "Lunar laser ranging shows the Earth and Moon drifting apart by about 3.8 cm (1.5 in) per year, the rate that fingernails grow.",
+   "sources": [
+    "nasa_lro",
+    "gsfc_llr"
+   ],
+   "note": "NASA: 'drifting apart at the rate that fingernails grow, or 1.5 inches (3.8 centimeters) per year'; GSFC: 'receding from Earth at a rate of about 3.8 centimeters per year'"
+  },
+  {
+   "id": "c_a11",
+   "text": "The first laser ranging retroreflector was placed on the Moon in 1969 by the Apollo 11 astronauts.",
+   "sources": [
+    "gsfc_llr",
+    "nasa_lro"
+   ],
+   "note": "GSFC page"
+  },
+  {
+   "id": "c_cubes",
+   "text": "The Apollo 11 reflector has 100 fused-silica corner cubes, which reflect light back toward its point of origin.",
+   "sources": [
+    "gsfc_llr",
+    "nasa_lro"
+   ],
+   "note": "GSFC: 100 fused silica half-cubes; NASA: corner cubes reflect light back to any direction it comes from. Image is the Smithsonian's Apollo LRRR artifact."
+  },
+  {
+   "id": "c_more",
+   "text": "Apollo 14 (1971) and Apollo 15 (1971) astronauts also delivered reflector panels.",
+   "sources": [
+    "nasa_lro"
+   ],
+   "note": "NASA LRO article"
+  },
+  {
+   "id": "c_method",
+   "text": "Ranging observatories aim a laser beam at the reflector and time the light's round trip.",
+   "sources": [
+    "gsfc_llr",
+    "nasa_lro"
+   ],
+   "note": "Both pages"
+  },
+  {
+   "id": "c_beam",
+   "text": "At the Moon's surface the beam is roughly four miles wide; scientists liken aiming it to using a rifle to hit a moving dime two miles away.",
+   "sources": [
+    "gsfc_llr"
+   ],
+   "note": "GSFC page"
+  },
+  {
+   "id": "c_photon",
+   "text": "As reported in 1994, even under good viewing conditions only one photon was received every few seconds.",
+   "sources": [
+    "gsfc_llr"
+   ],
+   "note": "GSFC page"
+  },
+  {
+   "id": "c_50",
+   "text": "Scientists have been collecting lunar ranging data for about 50 years.",
+   "sources": [
+    "nasa_lro"
+   ],
+   "note": "NASA: 'Now that we've been collecting data for 50 years'"
+  }
+ ],
+ "style": "kinetic"
+}

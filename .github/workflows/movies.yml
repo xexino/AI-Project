@@ -1,0 +1,96 @@
+# ODDLIGHT classic movies: renders every spec in factory/movies/ that has no video yet, one free GitHub-hosted runner per film.
+# Clips are cut picture-only from a public-domain print (Internet Archive / Library of Congress) by HTTP range seek, so the
+# whole film is never downloaded. Footage scenes render with FFmpeg (fast); only the end card needs the browser.
+# Nothing is paid for or posted; QC-passed MP4s + sidecars go to the `videos` branch under movies/.
+name: movies
+on:
+  push:
+    branches: [claude/tender-dirac-duack6]
+    paths: ["factory/movies/**", "tools/movies/**", "engine/providers/clip.py", ".github/workflows/movies.yml"]
+  workflow_dispatch:
+    inputs:
+      specs: {description: "space-separated movie ids to (re)render; blank = every movie without a video", required: false, default: ""}
+permissions:
+  contents: write
+concurrency: {group: movies, cancel-in-progress: false}
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs: {ids: "${{ steps.p.outputs.ids }}"}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: |
+          git fetch --depth=1 origin videos && done=$(git ls-tree -r --name-only FETCH_HEAD -- movies | sed -n 's#^movies/\(m[0-9][^/]*\)\.mp4$#\1#p' | tr '\n' ' ') || done=""
+          echo "already rendered: $done"
+          ids=$(python3 - "$done" "${{ inputs.specs }}" <<'PY'
+          import json, sys, pathlib
+          done, only = set(sys.argv[1].split()), set(sys.argv[2].split())
+          ids = [p.stem for p in sorted(pathlib.Path("factory/movies").glob("m*.json"))]
+          print(json.dumps([i for i in ids if i in only] if only else [i for i in ids if i not in done]))
+          PY
+          )
+          echo "ids=$ids" >> "$GITHUB_OUTPUT"
+
+  render:
+    needs: plan
+    if: needs.plan.outputs.ids != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix: {id: "${{ fromJSON(needs.plan.outputs.ids) }}"}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - uses: actions/setup-node@v4
+        with: {node-version: "22"}
+      - uses: actions/cache@v4
+        with: {path: ~/.cache/ms-playwright, key: oddlight-playwright-v1}
+      - uses: actions/cache@v4
+        with: {path: models, key: oddlight-kokoro-v1}
+      - name: Engine packages, three.js + Chromium
+        run: |
+          sudo apt-get update -q -o Acquire::Retries=3 && sudo apt-get install -y -q --no-install-recommends ffmpeg
+          pip install -q -r requirements.txt
+          cd engine/three && npm ci --silent && npx playwright install chromium
+      - name: Kokoro model (Apache-2.0)
+        run: |
+          mkdir -p models && cd models
+          [ -f kokoro-v1.0.onnx ] || curl -sSLO https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx
+          [ -f voices-v1.0.bin ] || curl -sSLO https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
+      - name: Lint (legal + editorial) and cut the clips (picture only)
+        run: python tools/movies/build.py factory/movies/${{ matrix.id }}.json --fetch
+      - name: Produce (narration, timing, clip + end-card render, music, captions, assembly, QC)
+        run: python -m engine produce --project productions/${{ matrix.id }} --jobs 2
+      - name: Collect
+        if: always()
+        run: |
+          id=${{ matrix.id }}; d=productions/$id; mkdir -p out logs
+          [ -f $d/delivery/final_video.mp4 ] && cp $d/delivery/final_video.mp4 out/$id.mp4 || true
+          [ -f $d/delivery/thumbnail.jpg ] && cp $d/delivery/thumbnail.jpg out/$id.jpg || true
+          python3 tools/factory/sidecar.py $id > out/$id.json || true
+          cp -r $d/work/qc $d/work/production_report.json $d/project.json logs/ 2>/dev/null || true
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with: {name: "movie-${{ matrix.id }}", path: out/, retention-days: 30}
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with: {name: "failed-${{ matrix.id }}", path: logs/, retention-days: 14}
+
+  publish:
+    needs: render
+    if: always() && needs.render.result != 'skipped'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with: {pattern: "movie-*", merge-multiple: true, path: new}
+      - name: Commit to the videos branch
+        run: |
+          ls new/*.mp4 >/dev/null 2>&1 || { echo "nothing passed QC"; exit 0; }
+          git clone -q --depth 1 --branch videos "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" vb
+          cd vb && mkdir -p movies && cp ../new/* movies/
+          git config user.name "oddlight-factory[bot]"; git config user.email "factory@users.noreply.github.com"
+          git add movies && git commit -q -m "movies: $(ls ../new/*.mp4 | xargs -n1 basename | tr '\n' ' ')"
+          for i in 1 2 3 4; do git push -q origin videos && break; git pull -q --no-rebase --no-edit origin videos; sleep $((i*5)); done

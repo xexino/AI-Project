@@ -1,0 +1,219 @@
+{
+ "id": "f013-crater-lake",
+ "series": "STILL HERE",
+ "title": "The Lake No River Fills",
+ "style": "kinetic",
+ "topic": "Crater Lake, Oregon: the deepest lake in the US, in the caldera of Mount Mazama, fed only by rain and snow",
+ "mood": "dark",
+ "voice": "bm_george",
+ "lang": "en-gb",
+ "move_offset": 3,
+ "cover": {
+  "scene": "s01",
+  "lines": [
+   "The lake",
+   "no river fills"
+  ]
+ },
+ "packaging": {
+  "first_frame_text": "No river flows into this lake",
+  "caption": "Crater Lake, Oregon: 1,943 ft deep, the deepest lake in the US, sitting in the caldera of Mount Mazama, which collapsed 7,700 years ago. No inlets or outlets: rain and snow fill it. NPS/USGS figures; NPS and CC0 photographs, depth-animated. AI narration.",
+  "hashtags": [
+   "#craterlake",
+   "#oregon",
+   "#volcano",
+   "#nationalpark",
+   "#oddlight"
+  ],
+  "pinned_comment": "Sources: National Park Service, 'Crater Lake' and Crater Lake NP home page; USGS Fact Sheet 092-02, 'Mount Mazama and Crater Lake'. Photos: NPS (public domain) and Vulturesong (CC0). AI narration."
+ },
+ "shots": [
+  {
+   "text": "No river flows into this lake. Yet it's the deepest in the United States.",
+   "claims": [
+    "c_inlets",
+    "c_deep"
+   ],
+   "image": {
+    "commons": "Crater Lake National Park - HCP - October 03, 2022 - 01 - Wizard Island.jpg",
+    "license": "CC0",
+    "credit": "Vulturesong",
+    "page": "https://commons.wikimedia.org/wiki/File:Crater_Lake_National_Park_-_HCP_-_October_03,_2022_-_01_-_Wizard_Island.jpg"
+   }
+  },
+  {
+   "text": "This is Crater Lake, in Oregon. One thousand nine hundred and forty-three feet deep.",
+   "claims": [
+    "c_deep"
+   ],
+   "pop": {
+    "text": "1,943 FT",
+    "sub": "DEEPEST IN THE USA",
+    "says": "One thousand nine hundred and forty-three feet deep."
+   },
+   "image": {
+    "commons": "Crater Lake National Park - HCP - October 13, 2022 - 020.jpg",
+    "license": "CC0",
+    "credit": "Vulturesong",
+    "page": "https://commons.wikimedia.org/wiki/File:Crater_Lake_National_Park_-_HCP_-_October_13,_2022_-_020.jpg"
+   }
+  },
+  {
+   "text": "Seven thousand seven hundred years ago, a twelve-thousand-foot volcano here, Mount Mazama, erupted.",
+   "claims": [
+    "c_mazama"
+   ],
+   "pop": {
+    "text": "7,700 YRS AGO",
+    "sub": "MOUNT MAZAMA ERUPTS",
+    "says": "Seven thousand seven hundred years ago,"
+   },
+   "image": {
+    "commons": "Crater Lake National Park - HCP - October 13, 2022 - 019.jpg",
+    "license": "CC0",
+    "credit": "Vulturesong",
+    "page": "https://commons.wikimedia.org/wiki/File:Crater_Lake_National_Park_-_HCP_-_October_13,_2022_-_019.jpg"
+   }
+  },
+  {
+   "text": "So much molten rock blew out that the summit collapsed, leaving a basin five miles across and about a mile deep.",
+   "claims": [
+    "c_caldera"
+   ],
+   "image": {
+    "commons": "Crater Lake National Park - HCP - October 13, 2022 - 025.jpg",
+    "license": "CC0",
+    "credit": "Vulturesong",
+    "page": "https://commons.wikimedia.org/wiki/File:Crater_Lake_National_Park_-_HCP_-_October_13,_2022_-_025.jpg"
+   }
+  },
+  {
+   "text": "Then rain and snow began to fill it.",
+   "claims": [
+    "c_fill"
+   ],
+   "image": {
+    "commons": "Crater Lake in Winter 3, Crater Lake National Park.jpg",
+    "license": "Public domain",
+    "credit": "National Park Service",
+    "page": "https://commons.wikimedia.org/wiki/File:Crater_Lake_in_Winter_3,_Crater_Lake_National_Park.jpg"
+   }
+  },
+  {
+   "text": "Today, about forty-two feet of snow falls here in an average year.",
+   "claims": [
+    "c_snow"
+   ],
+   "pop": {
+    "text": "42 FT",
+    "sub": "A YEAR, ON AVERAGE",
+    "says": "about forty-two feet of snow"
+   },
+   "image": {
+    "commons": "Crater Lake in Winter 1, Crater Lake National Park.jpg",
+    "license": "Public domain",
+    "credit": "National Park Service",
+    "page": "https://commons.wikimedia.org/wiki/File:Crater_Lake_in_Winter_1,_Crater_Lake_National_Park.jpg"
+   }
+  },
+  {
+   "text": "There are no inlets and no outlets. Evaporation and seepage keep the lake from getting any deeper.",
+   "claims": [
+    "c_inlets"
+   ],
+   "image": {
+    "commons": "Crater Lake National Park - HCP - October 13, 2022 - 008.jpg",
+    "license": "CC0",
+    "credit": "Vulturesong",
+    "page": "https://commons.wikimedia.org/wiki/File:Crater_Lake_National_Park_-_HCP_-_October_13,_2022_-_008.jpg"
+   }
+  },
+  {
+   "text": "No river feeds it. Only rain and snow fill the deepest lake in the United States.",
+   "claims": [
+    "c_inlets",
+    "c_deep"
+   ],
+   "tail": 1.2,
+   "image": {
+    "commons": "Crater Lake National Park - HCP - October 13, 2022 - 021.jpg",
+    "license": "CC0",
+    "credit": "Vulturesong",
+    "page": "https://commons.wikimedia.org/wiki/File:Crater_Lake_National_Park_-_HCP_-_October_13,_2022_-_021.jpg"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "nps_place",
+   "citation": "National Park Service, 'Crater Lake' (place page)",
+   "url": "https://www.nps.gov/places/crater-lake.htm",
+   "accessed": "2026-12-04"
+  },
+  {
+   "id": "nps_home",
+   "citation": "National Park Service, Crater Lake National Park (home page)",
+   "url": "https://www.nps.gov/crla/index.htm",
+   "accessed": "2026-12-04"
+  },
+  {
+   "id": "usgs_fs",
+   "citation": "USGS Fact Sheet 092-02, 'Mount Mazama and Crater Lake: Growth and Destruction of a Cascades Volcano'",
+   "url": "https://pubs.usgs.gov/fs/2002/fs092-02/",
+   "accessed": "2026-12-04"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c_deep",
+   "text": "Crater Lake, 1,943 ft (592 m) deep, is the deepest lake in the United States.",
+   "sources": [
+    "nps_place",
+    "nps_home"
+   ],
+   "note": "NPS"
+  },
+  {
+   "id": "c_mazama",
+   "text": "The caldera formed when the 12,000-ft Mount Mazama collapsed 7,700 years ago following a large eruption.",
+   "sources": [
+    "nps_place",
+    "usgs_fs"
+   ],
+   "note": "NPS place page; USGS fact sheet"
+  },
+  {
+   "id": "c_caldera",
+   "text": "So much molten rock was expelled that the summit collapsed into a caldera about 5 miles (8 km) in diameter and one mile (1.6 km) deep.",
+   "sources": [
+    "usgs_fs"
+   ],
+   "note": "USGS fact sheet"
+  },
+  {
+   "id": "c_fill",
+   "text": "Rain and snowmelt began to fill the caldera after the eruption.",
+   "sources": [
+    "usgs_fs",
+    "nps_home"
+   ],
+   "note": "USGS fact sheet; NPS: 'fed by rain and snow'"
+  },
+  {
+   "id": "c_snow",
+   "text": "Annual average snowfall is 42 feet (13 m); average precipitation 67 inches supplies the lake.",
+   "sources": [
+    "nps_place"
+   ],
+   "note": "NPS place page"
+  },
+  {
+   "id": "c_inlets",
+   "text": "There are no inlets or outlets; evaporation and seepage prevent the lake from becoming any deeper.",
+   "sources": [
+    "nps_place"
+   ],
+   "note": "NPS place page"
+  }
+ ]
+}

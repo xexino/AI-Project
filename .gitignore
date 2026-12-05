@@ -1,0 +1,44 @@
+# secrets
+.env
+.env.*
+!.env.example
+*.pem
+*token*.json
+credentials*.json
+# generated media & caches
+projects/*/media/
+*.mp4
+*.mov
+*.wav
+*.mp3
+__pycache__/
+.venv/
+node_modules/
+models/
+experiments/**/out/
+experiments/**/node_modules/
+experiments/voice/*.wav
+productions/*/build/
+productions/*/output/
+engine/three/node_modules/
+productions/*/work/
+productions/*/delivery/
+productions/*/.delivery.tmp/
+productions/*/baseline/
+var/
+.pytest_cache/
+comparison/**/*.mp4
+comparison/**/*.png
+!comparison/**/*thumb_180px.png
+productions/**/references/images/
+productions/**/work/
+productions/**/delivery/
+productions/**/.delivery.tmp/
+productions/**/comparison/videos/
+productions/**/experiments/*/images/
+productions/006-*/stills/
+productions/006-*/look_test*.mp4
+# factory productions are generated from factory/specs in CI
+productions/f[0-9]*/
+productions/c[0-9]*/
+productions/m[0-9]*/

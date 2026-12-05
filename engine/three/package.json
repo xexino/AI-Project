@@ -1,0 +1,11 @@
+{
+  "name": "oddlight-three",
+  "version": "1.0.0",
+  "description": "Deterministic procedural 3D scene renderer for the ODDLIGHT engine",
+  "dependencies": {
+    "three": "0.170.0",
+    "playwright": "1.63.0"
+  },
+  "private": true,
+  "license": "UNLICENSED"
+}

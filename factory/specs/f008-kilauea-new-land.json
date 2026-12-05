@@ -1,0 +1,223 @@
+{
+ "id": "f008-kilauea-new-land",
+ "series": "STILL HERE",
+ "title": "The Island That Grew",
+ "style": "kinetic",
+ "topic": "Kilauea's 2018 lower East Rift Zone eruption added 875 acres of new land while the summit collapsed",
+ "mood": "tense",
+ "voice": "am_michael",
+ "lang": "en-us",
+ "move_offset": 4,
+ "cover": {
+  "scene": "s05",
+  "lines": [
+   "The island",
+   "that grew"
+  ]
+ },
+ "packaging": {
+  "first_frame_text": "In 2018, Hawaii got bigger",
+  "caption": "May-August 2018: Kilauea's eruption covered 13.7 square miles with lava and added 875 acres of new land, while the summit crater sank to about 1,600 ft deep. NPS figures; USGS photographs, depth-animated. AI narration.",
+  "hashtags": [
+   "#kilauea",
+   "#hawaii",
+   "#volcano",
+   "#geology",
+   "#oddlight"
+  ],
+  "pinned_comment": "Source: National Park Service, Hawaii Volcanoes NP, '2018 Eruption and Summit Collapse'. Photos: USGS and NPS, public domain. AI narration."
+ },
+ "shots": [
+  {
+   "text": "In twenty eighteen, a volcano made the island of Hawaii bigger.",
+   "claims": [
+    "c_newland"
+   ],
+   "image": {
+    "commons": "USGS Kīlauea multimediaFile-2175(2018-06-05).jpg",
+    "license": "Public domain",
+    "credit": "United States Geological Survey",
+    "page": "https://commons.wikimedia.org/wiki/File:USGS_Kīlauea_multimediaFile-2175(2018-06-05).jpg"
+   }
+  },
+  {
+   "text": "On May the third, the first crack opened in a neighbourhood, and lava began to pour out.",
+   "claims": [
+    "c_may3"
+   ],
+   "image": {
+    "commons": "Kilauea eastern rift zone fissure eruption May 2018.jpg",
+    "license": "Public domain",
+    "credit": "United States Geological Survey",
+    "page": "https://commons.wikimedia.org/wiki/File:Kilauea_eastern_rift_zone_fissure_eruption_May_2018.jpg"
+   }
+  },
+  {
+   "text": "Over the next two months, lava covered thirteen point seven square miles, dozens of feet deep in places.",
+   "claims": [
+    "c_area"
+   ],
+   "pop": {
+    "text": "13.7 SQ MI",
+    "sub": "COVERED IN LAVA",
+    "says": "thirteen point seven square miles,"
+   },
+   "image": {
+    "commons": "USGS Kīlauea multimediaFile-2209 (2018-06-09).jpg",
+    "license": "Public domain",
+    "credit": "United States Geological Survey",
+    "page": "https://commons.wikimedia.org/wiki/File:USGS_Kīlauea_multimediaFile-2209_(2018-06-09).jpg"
+   }
+  },
+  {
+   "text": "It destroyed seven hundred homes, and displaced more than two thousand people.",
+   "claims": [
+    "c_homes"
+   ],
+   "image": {
+    "commons": "USGS Kīlauea multimediaFile-2469 (2018-07-21).jpg",
+    "license": "Public domain",
+    "credit": "United States Geological Survey",
+    "page": "https://commons.wikimedia.org/wiki/File:USGS_Kīlauea_multimediaFile-2469_(2018-07-21).jpg"
+   }
+  },
+  {
+   "text": "Where the lava reached the ocean, it didn't stop. It built new land.",
+   "claims": [
+    "c_newland"
+   ],
+   "image": {
+    "commons": "USGS Kīlauea multimediaFile-2470 (2018-07-21).jpg",
+    "license": "Public domain",
+    "credit": "United States Geological Survey",
+    "page": "https://commons.wikimedia.org/wiki/File:USGS_Kīlauea_multimediaFile-2470_(2018-07-21).jpg"
+   }
+  },
+  {
+   "text": "Eight hundred and seventy-five acres of it.",
+   "claims": [
+    "c_newland"
+   ],
+   "pop": {
+    "text": "875 ACRES",
+    "sub": "OF NEW LAND",
+    "says": "Eight hundred and seventy-five acres of it."
+   },
+   "image": {
+    "commons": "Kilauea Fissure 8 cone erupting on 6-28-2018.jpg",
+    "license": "Public domain",
+    "credit": "United States Geological Survey",
+    "page": "https://commons.wikimedia.org/wiki/File:Kilauea_Fissure_8_cone_erupting_on_6-28-2018.jpg"
+   }
+  },
+  {
+   "text": "At the summit, the ground inside the caldera sank about every twenty-eight hours, for weeks on end. More than sixty thousand earthquakes shook the area.",
+   "claims": [
+    "c_summit"
+   ],
+   "image": {
+    "commons": "Crater Rim Drive in the crater (43382827294).jpg",
+    "license": "Public domain",
+    "credit": "USGS, via Hawaii Volcanoes NPS",
+    "page": "https://commons.wikimedia.org/wiki/File:Crater_Rim_Drive_in_the_crater_(43382827294).jpg"
+   }
+  },
+  {
+   "text": "The crater there grew from two hundred and eighty feet deep to about sixteen hundred.",
+   "claims": [
+    "c_crater"
+   ],
+   "pop": {
+    "text": "1,600 FT",
+    "sub": "DEEP",
+    "says": "about sixteen hundred."
+   },
+   "image": {
+    "commons": "Halemaumau Crater quadrupled from Uwekahuna bluff (44101540681).jpg",
+    "license": "Public domain",
+    "credit": "Hawaii Volcanoes NPS",
+    "page": "https://commons.wikimedia.org/wiki/File:Halemaumau_Crater_quadrupled_from_Uwekahuna_bluff_(44101540681).jpg"
+   }
+  },
+  {
+   "text": "By September, it was over. And the island of Hawaii was bigger.",
+   "claims": [
+    "c_end",
+    "c_newland"
+   ],
+   "tail": 1.2,
+   "image": {
+    "commons": "USGS Kīlauea multimediaFile-2618 (2018-09-02).jpg",
+    "license": "Public domain",
+    "credit": "United States Geological Survey",
+    "page": "https://commons.wikimedia.org/wiki/File:USGS_Kīlauea_multimediaFile-2618_(2018-09-02).jpg"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "nps_2018",
+   "citation": "National Park Service, Hawaii Volcanoes National Park, '2018 Eruption and Summit Collapse'",
+   "url": "https://www.nps.gov/havo/learn/nature/2018-eruption.htm",
+   "accessed": "2026-12-03"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c_newland",
+   "text": "The 2018 Lower East Rift Zone flows added 875 acres of new land to the island of Hawaii.",
+   "sources": [
+    "nps_2018"
+   ],
+   "note": "NPS page"
+  },
+  {
+   "id": "c_may3",
+   "text": "On May 3, 2018 the first fissure of the eruption opened in a residential subdivision, Leilani Estates.",
+   "sources": [
+    "nps_2018"
+   ],
+   "note": "NPS page"
+  },
+  {
+   "id": "c_area",
+   "text": "Over the next two months lava covered 13.7 square miles of land, several dozens of feet deep in places.",
+   "sources": [
+    "nps_2018"
+   ],
+   "note": "NPS page"
+  },
+  {
+   "id": "c_homes",
+   "text": "The flows destroyed 700 homes and displaced over 2,000 people.",
+   "sources": [
+    "nps_2018"
+   ],
+   "note": "NPS page"
+  },
+  {
+   "id": "c_summit",
+   "text": "Every 28 hours on average the ground within the summit caldera sank; from May through August over 60,000 earthquakes shook the area.",
+   "sources": [
+    "nps_2018"
+   ],
+   "note": "NPS page"
+  },
+  {
+   "id": "c_crater",
+   "text": "Halemaumau crater grew from 280 ft (85 m) deep to about 1,600 ft (488 m) deep.",
+   "sources": [
+    "nps_2018"
+   ],
+   "note": "NPS page"
+  },
+  {
+   "id": "c_end",
+   "text": "By September 2018 the eruption had concluded.",
+   "sources": [
+    "nps_2018"
+   ],
+   "note": "NPS page"
+  }
+ ]
+}

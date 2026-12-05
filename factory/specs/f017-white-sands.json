@@ -1,0 +1,187 @@
+{
+ "id": "f017-white-sands",
+ "series": "STILL HERE",
+ "title": "Dunes Made of Gypsum",
+ "style": "kinetic",
+ "topic": "White Sands, New Mexico: the world's largest gypsum dunefield, and how a closed basin made it",
+ "mood": "tense",
+ "voice": "bm_george",
+ "lang": "en-gb",
+ "move_offset": 6,
+ "cover": {
+  "scene": "s01",
+  "lines": [
+   "Dunes made",
+   "of gypsum"
+  ]
+ },
+ "packaging": {
+  "first_frame_text": "These dunes aren't normal sand",
+  "caption": "White Sands, New Mexico: 275 square miles of gypsum dunes, the world's largest gypsum dunefield. The gypsum dissolved from the mountains, collected in ancient Lake Otero and crystallised as the lake dried. NPS facts; CC0 and NPS photographs, depth-animated. AI narration.",
+  "hashtags": [
+   "#whitesands",
+   "#newmexico",
+   "#geology",
+   "#nationalpark",
+   "#oddlight"
+  ],
+  "pinned_comment": "Sources: National Park Service, White Sands NP (home page; 'Geology of White Sands'). Photos: Z3lvs (CC0) and NPS (public domain). AI narration."
+ },
+ "shots": [
+  {
+   "text": "These dunes aren't made of normal sand. They're gypsum.",
+   "claims": [
+    "c_gypsum"
+   ],
+   "image": {
+    "commons": "Gypsum dune field below the mountains, White Sands National Park, New Mexico.jpg",
+    "license": "CC0",
+    "credit": "Z3lvs",
+    "page": "https://commons.wikimedia.org/wiki/File:Gypsum_dune_field_below_the_mountains,_White_Sands_National_Park,_New_Mexico.jpg"
+   }
+  },
+  {
+   "text": "This is White Sands, in New Mexico.",
+   "claims": [
+    "c_gypsum"
+   ],
+   "image": {
+    "commons": "White Sands National Monument WHSA3781.jpg",
+    "license": "Public domain",
+    "credit": "National Park Service Digital Image Archives",
+    "page": "https://commons.wikimedia.org/wiki/File:White_Sands_National_Monument_WHSA3781.jpg"
+   }
+  },
+  {
+   "text": "Its dunes cover two hundred and seventy-five square miles, the largest gypsum dunefield in the world.",
+   "claims": [
+    "c_gypsum"
+   ],
+   "pop": {
+    "text": "275 SQ MI",
+    "sub": "OF GYPSUM DUNES",
+    "says": "two hundred and seventy-five square miles,"
+   },
+   "image": {
+    "commons": "Gypsum dunes below the mountains, White Sands National Park, New Mexico.jpg",
+    "license": "CC0",
+    "credit": "Z3lvs",
+    "page": "https://commons.wikimedia.org/wiki/File:Gypsum_dunes_below_the_mountains,_White_Sands_National_Park,_New_Mexico.jpg"
+   }
+  },
+  {
+   "text": "The gypsum comes from the surrounding mountains. Rain and snowmelt dissolve it and carry it down into the basin.",
+   "claims": [
+    "c_source"
+   ],
+   "image": {
+    "commons": "Gypsum dunes and Dunes Drive under storm cloud, White Sands National Park, New Mexico.jpg",
+    "license": "CC0",
+    "credit": "Z3lvs",
+    "page": "https://commons.wikimedia.org/wiki/File:Gypsum_dunes_and_Dunes_Drive_under_storm_cloud,_White_Sands_National_Park,_New_Mexico.jpg"
+   }
+  },
+  {
+   "text": "The basin's outlet to the sea was blocked long ago, so the water stayed, forming Lake Otero, about sixteen hundred square miles.",
+   "claims": [
+    "c_otero"
+   ],
+   "pop": {
+    "text": "1,600 SQ MI",
+    "sub": "ANCIENT LAKE OTERO",
+    "says": "about sixteen hundred square miles."
+   },
+   "image": {
+    "commons": "Panorama of the gypsum flats, White Sands National Park, New Mexico.jpg",
+    "license": "CC0",
+    "credit": "Z3lvs",
+    "page": "https://commons.wikimedia.org/wiki/File:Panorama_of_the_gypsum_flats,_White_Sands_National_Park,_New_Mexico.jpg"
+   }
+  },
+  {
+   "text": "As the ice age ended, most of the lake dried up, and the gypsum crystallised into selenite.",
+   "claims": [
+    "c_selenite"
+   ],
+   "image": {
+    "commons": "Rippled gypsum sand and dunes, White Sands National Park, New Mexico.jpg",
+    "license": "CC0",
+    "credit": "Z3lvs",
+    "page": "https://commons.wikimedia.org/wiki/File:Rippled_gypsum_sand_and_dunes,_White_Sands_National_Park,_New_Mexico.jpg"
+   }
+  },
+  {
+   "text": "Strong winds broke the crystals into tiny grains, and polished them brilliant white.",
+   "claims": [
+    "c_selenite"
+   ],
+   "image": {
+    "commons": "Rippled gypsum dune under heavy cloud, White Sands National Park, New Mexico.jpg",
+    "license": "CC0",
+    "credit": "Z3lvs",
+    "page": "https://commons.wikimedia.org/wiki/File:Rippled_gypsum_dune_under_heavy_cloud,_White_Sands_National_Park,_New_Mexico.jpg"
+   }
+  },
+  {
+   "text": "So the next time you see these dunes, remember: they aren't normal sand. They're gypsum.",
+   "claims": [
+    "c_gypsum"
+   ],
+   "tail": 1.2,
+   "image": {
+    "commons": "Yucca on a gypsum dune, White Sands National Park, New Mexico.jpg",
+    "license": "CC0",
+    "credit": "Z3lvs",
+    "page": "https://commons.wikimedia.org/wiki/File:Yucca_on_a_gypsum_dune,_White_Sands_National_Park,_New_Mexico.jpg"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "nps_home",
+   "citation": "National Park Service, White Sands National Park (home page)",
+   "url": "https://www.nps.gov/whsa/index.htm",
+   "accessed": "2026-12-05"
+  },
+  {
+   "id": "nps_geo",
+   "citation": "National Park Service, White Sands NP, 'Geology of White Sands'",
+   "url": "https://www.nps.gov/whsa/learn/geology-of-white-sands.htm",
+   "accessed": "2026-12-05"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c_gypsum",
+   "text": "Wave-like dunes of gypsum sand have engulfed 275 square miles of desert, creating the world's largest gypsum dunefield.",
+   "sources": [
+    "nps_home"
+   ],
+   "note": "NPS home page"
+  },
+  {
+   "id": "c_source",
+   "text": "Rain and snowmelt carried dissolved gypsum from the surrounding mountain ranges into the Tularosa Basin.",
+   "sources": [
+    "nps_geo"
+   ],
+   "note": "NPS geology page"
+  },
+  {
+   "id": "c_otero",
+   "text": "Sediments eventually blocked the basin's outlet to the sea; trapped water formed Lake Otero, an ancient 1,600-square-mile lake.",
+   "sources": [
+    "nps_geo"
+   ],
+   "note": "NPS geology page"
+  },
+  {
+   "id": "c_selenite",
+   "text": "With the end of the last Ice Age (~12,000 years ago) Lake Otero began to evaporate and most of it dried up; selenite crystals formed on Alkali Flat and strong winds broke them into small grains, polishing them brilliant white.",
+   "sources": [
+    "nps_geo"
+   ],
+   "note": "NPS geology page"
+  }
+ ]
+}

@@ -1,0 +1,185 @@
+{
+ "id": "f007-general-sherman",
+ "series": "STILL HERE",
+ "title": "The Biggest Tree on Earth, by Volume",
+ "style": "kinetic",
+ "topic": "The General Sherman giant sequoia, the largest tree by volume in the world",
+ "mood": "dark",
+ "voice": "bf_emma",
+ "lang": "en-gb",
+ "move_offset": 3,
+ "cover": {
+  "scene": "s01",
+  "lines": [
+   "The biggest tree",
+   "on Earth, by volume"
+  ]
+ },
+ "packaging": {
+  "first_frame_text": "More wood than any tree on Earth",
+  "caption": "General Sherman, Sequoia National Park: the largest tree in the world by volume, about 52,500 cubic feet of trunk. NPS figures; public-domain and CC0 photographs, depth-animated. AI narration.",
+  "hashtags": [
+   "#generalsherman",
+   "#sequoia",
+   "#nationalpark",
+   "#trees",
+   "#oddlight"
+  ],
+  "pinned_comment": "Source: National Park Service, Sequoia & Kings Canyon, 'The General Sherman Tree'. Photos: Daniel G. Rego and Drakonfly (CC0), U.S. National Archives, NPS, Tichnor Brothers postcard and Ernest Haskell print (public domain). AI narration."
+ },
+ "shots": [
+  {
+   "text": "No tree on Earth holds more wood than this one.",
+   "claims": [
+    "c_largest"
+   ],
+   "image": {
+    "commons": "General Sherman Sequoia Tree.jpg",
+    "license": "CC0",
+    "credit": "Daniel G. Rego",
+    "page": "https://commons.wikimedia.org/wiki/File:General_Sherman_Sequoia_Tree.jpg"
+   }
+  },
+  {
+   "text": "This is the General Sherman, a giant sequoia in Sequoia National Park, California.",
+   "claims": [
+    "c_where"
+   ],
+   "image": {
+    "commons": "General Sherman Sequoia.jpg",
+    "license": "CC0",
+    "credit": "Drakonfly",
+    "page": "https://commons.wikimedia.org/wiki/File:General_Sherman_Sequoia.jpg"
+   }
+  },
+  {
+   "text": "It stands almost two hundred and seventy-five feet tall. Around its base, it measures more than one hundred feet.",
+   "claims": [
+    "c_size"
+   ],
+   "pop": {
+    "text": "275 FT",
+    "sub": "TALL",
+    "says": "almost two hundred and seventy-five feet tall."
+   },
+   "image": {
+    "commons": "HOLIDAY CROWDS VISIT GENERAL SHERMAN TREE - NARA - 542728 (2).jpg",
+    "license": "Public domain",
+    "credit": "Gene Daniels (U.S. National Archives)",
+    "page": "https://commons.wikimedia.org/wiki/File:HOLIDAY_CROWDS_VISIT_GENERAL_SHERMAN_TREE_-_NARA_-_542728_(2).jpg"
+   }
+  },
+  {
+   "text": "Its trunk holds an estimated fifty-two thousand five hundred cubic feet of wood.",
+   "claims": [
+    "c_volume"
+   ],
+   "pop": {
+    "text": "52,500 CU FT",
+    "sub": "OF WOOD",
+    "says": "fifty-two thousand five hundred cubic feet of wood."
+   },
+   "image": {
+    "commons": "General Sherman Tree, Sequoia National Park, California (71872).jpg",
+    "license": "Public domain",
+    "credit": "Tichnor Brothers, publisher",
+    "page": "https://commons.wikimedia.org/wiki/File:General_Sherman_Tree,_Sequoia_National_Park,_California_(71872).jpg"
+   }
+  },
+  {
+   "text": "The trunk alone weighs nearly fourteen hundred tons. That's about as heavy as fifteen adult blue whales.",
+   "claims": [
+    "c_weight"
+   ],
+   "image": {
+    "commons": "General Sherman MET DP844999.jpg",
+    "license": "CC0",
+    "credit": "Ernest Haskell (Metropolitan Museum of Art)",
+    "page": "https://commons.wikimedia.org/wiki/File:General_Sherman_MET_DP844999.jpg"
+   }
+  },
+  {
+   "text": "In twenty twenty-one, as a wildfire burned toward its grove, firefighters wrapped its base in protective foil, to keep flames away from its old fire scars.",
+   "claims": [
+    "c_fire"
+   ],
+   "image": {
+    "commons": "General Sherman with fire protection wrap.jpg",
+    "license": "Public domain",
+    "credit": "Elizabeth Wu, National Park Service",
+    "page": "https://commons.wikimedia.org/wiki/File:General_Sherman_with_fire_protection_wrap.jpg"
+   }
+  },
+  {
+   "text": "It still stands today. And by volume, no tree on Earth holds more wood than this one.",
+   "claims": [
+    "c_largest"
+   ],
+   "tail": 1.2,
+   "image": {
+    "commons": "General Sherman Sequoia Tree.jpg",
+    "license": "CC0",
+    "credit": "Daniel G. Rego",
+    "page": "https://commons.wikimedia.org/wiki/File:General_Sherman_Sequoia_Tree.jpg"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "nps_sherman",
+   "citation": "National Park Service, Sequoia & Kings Canyon National Parks, 'The General Sherman Tree'",
+   "url": "https://www.nps.gov/seki/learn/nature/sherman.htm",
+   "accessed": "2026-12-03"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c_largest",
+   "text": "General Sherman is the largest tree by volume in the world.",
+   "sources": [
+    "nps_sherman"
+   ],
+   "note": "NPS: 'The Largest Tree (By Volume) In The World'"
+  },
+  {
+   "id": "c_where",
+   "text": "General Sherman is a giant sequoia at the north end of Giant Forest in Sequoia National Park, California.",
+   "sources": [
+    "nps_sherman"
+   ],
+   "note": "NPS page"
+  },
+  {
+   "id": "c_size",
+   "text": "Height above base 274.9 ft (83.8 m); circumference at ground 102.6 ft (31.1 m).",
+   "sources": [
+    "nps_sherman"
+   ],
+   "note": "NPS statistics table"
+  },
+  {
+   "id": "c_volume",
+   "text": "Estimated volume 52,500 cubic feet (1,486.6 cubic metres).",
+   "sources": [
+    "nps_sherman"
+   ],
+   "note": "NPS page"
+  },
+  {
+   "id": "c_weight",
+   "text": "The trunk weighs nearly 1,400 tons, roughly equivalent to 15 adult blue whales.",
+   "sources": [
+    "nps_sherman"
+   ],
+   "note": "NPS page"
+  },
+  {
+   "id": "c_fire",
+   "text": "In September 2021, as the KNP Complex Fire burned toward Giant Forest, General Sherman was wrapped in protective aluminum foil around its lower 10-15 feet. The foil minimized the likelihood that fire would ignite exposed areas like old fire scars.",
+   "sources": [
+    "nps_sherman"
+   ],
+   "note": "NPS page; 'came through' = it is still standing and described in the present tense by NPS"
+  }
+ ]
+}

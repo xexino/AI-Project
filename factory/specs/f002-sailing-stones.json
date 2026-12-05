@@ -1,0 +1,256 @@
+{
+ "id": "f002-sailing-stones",
+ "series": "STILL HERE",
+ "title": "The Rocks That Wander",
+ "topic": "The sliding rocks of Racetrack Playa, Death Valley, and the 2013 first observation of their movement by thin floating ice",
+ "mood": "wonder",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "move_offset": 3,
+ "cover": {
+  "scene": "s03",
+  "lines": [
+   "The rocks that",
+   "wander"
+  ]
+ },
+ "packaging": {
+  "first_frame_text": "These rocks move. Until 2013, nobody had seen it.",
+  "caption": "Racetrack Playa, Death Valley: rocks up to 320 kg leave trails hundreds of metres long. In December 2013 scientists finally watched them move. NASA and NPS photographs, depth-animated.",
+  "hashtags": [
+   "#deathvalley",
+   "#sailingstones",
+   "#geology",
+   "#science",
+   "#oddlight"
+  ],
+  "pinned_comment": "Sources: Norris et al. (2014) PLOS ONE 9(8): e105948, doi:10.1371/journal.pone.0105948; NPS Death Valley, 'Mystery Solved' news release and 'The Racetrack' page. Photos: NASA Goddard and NPS, public domain. AI narration."
+ },
+ "shots": [
+  {
+   "text": "In Death Valley, rocks wander across a dry lakebed, and leave tracks behind.",
+   "claims": [
+    "c_trails"
+   ],
+   "crop_x": 0.5,
+   "image": {
+    "commons": "Deathvalleysky nps big.jpg",
+    "license": "Public domain",
+    "credit": "Dan Duriscoe, U.S. National Park Service",
+    "page": "https://commons.wikimedia.org/wiki/File:Deathvalleysky_nps_big.jpg"
+   }
+  },
+  {
+   "text": "This is Racetrack Playa. Some of its rocks weigh as much as three hundred and twenty kilograms.",
+   "claims": [
+    "c_weight"
+   ],
+   "crop_x": 0.5,
+   "image": {
+    "commons": "Mysterious Roving Rocks of Racetrack Playa (4882084241).jpg",
+    "license": "Public domain",
+    "credit": "NASA/GSFC, Lunar and Planetary Science Academy",
+    "page": "https://commons.wikimedia.org/wiki/File:Mysterious_Roving_Rocks_of_Racetrack_Playa_(4882084241).jpg"
+   },
+   "pop": {
+    "text": "320 KG",
+    "sub": "THE HEAVIEST ROCKS",
+    "says": "three hundred and twenty kilograms."
+   }
+  },
+  {
+   "text": "Their trails run for hundreds of metres. Some are straight. Some curve.",
+   "claims": [
+    "c_trails"
+   ],
+   "crop_x": 0.5,
+   "image": {
+    "commons": "Mysterious Roving Rocks of Racetrack Playa (4882084693).jpg",
+    "license": "Public domain",
+    "credit": "NASA/GSFC, Lunar and Planetary Science Academy",
+    "page": "https://commons.wikimedia.org/wiki/File:Mysterious_Roving_Rocks_of_Racetrack_Playa_(4882084693).jpg"
+   }
+  },
+  {
+   "text": "Since the nineteen forties, people blamed wind, water, or ice. But nobody had seen one move.",
+   "claims": [
+    "c_theories"
+   ],
+   "crop_x": 0.5,
+   "image": {
+    "commons": "Mysterious Roving Rocks of Racetrack Playa (4882084513).jpg",
+    "license": "Public domain",
+    "credit": "NASA/GSFC, Lunar and Planetary Science Academy",
+    "page": "https://commons.wikimedia.org/wiki/File:Mysterious_Roving_Rocks_of_Racetrack_Playa_(4882084513).jpg"
+   }
+  },
+  {
+   "text": "Then, in December twenty thirteen, a team watched more than sixty rocks move at once.",
+   "claims": [
+    "c_2013"
+   ],
+   "crop_x": 0.5,
+   "image": {
+    "commons": "Mysterious Roving Rocks of Racetrack Playa (4882691196).jpg",
+    "license": "Public domain",
+    "credit": "NASA/GSFC, Lunar and Planetary Science Academy",
+    "page": "https://commons.wikimedia.org/wiki/File:Mysterious_Roving_Rocks_of_Racetrack_Playa_(4882691196).jpg"
+   },
+   "pop": {
+    "text": "60+ ROCKS",
+    "sub": "MOVED AT ONCE",
+    "says": "more than sixty rocks move at once."
+   }
+  },
+  {
+   "text": "On cold nights, a shallow pond froze into windowpane ice, three to six millimetres thick.",
+   "claims": [
+    "c_ice"
+   ],
+   "crop_x": 0.5,
+   "image": {
+    "commons": "Mysterious Roving Rocks of Racetrack Playa (4882691130).jpg",
+    "license": "Public domain",
+    "credit": "NASA/GSFC, Lunar and Planetary Science Academy",
+    "page": "https://commons.wikimedia.org/wiki/File:Mysterious_Roving_Rocks_of_Racetrack_Playa_(4882691130).jpg"
+   }
+  },
+  {
+   "text": "Late in the morning, the ice broke up. A light breeze pushed the panels, shoving rocks a few metres a minute.",
+   "claims": [
+    "c_push"
+   ],
+   "crop_x": 0.5,
+   "image": {
+    "commons": "Mysterious Roving Rocks of Racetrack Playa (4882691288).jpg",
+    "license": "Public domain",
+    "credit": "NASA/GSFC, Lunar and Planetary Science Academy",
+    "page": "https://commons.wikimedia.org/wiki/File:Mysterious_Roving_Rocks_of_Racetrack_Playa_(4882691288).jpg"
+   }
+  },
+  {
+   "text": "Drifting ice even carved trails with no rock at all.",
+   "claims": [
+    "c_rockless"
+   ],
+   "crop_x": 0.5,
+   "image": {
+    "commons": "Mysterious Roving Rocks of Racetrack Playa (4882084419).jpg",
+    "license": "Public domain",
+    "credit": "NASA/GSFC, Lunar and Planetary Science Academy",
+    "page": "https://commons.wikimedia.org/wiki/File:Mysterious_Roving_Rocks_of_Racetrack_Playa_(4882084419).jpg"
+   }
+  },
+  {
+   "text": "One researcher estimates they move only about one millionth of the time. The rest, they sit on a dry lakebed, tracks behind them.",
+   "claims": [
+    "c_rare"
+   ],
+   "crop_x": 0.5,
+   "tail": 1.2,
+   "image": {
+    "commons": "The parched earth at the Racetrack Playa with a dead twig that blew onto it. (245e93a8-e794-404e-93cb-dba071515168).JPG",
+    "license": "Public domain",
+    "credit": "NPS photo",
+    "page": "https://commons.wikimedia.org/wiki/File:The_parched_earth_at_the_Racetrack_Playa_with_a_dead_twig_that_blew_onto_it._(245e93a8-e794-404e-93cb-dba071515168).JPG"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "norris2014",
+   "citation": "Norris RD, Norris JM, Lorenz RD, Ray J, Jackson B (2014) Sliding Rocks on Racetrack Playa, Death Valley National Park: First Observation of Rocks in Motion. PLoS ONE 9(8): e105948",
+   "url": "https://doi.org/10.1371/journal.pone.0105948",
+   "accessed": "2026-12-03"
+  },
+  {
+   "id": "nps_news",
+   "citation": "NPS Death Valley National Park, 'Mystery Solved: Mysterious sailing stones of Death Valley seen in action for the first time'",
+   "url": "https://www.nps.gov/deva/learn/news/racetrack.htm",
+   "accessed": "2026-12-03"
+  },
+  {
+   "id": "nps_racetrack",
+   "citation": "NPS Death Valley National Park, 'The Racetrack'",
+   "url": "https://www.nps.gov/deva/planyourvisit/the-racetrack.htm",
+   "accessed": "2026-12-03"
+  },
+  {
+   "id": "nasa_trails",
+   "citation": "NASA Goddard Space Flight Center, photo caption 'Mysterious Roving Rocks of Racetrack Playa' (trails can be straight, or they can curve), via Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Mysterious_Roving_Rocks_of_Racetrack_Playa_(4882084693).jpg",
+   "accessed": "2026-12-03"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c_trails",
+   "text": "Rocks on Racetrack Playa, a dry lakebed in Death Valley, move and leave trails that can stretch for hundreds of meters, straight or curving.",
+   "sources": [
+    "nps_news",
+    "nps_racetrack",
+    "nasa_trails"
+   ],
+   "note": "NPS news: 'synchronized trails that can stretch for hundreds of meters'; NPS Racetrack page: rocks have traveled as far as 1,500 feet. NASA photo captions note straight and curving trails."
+  },
+  {
+   "id": "c_weight",
+   "text": "Some of the rocks weigh as much as 320 kg (700 lb).",
+   "sources": [
+    "nps_news"
+   ],
+   "note": "NPS news: 'some weighing as much as 320 kilograms (700 pounds)'"
+  },
+  {
+   "id": "c_theories",
+   "text": "Researchers have investigated the movement since the 1940s; it was attributed to high winds, liquid water, ice or ice flotation, but had never been observed.",
+   "sources": [
+    "norris2014",
+    "nps_news"
+   ],
+   "note": "PLOS abstract and NPS news release"
+  },
+  {
+   "id": "c_2013",
+   "text": "The largest observed movement involved more than 60 rocks on December 20, 2013.",
+   "sources": [
+    "norris2014"
+   ],
+   "note": "PLOS abstract: '>60 rocks on December 20, 2013'"
+  },
+  {
+   "id": "c_ice",
+   "text": "Movement occurred when a thin, 3 to 6 mm 'windowpane' ice sheet covering a shallow playa pool broke up.",
+   "sources": [
+    "norris2014",
+    "nps_news"
+   ],
+   "note": "PLOS abstract; NPS: water deep enough to freeze on cold winter nights but shallow enough to expose the rocks"
+  },
+  {
+   "id": "c_push",
+   "text": "The ice began to melt in late-morning sun and broke up under light winds of about 4-5 m/s; floating panels pushed rocks at 2-5 m per minute.",
+   "sources": [
+    "norris2014"
+   ],
+   "note": "PLOS abstract"
+  },
+  {
+   "id": "c_rockless",
+   "text": "Grounding ice panels formed rock-less trails.",
+   "sources": [
+    "nps_news"
+   ],
+   "note": "NPS news: 'rock-less trails formed by grounding ice panels'"
+  },
+  {
+   "id": "c_rare",
+   "text": "Ralph Lorenz: 'rocks may move only about one millionth of the time.'",
+   "sources": [
+    "nps_news"
+   ],
+   "note": "Quoted in the NPS news release"
+  }
+ ],
+ "style": "kinetic"
+}

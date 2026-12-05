@@ -1,0 +1,229 @@
+{
+ "id": "f021-first-rules",
+ "series": "STILL HERE",
+ "title": "When Football Let You Catch",
+ "style": "kinetic",
+ "topic": "The FA's founding in 1863: six meetings in 44 days, the fair catch, and the fight over hacking (The FA history)",
+ "mood": "wonder",
+ "voice": "bm_george",
+ "lang": "en-gb",
+ "move_offset": 3,
+ "cover": {
+  "scene": "s01",
+  "lines": [
+   "Football let",
+   "you catch"
+  ]
+ },
+ "packaging": {
+  "first_frame_text": "In 1863, football let you catch the ball",
+  "caption": "The Football Association was formed at the Freemasons' Tavern, London, on 26 October 1863. Six meetings in 44 days; a fair catch could win a free kick; hacking was argued over and left out of the laws approved on 8 December. Facts from The FA's own history. Public-domain images. AI narration.",
+  "hashtags": [
+   "#football",
+   "#footballhistory",
+   "#lawsofthegame",
+   "#history",
+   "#oddlight"
+  ],
+  "pinned_comment": "Source: The Football Association, 'The History of The FA' (thefa.com). Images: Bell's Life in London reports (1863), John Nixon's watercolour of the Freemasons' Tavern, an 1875 engraving of its hall and a 1913 photograph of Ebenezer Morley, all public domain via Wikimedia Commons. AI narration."
+ },
+ "sources": [
+  {
+   "id": "fa_hist",
+   "citation": "The Football Association, 'The History of The FA'",
+   "url": "https://www.thefa.com/about-football-association/what-we-do/history",
+   "accessed": "2026-12-05"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c_formed",
+   "text": "The FA was formed at the Freemasons' Tavern in Great Queen Street on 26 October 1863, at a meeting of representatives of a dozen London and suburban clubs.",
+   "sources": [
+    "fa_hist"
+   ],
+   "note": "FA history page"
+  },
+  {
+   "id": "c_morley",
+   "text": "Ebenezer Morley, a London solicitor, wrote to Bell's Life suggesting football should have a set of rules; his letter led to the first meeting.",
+   "sources": [
+    "fa_hist"
+   ],
+   "note": "FA history page"
+  },
+  {
+   "id": "c_six",
+   "text": "Six meetings took place in 44 days.",
+   "sources": [
+    "fa_hist"
+   ],
+   "note": "FA history page"
+  },
+  {
+   "id": "c_catch",
+   "text": "In drafting the laws, players would be able to handle the ball: a fair catch accompanied by a mark with the heel would win a free kick.",
+   "sources": [
+    "fa_hist"
+   ],
+   "note": "FA history page"
+  },
+  {
+   "id": "c_hack",
+   "text": "The sticking point was hacking, kicking an opponent on the leg, which Blackheath FC wanted to keep; the laws approved at the sixth meeting on 8 December had no hacking.",
+   "sources": [
+    "fa_hist"
+   ],
+   "note": "FA history page"
+  },
+  {
+   "id": "c_first",
+   "text": "A match between Barnes and Richmond was played under the new laws at Limes Field, Barnes, on 19 December 1863; it was a 0-0 draw.",
+   "sources": [
+    "fa_hist"
+   ],
+   "note": "FA history page"
+  }
+ ],
+ "shots": [
+  {
+   "text": "In eighteen sixty-three, football's rule makers let you catch the ball.",
+   "claims": [
+    "c_catch"
+   ],
+   "image": {
+    "commons": "The Football Association (Bells Life in London) 1863-11-28.png",
+    "license": "Public domain",
+    "credit": "Bell's Life in London, 28 November 1863",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Football_Association_(Bells_Life_in_London)_1863-11-28.png"
+   }
+  },
+  {
+   "text": "London, the twenty-sixth of October, at the Freemasons' Tavern on Great Queen Street.",
+   "claims": [
+    "c_formed"
+   ],
+   "image": {
+    "commons": "Freemasons' Tavern.jpg",
+    "license": "Public domain",
+    "credit": "John Nixon (c.1750-1818)",
+    "page": "https://commons.wikimedia.org/wiki/File:Freemasons'_Tavern.jpg"
+   },
+   "pop": {
+    "text": "26 OCT 1863",
+    "sub": "FREEMASONS' TAVERN",
+    "says": "the twenty-sixth of October,"
+   }
+  },
+  {
+   "text": "A dozen London clubs met here to agree one set of rules.",
+   "claims": [
+    "c_formed"
+   ],
+   "image": {
+    "commons": "Deaf and Dumb event at Freemason's Tavern.jpg",
+    "license": "Public domain",
+    "credit": "Unknown artist, 1875",
+    "page": "https://commons.wikimedia.org/wiki/File:Deaf_and_Dumb_event_at_Freemason's_Tavern.jpg"
+   }
+  },
+  {
+   "text": "It started with Ebenezer Morley, a solicitor who wrote to a newspaper asking for rules.",
+   "claims": [
+    "c_morley"
+   ],
+   "image": {
+    "commons": "Ebenezer Morley 1913.png",
+    "license": "Public domain",
+    "credit": "L.N.A., 1913",
+    "page": "https://commons.wikimedia.org/wiki/File:Ebenezer_Morley_1913.png"
+   }
+  },
+  {
+   "text": "It took six meetings in forty-four days.",
+   "claims": [
+    "c_six"
+   ],
+   "image": {
+    "commons": "The Football Association (Bell's Life in London), 1863-12-05.png",
+    "license": "Public domain",
+    "credit": "Bell's Life in London, 5 December 1863",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Football_Association_(Bell's_Life_in_London),_1863-12-05.png"
+   },
+   "pop": {
+    "text": "44 DAYS",
+    "sub": "SIX MEETINGS",
+    "says": "six meetings in forty-four days."
+   }
+  },
+  {
+   "text": "Catching was in. A fair catch, marked with your heel, won a free kick.",
+   "claims": [
+    "c_catch"
+   ],
+   "image": {
+    "commons": "The Football Association (Bells Life in London) 1863-11-28.png",
+    "license": "Public domain",
+    "credit": "Bell's Life in London, 28 November 1863",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Football_Association_(Bells_Life_in_London)_1863-11-28.png"
+   },
+   "crop_x": 0.6
+  },
+  {
+   "text": "The real fight was hacking, kicking an opponent's legs. Blackheath wanted to keep it.",
+   "claims": [
+    "c_hack"
+   ],
+   "image": {
+    "commons": "The Football Association (Bell's Life in London), 1863-12-05.png",
+    "license": "Public domain",
+    "credit": "Bell's Life in London, 5 December 1863",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Football_Association_(Bell's_Life_in_London),_1863-12-05.png"
+   },
+   "crop_x": 0.35
+  },
+  {
+   "text": "On the eighth of December, the laws were approved. No hacking.",
+   "claims": [
+    "c_hack"
+   ],
+   "image": {
+    "commons": "Football Association (Bell's Life in London) 1863 12 12.png",
+    "license": "Public domain",
+    "credit": "Bell's Life in London, 12 December 1863",
+    "page": "https://commons.wikimedia.org/wiki/File:Football_Association_(Bell's_Life_in_London)_1863_12_12.png"
+   },
+   "pop": {
+    "text": "NO HACKING",
+    "sub": "8 DECEMBER 1863",
+    "says": "No hacking."
+   }
+  },
+  {
+   "text": "The first match under them, Barnes against Richmond, ended goalless.",
+   "claims": [
+    "c_first"
+   ],
+   "image": {
+    "commons": "Football Association (Bell's Life in London) 1863 12 12.png",
+    "license": "Public domain",
+    "credit": "Bell's Life in London, 12 December 1863",
+    "page": "https://commons.wikimedia.org/wiki/File:Football_Association_(Bell's_Life_in_London)_1863_12_12.png"
+   },
+   "crop_x": 0.65
+  },
+  {
+   "text": "So yes, in eighteen sixty-three, football's rule makers let you catch the ball.",
+   "claims": [
+    "c_catch"
+   ],
+   "image": {
+    "commons": "Freemasons' Tavern.jpg",
+    "license": "Public domain",
+    "credit": "John Nixon (c.1750-1818)",
+    "page": "https://commons.wikimedia.org/wiki/File:Freemasons'_Tavern.jpg"
+   },
+   "crop_x": 0.35
+  }
+ ]
+}

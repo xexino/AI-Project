@@ -1,0 +1,189 @@
+{
+ "id": "f011-hawaii-hotspot",
+ "series": "STILL HERE",
+ "title": "Born in the Same Spot",
+ "style": "kinetic",
+ "topic": "The Hawaiian hotspot: the Pacific Plate carries volcanoes northwest, so the islands age from the Big Island to Kauai",
+ "mood": "wonder",
+ "voice": "bf_emma",
+ "lang": "en-gb",
+ "move_offset": 6,
+ "cover": {
+  "scene": "s01",
+  "lines": [
+   "Born in",
+   "the same spot"
+  ]
+ },
+ "packaging": {
+  "first_frame_text": "Every Hawaiian island was born in the same spot",
+  "caption": "The Hawaiian chain formed over one hotspot while the Pacific Plate moved northwest (about 9 cm/yr in one USGS estimate). Kauai's oldest rocks: ~5.5 million years; the Big Island's: under 0.7 million. USGS figures; NASA/USGS images and a CC0 photo. AI narration.",
+  "hashtags": [
+   "#hawaii",
+   "#geology",
+   "#volcano",
+   "#platetectonics",
+   "#oddlight"
+  ],
+  "pinned_comment": "Sources: USGS, 'This Dynamic Earth: Hotspots'; USGS, 'Volcanoes of the United States: Hawaiian Islands'. Images: NASA, USGS (public domain), Na Pali photo by Christian Joudrey (CC0). AI narration."
+ },
+ "shots": [
+  {
+   "text": "Every Hawaiian island was born in the same spot.",
+   "claims": [
+    "c_hotspot"
+   ],
+   "image": {
+    "commons": "Hawaiian Vog.jpg",
+    "license": "Public domain",
+    "credit": "NASA, STS-125 crew",
+    "page": "https://commons.wikimedia.org/wiki/File:Hawaiian_Vog.jpg"
+   }
+  },
+  {
+   "text": "Deep below lies a hot spot in Earth's mantle, and it barely moves.",
+   "claims": [
+    "c_hotspot"
+   ],
+   "image": {
+    "commons": "Hawaii hotspot cross-sectional diagram.jpg",
+    "license": "Public domain",
+    "credit": "Joel E. Robinson, USGS",
+    "page": "https://commons.wikimedia.org/wiki/File:Hawaii_hotspot_cross-sectional_diagram.jpg"
+   }
+  },
+  {
+   "text": "But the Pacific Plate on top of it does: northwest, about nine centimetres a year, by one USGS estimate.",
+   "claims": [
+    "c_rate"
+   ],
+   "pop": {
+    "text": "9 CM A YEAR",
+    "sub": "NORTHWEST",
+    "says": "about nine centimetres a year,"
+   },
+   "image": {
+    "commons": "STS104-704-081 - STS-104 - Hawaii taken by the STS-104 crew - DPLA - 47cf89b944a3758ceae63f2949dc8a89.jpg",
+    "license": "Public domain",
+    "credit": "NASA",
+    "page": "https://commons.wikimedia.org/wiki/File:STS104-704-081_-_STS-104_-_Hawaii_taken_by_the_STS-104_crew_-_DPLA_-_47cf89b944a3758ceae63f2949dc8a89.jpg"
+   }
+  },
+  {
+   "text": "Above the hot spot, magma rises and volcanoes grow. Right now, that's the Big Island.",
+   "claims": [
+    "c_hotspot"
+   ],
+   "image": {
+    "commons": "Kilauea eastern rift zone fissure eruption May 2018.jpg",
+    "license": "Public domain",
+    "credit": "United States Geological Survey",
+    "page": "https://commons.wikimedia.org/wiki/File:Kilauea_eastern_rift_zone_fissure_eruption_May_2018.jpg"
+   }
+  },
+  {
+   "text": "Then the plate carries each volcano away, and the next one forms behind it.",
+   "claims": [
+    "c_hotspot"
+   ],
+   "image": {
+    "commons": "USGS Kīlauea multimediaFile-2470 (2018-07-21).jpg",
+    "license": "Public domain",
+    "credit": "United States Geological Survey",
+    "page": "https://commons.wikimedia.org/wiki/File:USGS_Kīlauea_multimediaFile-2470_(2018-07-21).jpg"
+   }
+  },
+  {
+   "text": "So the islands get older to the northwest. Kauai's oldest rocks are about five and a half million years old.",
+   "claims": [
+    "c_ages"
+   ],
+   "pop": {
+    "text": "5.5 MILLION",
+    "sub": "YEARS: KAUAI",
+    "says": "about five and a half million years old."
+   },
+   "image": {
+    "commons": "Na Pali Coast (Unsplash).jpg",
+    "license": "CC0",
+    "credit": "Christian Joudrey",
+    "page": "https://commons.wikimedia.org/wiki/File:Na_Pali_Coast_(Unsplash).jpg"
+   }
+  },
+  {
+   "text": "On the Big Island, the oldest exposed rocks are less than seven hundred thousand years old.",
+   "claims": [
+    "c_ages"
+   ],
+   "image": {
+    "commons": "USGS Kīlauea multimediaFile-2209 (2018-06-09).jpg",
+    "license": "Public domain",
+    "credit": "United States Geological Survey",
+    "page": "https://commons.wikimedia.org/wiki/File:USGS_K%C4%ABlauea_multimediaFile-2209_(2018-06-09).jpg"
+   }
+  },
+  {
+   "text": "The chain stretches two thousand five hundred kilometres across the Pacific. And every island in it was born in the same spot.",
+   "claims": [
+    "c_chain",
+    "c_hotspot"
+   ],
+   "tail": 1.2,
+   "image": {
+    "commons": "Hawaiian Vog.jpg",
+    "license": "Public domain",
+    "credit": "NASA, STS-125 crew",
+    "page": "https://commons.wikimedia.org/wiki/File:Hawaiian_Vog.jpg"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "usgs_hotspots",
+   "citation": "USGS, 'This Dynamic Earth: Hotspots'",
+   "url": "https://pubs.usgs.gov/gip/dynamic/hotspots.html",
+   "accessed": "2026-12-03"
+  },
+  {
+   "id": "usgs_volcus",
+   "citation": "USGS, 'Volcanoes of the United States: Hawaiian Islands'",
+   "url": "https://pubs.usgs.gov/gip/volcus/page09.html",
+   "accessed": "2026-12-03"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c_hotspot",
+   "text": "The Hawaiian chain formed as the Pacific Plate moved over a deep, relatively stationary hotspot, now beneath the Island of Hawaii; each volcano was rafted away from it.",
+   "sources": [
+    "usgs_hotspots",
+    "usgs_volcus"
+   ],
+   "note": "USGS pages"
+  },
+  {
+   "id": "c_rate",
+   "text": "The Pacific Plate moves northwestward at about 9 cm per year (USGS, 1997 page).",
+   "sources": [
+    "usgs_volcus"
+   ],
+   "note": "Other USGS pages give ~6-10 cm/yr; narration attributes 'by one USGS estimate'"
+  },
+  {
+   "id": "c_ages",
+   "text": "The oldest volcanic rocks on Kauai are about 5.5 million years old; on the Big Island the oldest exposed rocks are less than 0.7 million years old.",
+   "sources": [
+    "usgs_hotspots"
+   ],
+   "note": "USGS hotspots page"
+  },
+  {
+   "id": "c_chain",
+   "text": "The volcanoes stretch 2,500 km across the north Pacific and become progressively older to the northwest.",
+   "sources": [
+    "usgs_volcus"
+   ],
+   "note": "USGS volcus page"
+  }
+ ]
+}

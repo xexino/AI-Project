@@ -1,0 +1,211 @@
+{
+ "id": "f010-old-faithful",
+ "series": "STILL HERE",
+ "title": "The Geyser You Can Predict",
+ "style": "kinetic",
+ "topic": "Old Faithful, Yellowstone: predictable eruptions, their size, and why the interval has lengthened",
+ "mood": "wonder",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "move_offset": 7,
+ "cover": {
+  "scene": "s01",
+  "lines": [
+   "The geyser",
+   "you can predict"
+  ]
+ },
+ "packaging": {
+  "first_frame_text": "Rangers can predict this geyser",
+  "caption": "Old Faithful, Yellowstone: eruptions of 1.5-5 minutes, up to 8,400 gallons, predicted by rangers (about 90% within 10 minutes). NPS figures; NPS photographs, depth-animated. AI narration.",
+  "hashtags": [
+   "#oldfaithful",
+   "#yellowstone",
+   "#geyser",
+   "#nationalpark",
+   "#oddlight"
+  ],
+  "pinned_comment": "Sources: National Park Service, Yellowstone, 'Old Faithful' and 'Hydrothermal Features'. Photos: Yellowstone National Park / NPS, public domain. AI narration."
+ },
+ "shots": [
+  {
+   "text": "Rangers can predict when this geyser will erupt.",
+   "claims": [
+    "c_predict"
+   ],
+   "image": {
+    "commons": "Old Faithful Geyser eruption opening day 2019 (portrait) (32727164217).jpg",
+    "license": "Public domain",
+    "credit": "Yellowstone National Park (NPS)",
+    "page": "https://commons.wikimedia.org/wiki/File:Old_Faithful_Geyser_eruption_opening_day_2019_(portrait)_(32727164217).jpg"
+   }
+  },
+  {
+   "text": "It's Old Faithful, in Yellowstone. Most predictions land within about ten minutes.",
+   "claims": [
+    "c_predict"
+   ],
+   "image": {
+    "commons": "Old Faithful Geyser eruption (11226616993).jpg",
+    "license": "Public domain",
+    "credit": "Yellowstone National Park (NPS)",
+    "page": "https://commons.wikimedia.org/wiki/File:Old_Faithful_Geyser_eruption_(11226616993).jpg"
+   }
+  },
+  {
+   "text": "Each eruption lasts one and a half to five minutes,",
+   "claims": [
+    "c_size"
+   ],
+   "image": {
+    "commons": "Old Faithful Geyser cone during eruption.jpg",
+    "license": "Public domain",
+    "credit": "NPS / Jacob W. Frank",
+    "page": "https://commons.wikimedia.org/wiki/File:Old_Faithful_Geyser_cone_during_eruption.jpg"
+   }
+  },
+  {
+   "text": "and throws out up to eight thousand four hundred gallons of water.",
+   "claims": [
+    "c_size"
+   ],
+   "pop": {
+    "text": "8,400 GALLONS",
+    "sub": "THE MOST IN ONE ERUPTION",
+    "says": "up to eight thousand four hundred gallons of water."
+   },
+   "image": {
+    "commons": "Old Faithful Geyser eruption (8249605129).jpg",
+    "license": "Public domain",
+    "credit": "Yellowstone National Park (NPS)",
+    "page": "https://commons.wikimedia.org/wiki/File:Old_Faithful_Geyser_eruption_(8249605129).jpg"
+   }
+  },
+  {
+   "text": "At the vent, the water is about two hundred and three degrees Fahrenheit.",
+   "claims": [
+    "c_size"
+   ],
+   "image": {
+    "commons": "Old Faithful Geyser (9ad0d9d9-1dd8-b71b-0be4-ff61fdf806f7).jpg",
+    "license": "Public domain",
+    "credit": "NPS / Jim Peaco",
+    "page": "https://commons.wikimedia.org/wiki/File:Old_Faithful_Geyser_(9ad0d9d9-1dd8-b71b-0be4-ff61fdf806f7).jpg"
+   }
+  },
+  {
+   "text": "And it has company: about five hundred geysers in the park. Yellowstone holds close to sixty percent of the world's geysers.",
+   "claims": [
+    "c_60",
+    "c_500"
+   ],
+   "pop": {
+    "text": "60%",
+    "sub": "OF THE WORLD'S GEYSERS",
+    "says": "close to sixty percent of the world's geysers."
+   },
+   "image": {
+    "commons": "Old Faithful eruption seen from Geyser Hill (49597304123).jpg",
+    "license": "Public domain",
+    "credit": "Yellowstone National Park (NPS)",
+    "page": "https://commons.wikimedia.org/wiki/File:Old_Faithful_eruption_seen_from_Geyser_Hill_(49597304123).jpg"
+   }
+  },
+  {
+   "text": "But Old Faithful erupts less often than it used to. Earthquakes and changes underground have stretched the wait between eruptions.",
+   "claims": [
+    "c_slower"
+   ],
+   "image": {
+    "commons": "Old Faithful eruption and cone seen from Geyser Hill (49597800596).jpg",
+    "license": "Public domain",
+    "credit": "Yellowstone National Park (NPS)",
+    "page": "https://commons.wikimedia.org/wiki/File:Old_Faithful_eruption_and_cone_seen_from_Geyser_Hill_(49597800596).jpg"
+   }
+  },
+  {
+   "text": "Today it's about a hundred and two minutes, give or take ten. And rangers can still predict when it will erupt.",
+   "claims": [
+    "c_interval",
+    "c_predict"
+   ],
+   "tail": 1.2,
+   "pop": {
+    "text": "102 MIN",
+    "sub": "GIVE OR TAKE 10",
+    "says": "about a hundred and two minutes, give or take ten."
+   },
+   "image": {
+    "commons": "Old Faithful Geyser eruption opening day 2019 (46945765794).jpg",
+    "license": "Public domain",
+    "credit": "Yellowstone National Park (NPS)",
+    "page": "https://commons.wikimedia.org/wiki/File:Old_Faithful_Geyser_eruption_opening_day_2019_(46945765794).jpg"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "nps_of",
+   "citation": "National Park Service, Yellowstone National Park, 'Old Faithful' (Explore Old Faithful)",
+   "url": "https://www.nps.gov/yell/planyourvisit/exploreoldfaithful.htm",
+   "accessed": "2026-12-03"
+  },
+  {
+   "id": "nps_hydro",
+   "citation": "National Park Service, Yellowstone National Park, 'Hydrothermal Features'",
+   "url": "https://www.nps.gov/yell/learn/nature/hydrothermal-features.htm",
+   "accessed": "2026-12-03"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c_predict",
+   "text": "Old Faithful can be predicted with a 90 percent confidence rate within a 10-minute variation.",
+   "sources": [
+    "nps_hydro"
+   ],
+   "note": "NPS hydrothermal page FAQ"
+  },
+  {
+   "id": "c_size",
+   "text": "Eruptions normally last 1.5 to 5 minutes and expel 3,700 to 8,400 gallons of water; water at the vent is 203 F.",
+   "sources": [
+    "nps_of"
+   ],
+   "note": "NPS Old Faithful page"
+  },
+  {
+   "id": "c_60",
+   "text": "Yellowstone possesses close to 60 percent of the world's geysers.",
+   "sources": [
+    "nps_of"
+   ],
+   "note": "NPS Old Faithful page"
+  },
+  {
+   "id": "c_slower",
+   "text": "Because of changes in circulation from the 1959 Hebgen Lake and 1983 Borah Peak earthquakes and other quakes, the average interval has been lengthening.",
+   "sources": [
+    "nps_hydro",
+    "nps_of"
+   ],
+   "note": "NPS pages"
+  },
+  {
+   "id": "c_interval",
+   "text": "As of January 2025 the median interval is 102 minutes plus or minus 10 minutes.",
+   "sources": [
+    "nps_of"
+   ],
+   "note": "NPS Old Faithful page"
+  },
+  {
+   "id": "c_500",
+   "text": "Yellowstone has more than 10,000 hydrothermal features, of which more than 500 are geysers.",
+   "sources": [
+    "nps_hydro"
+   ],
+   "note": "NPS pages disagree ('nearly 500' on the Old Faithful page, 'more than 500' on the hydrothermal page); narration says 'about five hundred'"
+  }
+ ]
+}

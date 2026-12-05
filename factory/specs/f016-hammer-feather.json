@@ -1,0 +1,181 @@
+{
+ "id": "f016-hammer-feather",
+ "series": "STILL HERE",
+ "title": "The Hammer and the Feather",
+ "style": "kinetic",
+ "topic": "Apollo 15 hammer-feather drop: in a vacuum a hammer and a feather fall at the same rate",
+ "mood": "wonder",
+ "voice": "am_michael",
+ "lang": "en-us",
+ "move_offset": 5,
+ "cover": {
+  "scene": "s01",
+  "lines": [
+   "The hammer",
+   "and the feather"
+  ]
+ },
+ "packaging": {
+  "first_frame_text": "A hammer and a feather, dropped on the Moon",
+  "caption": "Apollo 15: Commander David Scott dropped a 1.32 kg hammer and a falcon feather of a few grams on the Moon. With no air resistance, they fell at the same rate and landed together, as Galileo concluded. NASA facts and photographs, depth-animated. AI narration.",
+  "hashtags": [
+   "#apollo15",
+   "#moon",
+   "#physics",
+   "#nasa",
+   "#oddlight"
+  ],
+  "pinned_comment": "Source: NASA NSSDCA, 'The Apollo 15 Hammer-Feather Drop' (quoting the Apollo 15 Preliminary Science Report). Photos: NASA (public domain); Galileo portrait by Justus Sustermans (public domain). AI narration."
+ },
+ "shots": [
+  {
+   "text": "On the Moon, a hammer and a feather hit the ground together.",
+   "claims": [
+    "c_result"
+   ],
+   "image": {
+    "commons": "AS15-88-11890 (21471851430).jpg",
+    "license": "Public domain",
+    "credit": "NASA / Project Apollo Archive",
+    "page": "https://commons.wikimedia.org/wiki/File:AS15-88-11890_(21471851430).jpg"
+   }
+  },
+  {
+   "text": "At the end of the last Apollo fifteen moonwalk, commander David Scott ran a live test for the TV cameras.",
+   "claims": [
+    "c_demo"
+   ],
+   "image": {
+    "commons": "Dave Scott Apollo 15 CDR.jpg",
+    "license": "Public domain",
+    "credit": "NASA",
+    "page": "https://commons.wikimedia.org/wiki/File:Dave_Scott_Apollo_15_CDR.jpg"
+   }
+  },
+  {
+   "text": "In one hand, an aluminium geology hammer, about one and a third kilograms.",
+   "claims": [
+    "c_masses"
+   ],
+   "pop": {
+    "text": "1.32 KG",
+    "sub": "THE HAMMER",
+    "says": "about one and a third kilograms."
+   },
+   "image": {
+    "commons": "Apollo 15 flag, rover, LM, Irwin.jpg",
+    "license": "Public domain",
+    "credit": "NASA / David R. Scott",
+    "page": "https://commons.wikimedia.org/wiki/File:Apollo_15_flag,_rover,_LM,_Irwin.jpg"
+   }
+  },
+  {
+   "text": "In the other, a falcon feather, just a few grams.",
+   "claims": [
+    "c_masses"
+   ],
+   "pop": {
+    "text": "A FEW GRAMS",
+    "sub": "THE FEATHER",
+    "says": "just a few grams."
+   },
+   "image": {
+    "commons": "Astronaut David Scott on slope of Hadley Delta during Apollo 15 EVA (as15-85-11437).jpg",
+    "license": "Public domain",
+    "credit": "NASA Johnson Space Center",
+    "page": "https://commons.wikimedia.org/wiki/File:Astronaut_David_Scott_on_slope_of_Hadley_Delta_during_Apollo_15_EVA_(as15-85-11437).jpg"
+   }
+  },
+  {
+   "text": "He let go of both at the same moment, from about one point six metres up.",
+   "claims": [
+    "c_masses"
+   ],
+   "image": {
+    "commons": "Astronaut David Scott watching hammer and feather fall to lunar surface (S71-43788).jpg",
+    "license": "Public domain",
+    "credit": "NASA Johnson Space Center",
+    "page": "https://commons.wikimedia.org/wiki/File:Astronaut_David_Scott_watching_hammer_and_feather_fall_to_lunar_surface_(S71-43788).jpg"
+   }
+  },
+  {
+   "text": "There's almost no air on the Moon, so nothing slowed the feather down. They fell at the same rate and landed together.",
+   "claims": [
+    "c_result"
+   ],
+   "image": {
+    "commons": "Apollo 15 F&H.jpg",
+    "license": "Public domain",
+    "credit": "NASA",
+    "page": "https://commons.wikimedia.org/wiki/File:Apollo_15_F%26H.jpg"
+   }
+  },
+  {
+   "text": "Galileo had concluded it hundreds of years before: released together, objects fall at the same rate, whatever their mass.",
+   "claims": [
+    "c_galileo"
+   ],
+   "image": {
+    "commons": "Justus Sustermans - Portrait of Galileo Galilei (Uffizi).jpg",
+    "license": "Public domain",
+    "credit": "Justus Sustermans",
+    "page": "https://commons.wikimedia.org/wiki/File:Justus_Sustermans_-_Portrait_of_Galileo_Galilei_(Uffizi).jpg"
+   }
+  },
+  {
+   "text": "And on the Moon, a hammer and a feather really did hit the ground together.",
+   "claims": [
+    "c_result"
+   ],
+   "tail": 1.2,
+   "image": {
+    "commons": "AS15-88-11890 (21471851430).jpg",
+    "license": "Public domain",
+    "credit": "NASA / Project Apollo Archive",
+    "page": "https://commons.wikimedia.org/wiki/File:AS15-88-11890_(21471851430).jpg"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "nssdc",
+   "citation": "NASA NSSDCA, 'The Apollo 15 Hammer-Feather Drop' (quoting the Apollo 15 Preliminary Science Report)",
+   "url": "https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo_15_feather_drop.html",
+   "accessed": "2026-12-05"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c_demo",
+   "text": "At the end of the last Apollo 15 moon walk, Commander David Scott performed a live demonstration for the television cameras.",
+   "sources": [
+    "nssdc"
+   ],
+   "note": "NSSDCA page"
+  },
+  {
+   "id": "c_masses",
+   "text": "A 1.32-kg aluminum geological hammer and a falcon feather were released simultaneously from approximately 1.6 m.",
+   "sources": [
+    "nssdc"
+   ],
+   "note": "Report lists the feather as 0.03 kg; NSSDCA flags it as likely a typo (typical feather 0.3-3 g), so narration says 'a few grams'"
+  },
+  {
+   "id": "c_result",
+   "text": "Because they were essentially in a vacuum, there was no air resistance; the feather fell at the same rate as the hammer and they struck the surface simultaneously.",
+   "sources": [
+    "nssdc"
+   ],
+   "note": "NSSDCA page"
+  },
+  {
+   "id": "c_galileo",
+   "text": "As Galileo had concluded hundreds of years before, all objects released together fall at the same rate regardless of mass.",
+   "sources": [
+    "nssdc"
+   ],
+   "note": "NSSDCA page"
+  }
+ ]
+}
