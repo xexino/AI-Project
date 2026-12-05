@@ -14,7 +14,11 @@
   "director": "Fred Newmeyer, Sam Taylor",
   "credit": "Safety Last! (1923), directed by Fred Newmeyer and Sam Taylor, produced by Hal Roach. Public domain in the US.",
   "pd_basis": "Published in the United States in 1923: published before 1931, copyright expired (in the public domain since 1 January 2019)",
-  "pd_checked": ["https://copyright.cornell.edu/publicdomain", "https://www.loc.gov/static/programs/national-film-preservation-board/documents/safety_last.pdf", "https://archive.org/details/silent-safety-last"],
+  "pd_checked": [
+   "https://copyright.cornell.edu/publicdomain",
+   "https://www.loc.gov/static/programs/national-film-preservation-board/documents/safety_last.pdf",
+   "https://archive.org/details/silent-safety-last"
+  ],
   "source": {
    "url": "https://archive.org/download/silent-safety-last/Safety%20Last%21.mp4",
    "page": "https://archive.org/details/silent-safety-last",
@@ -23,37 +27,226 @@
   "audio": "stripped",
   "notes": "Only the film's title and the performers' names appear in captions; no studio or estate logos. The performer's look is used only as it appears in the public-domain picture."
  },
- "cover": {"scene": "s01", "lines": ["No trick", "shots"]},
+ "cover": {
+  "scene": "s01",
+  "lines": [
+   "No trick",
+   "shots"
+  ]
+ },
  "packaging": {
   "first_frame_text": "No trick shots. He was really up there.",
   "caption": "Safety Last! (1923): no mirrors, no glass shots, no double exposures. The crew filmed on top of real buildings with a padded platform below. Picture from a public-domain print on the Internet Archive; new music; AI narration.",
-  "hashtags": ["#silentfilm", "#safetylast", "#filmhistory", "#stunts", "#oddlight"],
+  "hashtags": [
+   "#silentfilm",
+   "#safetylast",
+   "#filmhistory",
+   "#stunts",
+   "#oddlight"
+  ],
   "pinned_comment": "Film: Safety Last! (1923), dir. Fred Newmeyer and Sam Taylor, public domain in the US (published before 1931). Facts: Richard W. Bann, 'Safety Last', National Film Registry essay, Library of Congress. Picture only, from archive.org/details/silent-safety-last; music is new; AI narration."
  },
  "sources": [
-  {"id": "loc_bann", "citation": "Richard W. Bann, 'Safety Last', National Film Registry essay, Library of Congress", "url": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/safety_last.pdf", "accessed": "2026-12-05"}
+  {
+   "id": "loc_bann",
+   "citation": "Richard W. Bann, 'Safety Last', National Film Registry essay, Library of Congress",
+   "url": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/safety_last.pdf",
+   "accessed": "2026-12-05"
+  }
  ],
  "claims": [
-  {"id": "c_notrick", "text": "There was no trick photography in Safety Last!: no mirrors, animation, glass shots, double exposures or rear-screen projection.", "sources": ["loc_bann"], "note": "LoC essay"},
-  {"id": "c_height", "text": "Most of the time we are watching Harold Lloyd perform these feats, always as high above the street as he appears to be; Bill Strother doubled for certain stunts.", "sources": ["loc_bann"], "note": "LoC essay"},
-  {"id": "c_hated", "text": "Harold Lloyd actually hated heights.", "sources": ["loc_bann"], "note": "LoC essay"},
-  {"id": "c_buildings", "text": "The crew worked on top of several successively taller buildings, keeping the street below in full view.", "sources": ["loc_bann"], "note": "LoC essay"},
-  {"id": "c_platform", "text": "Cameras were angled to miss the safety platform below; anyone who fell would drop two or three stories onto thick mattresses.", "sources": ["loc_bann"], "note": "LoC essay"},
-  {"id": "c_dummy", "text": "The crew dropped a dummy onto a platform to test it; it bounced off and down into the street.", "sources": ["loc_bann"], "note": "LoC essay, Lloyd quoted"},
-  {"id": "c_hand", "text": "A prop bomb had exploded in Lloyd's hand, costing him the thumb and forefinger of his right hand, concealed by gloves.", "sources": ["loc_bann"], "note": "LoC essay"}
+  {
+   "id": "c_notrick",
+   "text": "There was no trick photography in Safety Last!: no mirrors, animation, glass shots, double exposures or rear-screen projection.",
+   "sources": [
+    "loc_bann"
+   ],
+   "note": "LoC essay"
+  },
+  {
+   "id": "c_height",
+   "text": "Most of the time we are watching Harold Lloyd perform these feats, always as high above the street as he appears to be; Bill Strother doubled for certain stunts.",
+   "sources": [
+    "loc_bann"
+   ],
+   "note": "LoC essay"
+  },
+  {
+   "id": "c_hated",
+   "text": "Harold Lloyd actually hated heights.",
+   "sources": [
+    "loc_bann"
+   ],
+   "note": "LoC essay"
+  },
+  {
+   "id": "c_buildings",
+   "text": "The crew worked on top of several successively taller buildings, keeping the street below in full view.",
+   "sources": [
+    "loc_bann"
+   ],
+   "note": "LoC essay"
+  },
+  {
+   "id": "c_platform",
+   "text": "Cameras were angled to miss the safety platform below; anyone who fell would drop two or three stories onto thick mattresses.",
+   "sources": [
+    "loc_bann"
+   ],
+   "note": "LoC essay"
+  },
+  {
+   "id": "c_dummy",
+   "text": "The crew dropped a dummy onto a platform to test it; it bounced off and down into the street.",
+   "sources": [
+    "loc_bann"
+   ],
+   "note": "LoC essay, Lloyd quoted"
+  },
+  {
+   "id": "c_hand",
+   "text": "A prop bomb had exploded in Lloyd's hand, costing him the thumb and forefinger of his right hand, concealed by gloves.",
+   "sources": [
+    "loc_bann"
+   ],
+   "note": "LoC essay"
+  },
+  {
+   "id": "c_over",
+   "text": "Lloyd said he was scared at first, but after a while up there he became over-confident and would walk out beyond the platform.",
+   "sources": [
+    "loc_bann"
+   ],
+   "note": "LoC essay, Lloyd quoted"
+  }
  ],
  "shots": [
-  {"text": "No trick shots. He was really up there.", "claims": ["c_notrick", "c_height"], "clip": {"in": 3851.0, "out": 3859.0}, "camera": "push"},
-  {"text": "Harold Lloyd made this in nineteen twenty-three, and he hated heights.", "claims": ["c_hated"], "clip": {"in": 3806.0, "out": 3812.5}, "camera": "punch"},
-  {"text": "No mirrors, no glass shots, no double exposures.", "claims": ["c_notrick"], "clip": {"in": 3884.0, "out": 3894.0}, "camera": "drift"},
-  {"text": "They filmed on top of taller and taller buildings, with the street always in view.", "claims": ["c_buildings"], "clip": {"in": 3824.0, "out": 3836.5}, "camera": "pullback"},
-  {"text": "Just out of frame was a platform, two or three stories down, covered in mattresses.", "claims": ["c_platform"], "clip": {"in": 3894.0, "out": 3901.5}, "camera": "punch",
-   "pop": {"text": "2-3 STORIES", "sub": "TO THE MATTRESSES", "says": "two or three stories down,"}},
-  {"text": "They tested it with a dummy. It bounced off, into the street.", "claims": ["c_dummy"], "clip": {"in": 3799.0, "out": 3805.5}, "camera": "push",
-   "pop": {"text": "BOUNCED OFF", "sub": "THE TEST DUMMY", "says": "It bounced off, into the street."}},
-  {"text": "And a prop bomb had taken his right thumb and forefinger. He wore gloves.", "claims": ["c_hand"], "clip": {"in": 3904.0, "out": 3913.0}, "camera": "drift",
-   "pop": {"text": "GLOVES", "sub": "HIDING A LOST THUMB", "says": "He wore gloves."}},
-  {"text": "Most of what you see is Lloyd himself, as high as he looks.", "claims": ["c_height"], "clip": {"in": 4000.0, "out": 4010.0}, "camera": "pullback"},
-  {"text": "No trick shots. He was really up there.", "claims": ["c_notrick", "c_height"], "clip": {"in": 3866.0, "out": 3876.0}, "camera": "punch"}
+  {
+   "text": "No trick shots. He was really up there.",
+   "claims": [
+    "c_notrick",
+    "c_height"
+   ],
+   "clip": {
+    "in": 3851.0,
+    "out": 3859.0
+   },
+   "camera": "push"
+  },
+  {
+   "text": "Harold Lloyd made this in nineteen twenty-three, and he hated heights.",
+   "claims": [
+    "c_hated"
+   ],
+   "clip": {
+    "in": 3806.0,
+    "out": 3812.5
+   },
+   "camera": "punch"
+  },
+  {
+   "text": "No mirrors, no glass shots, no double exposures.",
+   "claims": [
+    "c_notrick"
+   ],
+   "clip": {
+    "in": 3884.0,
+    "out": 3894.0
+   },
+   "camera": "drift"
+  },
+  {
+   "text": "They filmed on top of taller and taller buildings, with the street always in view.",
+   "claims": [
+    "c_buildings"
+   ],
+   "clip": {
+    "in": 3824.0,
+    "out": 3836.5
+   },
+   "camera": "pullback"
+  },
+  {
+   "text": "Just out of frame was a platform, two or three stories down, covered in mattresses.",
+   "claims": [
+    "c_platform"
+   ],
+   "clip": {
+    "in": 3894.0,
+    "out": 3901.5
+   },
+   "camera": "punch",
+   "pop": {
+    "text": "2-3 STORIES",
+    "sub": "TO THE MATTRESSES",
+    "says": "two or three stories down,"
+   }
+  },
+  {
+   "text": "They tested it with a dummy. It bounced off, into the street.",
+   "claims": [
+    "c_dummy"
+   ],
+   "clip": {
+    "in": 3799.0,
+    "out": 3805.5
+   },
+   "camera": "push",
+   "pop": {
+    "text": "BOUNCED OFF",
+    "sub": "THE TEST DUMMY",
+    "says": "It bounced off, into the street."
+   }
+  },
+  {
+   "text": "And a prop bomb had taken his right thumb and forefinger. He wore gloves.",
+   "claims": [
+    "c_hand"
+   ],
+   "clip": {
+    "in": 3904.0,
+    "out": 3913.0
+   },
+   "camera": "drift",
+   "pop": {
+    "text": "GLOVES",
+    "sub": "HIDING A LOST THUMB",
+    "says": "He wore gloves."
+   }
+  },
+  {
+   "text": "Lloyd admitted that after a while up there he got over-confident, and walked beyond the platform.",
+   "claims": [
+    "c_over"
+   ],
+   "clip": {
+    "in": 4100.0,
+    "out": 4112.0
+   },
+   "camera": "push"
+  },
+  {
+   "text": "Most of what you see is Lloyd himself, as high as he looks.",
+   "claims": [
+    "c_height"
+   ],
+   "clip": {
+    "in": 4000.0,
+    "out": 4010.0
+   },
+   "camera": "pullback"
+  },
+  {
+   "text": "No trick shots. He was really up there.",
+   "claims": [
+    "c_notrick",
+    "c_height"
+   ],
+   "clip": {
+    "in": 3866.0,
+    "out": 3876.0
+   },
+   "camera": "punch"
+  }
  ]
 }

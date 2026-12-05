@@ -101,6 +101,14 @@
     "sfsff"
    ],
    "note": "SFSFF essay"
+  },
+  {
+   "id": "c_drive",
+   "text": "Keaton learned to drive the engine himself.",
+   "sources": [
+    "sfsff"
+   ],
+   "note": "SFSFF essay"
   }
  ],
  "shots": [
@@ -180,6 +188,17 @@
     "out": 3633.0
    },
    "camera": "punch"
+  },
+  {
+   "text": "And Keaton learned to drive the locomotive himself.",
+   "claims": [
+    "c_drive"
+   ],
+   "clip": {
+    "in": 3648.0,
+    "out": 3659.5
+   },
+   "camera": "drift"
   },
   {
    "text": "Five hundred Oregon National Guardsmen played both armies.",
