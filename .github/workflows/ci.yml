@@ -12,6 +12,7 @@ jobs:
           sparse-checkout: |
             engine
             tests
+            tools
             productions
             customers
             factory/specs
