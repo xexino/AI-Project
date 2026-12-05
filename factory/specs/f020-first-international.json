@@ -1,212 +1,212 @@
 {
-  "id": "f020-first-international",
-  "series": "STILL HERE",
-  "title": "Football's First International",
-  "style": "kinetic",
-  "topic": "Scotland 0-0 England, 30 November 1872: the first official international football match (The FA history)",
-  "mood": "wonder",
-  "voice": "bm_george",
-  "lang": "en-gb",
-  "move_offset": 1,
-  "cover": {
-    "scene": "s01",
-    "lines": [
-      "The first",
-      "international"
-    ]
-  },
-  "packaging": {
-    "first_frame_text": "The first international football match. Nobody scored.",
-    "caption": "Scotland 0-0 England, 30 November 1872, Hamilton Crescent, Partick: the first official international. Admission a shilling, about 4,000 there. Facts from The FA's own history; 1872 engravings by William Ralston (public domain). AI narration.",
-    "hashtags": [
-      "#football",
-      "#footballhistory",
-      "#scotland",
-      "#england",
-      "#oddlight"
-    ],
-    "pinned_comment": "Source: The Football Association, 'The History of The FA' (thefa.com). Images: William Ralston engravings (1872) and the 1872 match notice, public domain via Wikimedia Commons. AI narration."
-  },
-  "sources": [
-    {
-      "id": "fa_hist",
-      "citation": "The Football Association, 'The History of The FA'",
-      "url": "https://www.thefa.com/about-football-association/what-we-do/history",
-      "accessed": "2026-12-05"
-    }
-  ],
-  "claims": [
-    {
-      "id": "c_match",
-      "text": "The first official international between England and Scotland took place at Hamilton Crescent, the Partick home of the West of Scotland Cricket Club, on 30 November 1872, and was a 0-0 draw.",
-      "sources": [
-        "fa_hist"
-      ],
-      "note": "FA history page"
-    },
-    {
-      "id": "c_qp",
-      "text": "The Scottish FA had not yet been formed; the Queen's Park club agreed to organise the match.",
-      "sources": [
-        "fa_hist"
-      ],
-      "note": "FA history page"
-    },
-    {
-      "id": "c_crowd",
-      "text": "The admission fee was a shilling and a crowd of 4,000, including a good number of ladies, was present.",
-      "sources": [
-        "fa_hist"
-      ],
-      "note": "FA history page"
-    },
-    {
-      "id": "c_1870",
-      "text": "Charles Alcock organised an earlier unofficial 'England' v 'Scotland' match at the Oval (announced November 1870); England won 1-0 and all the players lived in London.",
-      "sources": [
-        "fa_hist"
-      ],
-      "note": "FA history page"
-    },
-    {
-      "id": "c_bells",
-      "text": "Bell's Life called it 'one of the jolliest, one of the most spirited and most pleasant matches that have ever been played according to Association rules'.",
-      "sources": [
-        "fa_hist"
-      ],
-      "note": "FA history page, quoting Bell's Life"
-    }
-  ],
-  "shots": [
-    {
-      "text": "The first official international football match ended with no goals at all.",
-      "claims": [
-        "c_match"
-      ],
-      "image": {
-        "commons": "1872 engl v scotland ralston.jpg",
-        "license": "Public domain",
-        "credit": "William Ralston (1848-1911), The Graphic, 1872",
-        "page": "https://commons.wikimedia.org/wiki/File:1872_engl_v_scotland_ralston.jpg"
-      }
-    },
-    {
-      "text": "Scotland against England, at Hamilton Crescent in Partick, on the thirtieth of November, eighteen seventy-two.",
-      "claims": [
-        "c_match"
-      ],
-      "pop": {
-        "text": "1872",
-        "sub": "SCOTLAND V ENGLAND",
-        "says": "eighteen seventy-two."
-      },
-      "image": {
-        "commons": "Results for the Gitanos Football Club in 1873, as reported in the 1874 Charles Alcock Football Annual.png",
-        "license": "Public domain",
-        "credit": "Unknown author, 1872 match notice",
-        "page": "https://commons.wikimedia.org/wiki/File:Results_for_the_Gitanos_Football_Club_in_1873,_as_reported_in_the_1874_Charles_Alcock_Football_Annual.png"
-      }
-    },
-    {
-      "text": "The pitch was a cricket ground, home of the West of Scotland Cricket Club.",
-      "claims": [
-        "c_match"
-      ],
-      "image": {
-        "commons": "1872 engl v scotland-2.jpg",
-        "license": "Public domain",
-        "credit": "William Ralston (1848-1911), The Graphic, 1872",
-        "page": "https://commons.wikimedia.org/wiki/File:1872_engl_v_scotland-2.jpg"
-      },
-      "crop_x": 0.45
-    },
-    {
-      "text": "There was no Scottish Football Association yet, so the Queen's Park club organised it.",
-      "claims": [
-        "c_qp"
-      ],
-      "image": {
-        "commons": "1872 engl v scotland-4.jpg",
-        "license": "Public domain",
-        "credit": "William Ralston (1848-1911), The Graphic, 1872",
-        "page": "https://commons.wikimedia.org/wiki/File:1872_engl_v_scotland-4.jpg"
-      }
-    },
-    {
-      "text": "Admission cost a shilling. Four thousand people came, including a good number of ladies.",
-      "claims": [
-        "c_crowd"
-      ],
-      "pop": {
-        "text": "4,000",
-        "sub": "AT A SHILLING EACH",
-        "says": "Four thousand people came,"
-      },
-      "image": {
-        "commons": "1872 engl v scotland ralston.jpg",
-        "license": "Public domain",
-        "credit": "William Ralston (1848-1911), The Graphic, 1872",
-        "page": "https://commons.wikimedia.org/wiki/File:1872_engl_v_scotland_ralston.jpg"
-      },
-      "crop_x": 0.3
-    },
-    {
-      "text": "Two years earlier, Charles Alcock had staged an unofficial England and Scotland game in London.",
-      "claims": [
-        "c_1870"
-      ],
-      "image": {
-        "commons": "England v scotland 1872 ad.jpg",
-        "license": "Public domain",
-        "credit": "Unknown author, 1872 match notice",
-        "page": "https://commons.wikimedia.org/wiki/File:England_v_scotland_1872_ad.jpg"
-      },
-      "crop_x": 0.25
-    },
-    {
-      "text": "England won by a single goal, and every single player lived in London.",
-      "claims": [
-        "c_1870"
-      ],
-      "pop": {
-        "text": "ALL LONDONERS",
-        "sub": "BOTH TEAMS, 1870",
-        "says": "every single player lived in London."
-      },
-      "image": {
-        "commons": "1872 engl v scotland-2.jpg",
-        "license": "Public domain",
-        "credit": "William Ralston (1848-1911), The Graphic, 1872",
-        "page": "https://commons.wikimedia.org/wiki/File:1872_engl_v_scotland-2.jpg"
-      },
-      "crop_x": 0.6
-    },
-    {
-      "text": "Bell's Life called the goalless draw one of the jolliest matches ever played under Association rules.",
-      "claims": [
-        "c_bells"
-      ],
-      "image": {
-        "commons": "1872 engl v scotland-4.jpg",
-        "license": "Public domain",
-        "credit": "William Ralston (1848-1911), The Graphic, 1872",
-        "page": "https://commons.wikimedia.org/wiki/File:1872_engl_v_scotland-4.jpg"
-      },
-      "crop_x": 0.4
-    },
-    {
-      "text": "So the first international football match ended with no goals at all. And the papers loved it.",
-      "claims": [
-        "c_match",
-        "c_bells"
-      ],
-      "image": {
-        "commons": "1872 engl v scotland ralston.jpg",
-        "license": "Public domain",
-        "credit": "William Ralston (1848-1911), The Graphic, 1872",
-        "page": "https://commons.wikimedia.org/wiki/File:1872_engl_v_scotland_ralston.jpg"
-      },
-      "crop_x": 0.7
-    }
+ "id": "f020-first-international",
+ "series": "STILL HERE",
+ "title": "Football's First International",
+ "style": "kinetic",
+ "topic": "Scotland 0-0 England, 30 November 1872: the first official international football match (The FA history)",
+ "mood": "wonder",
+ "voice": "bm_george",
+ "lang": "en-gb",
+ "move_offset": 1,
+ "cover": {
+  "scene": "s01",
+  "lines": [
+   "The first",
+   "international"
   ]
+ },
+ "packaging": {
+  "first_frame_text": "The first international football match. Nobody scored.",
+  "caption": "Scotland 0-0 England, 30 November 1872, Hamilton Crescent, Partick: the first official international. Admission a shilling, about 4,000 there. Facts from The FA's own history; 1872 engravings by William Ralston (public domain). AI narration.",
+  "hashtags": [
+   "#football",
+   "#footballhistory",
+   "#scotland",
+   "#england",
+   "#oddlight"
+  ],
+  "pinned_comment": "Source: The Football Association, 'The History of The FA' (thefa.com). Images: William Ralston engravings (1872) and the 1872 match notice, public domain via Wikimedia Commons. AI narration."
+ },
+ "sources": [
+  {
+   "id": "fa_hist",
+   "citation": "The Football Association, 'The History of The FA'",
+   "url": "https://www.thefa.com/about-football-association/what-we-do/history",
+   "accessed": "2026-12-05"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c_match",
+   "text": "The first official international between England and Scotland took place at Hamilton Crescent, the Partick home of the West of Scotland Cricket Club, on 30 November 1872, and was a 0-0 draw.",
+   "sources": [
+    "fa_hist"
+   ],
+   "note": "FA history page"
+  },
+  {
+   "id": "c_qp",
+   "text": "The Scottish FA had not yet been formed; the Queen's Park club agreed to organise the match.",
+   "sources": [
+    "fa_hist"
+   ],
+   "note": "FA history page"
+  },
+  {
+   "id": "c_crowd",
+   "text": "The admission fee was a shilling and a crowd of 4,000, including a good number of ladies, was present.",
+   "sources": [
+    "fa_hist"
+   ],
+   "note": "FA history page"
+  },
+  {
+   "id": "c_1870",
+   "text": "Charles Alcock organised an earlier unofficial 'England' v 'Scotland' match at the Oval (announced November 1870); England won 1-0 and all the players lived in London.",
+   "sources": [
+    "fa_hist"
+   ],
+   "note": "FA history page"
+  },
+  {
+   "id": "c_bells",
+   "text": "Bell's Life called it 'one of the jolliest, one of the most spirited and most pleasant matches that have ever been played according to Association rules'.",
+   "sources": [
+    "fa_hist"
+   ],
+   "note": "FA history page, quoting Bell's Life"
+  }
+ ],
+ "shots": [
+  {
+   "text": "The first official international football match ended with no goals at all.",
+   "claims": [
+    "c_match"
+   ],
+   "image": {
+    "commons": "1872 engl v scotland ralston.jpg",
+    "license": "Public domain",
+    "credit": "William Ralston (1848-1911), The Graphic, 1872",
+    "page": "https://commons.wikimedia.org/wiki/File:1872_engl_v_scotland_ralston.jpg"
+   }
+  },
+  {
+   "text": "Scotland against England, at Hamilton Crescent in Partick, on the thirtieth of November, eighteen seventy-two.",
+   "claims": [
+    "c_match"
+   ],
+   "pop": {
+    "text": "1872",
+    "sub": "SCOTLAND V ENGLAND",
+    "says": "eighteen seventy-two."
+   },
+   "image": {
+    "commons": "England v scotland 1872 ad.jpg",
+    "license": "Public domain",
+    "credit": "Unknown author, 1872 match notice",
+    "page": "https://commons.wikimedia.org/wiki/File:England_v_scotland_1872_ad.jpg"
+   }
+  },
+  {
+   "text": "The pitch was a cricket ground, home of the West of Scotland Cricket Club.",
+   "claims": [
+    "c_match"
+   ],
+   "image": {
+    "commons": "1872 engl v scotland-2.jpg",
+    "license": "Public domain",
+    "credit": "William Ralston (1848-1911), The Graphic, 1872",
+    "page": "https://commons.wikimedia.org/wiki/File:1872_engl_v_scotland-2.jpg"
+   },
+   "crop_x": 0.45
+  },
+  {
+   "text": "There was no Scottish Football Association yet, so the Queen's Park club organised it.",
+   "claims": [
+    "c_qp"
+   ],
+   "image": {
+    "commons": "1872 engl v scotland-4.jpg",
+    "license": "Public domain",
+    "credit": "William Ralston (1848-1911), The Graphic, 1872",
+    "page": "https://commons.wikimedia.org/wiki/File:1872_engl_v_scotland-4.jpg"
+   }
+  },
+  {
+   "text": "Admission cost a shilling. Four thousand people came, including a good number of ladies.",
+   "claims": [
+    "c_crowd"
+   ],
+   "pop": {
+    "text": "4,000",
+    "sub": "AT A SHILLING EACH",
+    "says": "Four thousand people came,"
+   },
+   "image": {
+    "commons": "1872 engl v scotland ralston.jpg",
+    "license": "Public domain",
+    "credit": "William Ralston (1848-1911), The Graphic, 1872",
+    "page": "https://commons.wikimedia.org/wiki/File:1872_engl_v_scotland_ralston.jpg"
+   },
+   "crop_x": 0.3
+  },
+  {
+   "text": "Two years earlier, Charles Alcock had staged an unofficial England and Scotland game in London.",
+   "claims": [
+    "c_1870"
+   ],
+   "image": {
+    "commons": "England v scotland 1872 ad.jpg",
+    "license": "Public domain",
+    "credit": "Unknown author, 1872 match notice",
+    "page": "https://commons.wikimedia.org/wiki/File:England_v_scotland_1872_ad.jpg"
+   },
+   "crop_x": 0.25
+  },
+  {
+   "text": "England won by a single goal, and every single player lived in London.",
+   "claims": [
+    "c_1870"
+   ],
+   "pop": {
+    "text": "ALL LONDONERS",
+    "sub": "BOTH TEAMS, 1870",
+    "says": "every single player lived in London."
+   },
+   "image": {
+    "commons": "1872 engl v scotland-2.jpg",
+    "license": "Public domain",
+    "credit": "William Ralston (1848-1911), The Graphic, 1872",
+    "page": "https://commons.wikimedia.org/wiki/File:1872_engl_v_scotland-2.jpg"
+   },
+   "crop_x": 0.6
+  },
+  {
+   "text": "Bell's Life called the goalless draw one of the jolliest matches ever played under Association rules.",
+   "claims": [
+    "c_bells"
+   ],
+   "image": {
+    "commons": "1872 engl v scotland-4.jpg",
+    "license": "Public domain",
+    "credit": "William Ralston (1848-1911), The Graphic, 1872",
+    "page": "https://commons.wikimedia.org/wiki/File:1872_engl_v_scotland-4.jpg"
+   },
+   "crop_x": 0.4
+  },
+  {
+   "text": "So the first international football match ended with no goals at all. And the papers loved it.",
+   "claims": [
+    "c_match",
+    "c_bells"
+   ],
+   "image": {
+    "commons": "1872 engl v scotland ralston.jpg",
+    "license": "Public domain",
+    "credit": "William Ralston (1848-1911), The Graphic, 1872",
+    "page": "https://commons.wikimedia.org/wiki/File:1872_engl_v_scotland_ralston.jpg"
+   },
+   "crop_x": 0.7
+  }
+ ]
 }
