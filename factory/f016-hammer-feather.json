@@ -1,0 +1,60 @@
+{
+ "id": "f016-hammer-feather",
+ "title": "The Hammer and the Feather",
+ "series": "STILL HERE",
+ "duration_s": 46.8,
+ "qc": "25/25",
+ "packaging": {
+  "first_frame_text": "A hammer and a feather, dropped on the Moon",
+  "caption": "Apollo 15: Commander David Scott dropped a 1.32 kg hammer and a falcon feather of a few grams on the Moon. With no air resistance, they fell at the same rate and landed together, as Galileo concluded. NASA facts and photographs, depth-animated. AI narration.",
+  "hashtags": [
+   "#apollo15",
+   "#moon",
+   "#physics",
+   "#nasa",
+   "#oddlight"
+  ],
+  "pinned_comment": "Source: NASA NSSDCA, 'The Apollo 15 Hammer-Feather Drop' (quoting the Apollo 15 Preliminary Science Report). Photos: NASA (public domain); Galileo portrait by Justus Sustermans (public domain). AI narration."
+ },
+ "ai_disclosure": "AI narration voice (Kokoro). Public-domain photographs, depth-animated: not original footage.",
+ "film": null,
+ "image_credits": [
+  "Justus Sustermans",
+  "NASA",
+  "NASA / David R. Scott",
+  "NASA / Project Apollo Archive",
+  "NASA Johnson Space Center"
+ ],
+ "sources": [
+  {
+   "citation": "NASA NSSDCA, 'The Apollo 15 Hammer-Feather Drop' (quoting the Apollo 15 Preliminary Science Report)",
+   "url": "https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo_15_feather_drop.html"
+  }
+ ],
+ "claims": [
+  {
+   "text": "At the end of the last Apollo 15 moon walk, Commander David Scott performed a live demonstration for the television cameras.",
+   "sources": [
+    "nssdc"
+   ]
+  },
+  {
+   "text": "A 1.32-kg aluminum geological hammer and a falcon feather were released simultaneously from approximately 1.6 m.",
+   "sources": [
+    "nssdc"
+   ]
+  },
+  {
+   "text": "Because they were essentially in a vacuum, there was no air resistance; the feather fell at the same rate as the hammer and they struck the surface simultaneously.",
+   "sources": [
+    "nssdc"
+   ]
+  },
+  {
+   "text": "As Galileo had concluded hundreds of years before, all objects released together fall at the same rate regardless of mass.",
+   "sources": [
+    "nssdc"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "id": "f018-iss-sunrises",
+ "title": "Sixteen Sunrises a Day",
+ "series": "STILL HERE",
+ "duration_s": 44.2,
+ "qc": "25/25",
+ "packaging": {
+  "first_frame_text": "The crew up here sees 16 sunrises a day",
+  "caption": "The International Space Station orbits Earth about every 90 minutes at five miles per second: 16 orbits, 16 sunrises and 16 sunsets in 24 hours. It took 42 assembly flights to build. NASA facts and photographs, depth-animated. AI narration.",
+  "hashtags": [
+   "#iss",
+   "#space",
+   "#nasa",
+   "#sunrise",
+   "#oddlight"
+  ],
+  "pinned_comment": "Source: NASA, 'International Space Station Facts and Figures'. Photos: NASA (images.nasa.gov), public domain. AI narration."
+ },
+ "ai_disclosure": "AI narration voice (Kokoro). Public-domain photographs, depth-animated: not original footage.",
+ "film": null,
+ "image_credits": [
+  "NASA"
+ ],
+ "sources": [
+  {
+   "citation": "NASA, 'International Space Station Facts and Figures'",
+   "url": "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/"
+  }
+ ],
+ "claims": [
+  {
+   "text": "In 24 hours the space station makes 16 orbits of Earth, traveling through 16 sunrises and sunsets.",
+   "sources": [
+    "nasa_facts"
+   ]
+  },
+  {
+   "text": "The station travels at five miles per second, orbiting Earth about every 90 minutes.",
+   "sources": [
+    "nasa_facts"
+   ]
+  },
+  {
+   "text": "The large modules were delivered on 42 assembly flights, 37 on U.S. space shuttles and five on Russian Proton/Soyuz rockets.",
+   "sources": [
+    "nasa_facts"
+   ]
+  },
+  {
+   "text": "The living and working space is larger than a six-bedroom house, with a gym and a 360-degree view bay window.",
+   "sources": [
+    "nasa_facts"
+   ]
+  },
+  {
+   "text": "The station is 356 feet (109 m) end-to-end, one yard shy of the full length of an American football field including end zones.",
+   "sources": [
+    "nasa_facts"
+   ]
+  },
+  {
+   "text": "The space station has been continuously occupied since November 2000.",
+   "sources": [
+    "nasa_facts"
+   ]
+  }
+ ]
+}

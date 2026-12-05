@@ -1,0 +1,73 @@
+{
+ "id": "f021-first-rules",
+ "title": "When Football Let You Catch",
+ "series": "STILL HERE",
+ "duration_s": 54.6,
+ "qc": "25/25",
+ "packaging": {
+  "first_frame_text": "In 1863, football let you catch the ball",
+  "caption": "The Football Association was formed at the Freemasons' Tavern, London, on 26 October 1863. Six meetings in 44 days; a fair catch could win a free kick; hacking was argued over and left out of the laws approved on 8 December. Facts from The FA's own history. Public-domain images. AI narration.",
+  "hashtags": [
+   "#football",
+   "#footballhistory",
+   "#lawsofthegame",
+   "#history",
+   "#oddlight"
+  ],
+  "pinned_comment": "Source: The Football Association, 'The History of The FA' (thefa.com). Images: Bell's Life in London reports (1863), John Nixon's watercolour of the Freemasons' Tavern, an 1875 engraving of its hall and a 1913 photograph of Ebenezer Morley, all public domain via Wikimedia Commons. AI narration."
+ },
+ "ai_disclosure": "AI narration voice (Kokoro). Public-domain photographs, depth-animated: not original footage.",
+ "film": null,
+ "image_credits": [
+  "Bell's Life in London, 12 December 1863",
+  "Bell's Life in London, 28 November 1863",
+  "Bell's Life in London, 5 December 1863",
+  "John Nixon (c.1750-1818)",
+  "L.N.A., 1913",
+  "Unknown artist, 1875"
+ ],
+ "sources": [
+  {
+   "citation": "The Football Association, 'The History of The FA'",
+   "url": "https://www.thefa.com/about-football-association/what-we-do/history"
+  }
+ ],
+ "claims": [
+  {
+   "text": "The FA was formed at the Freemasons' Tavern in Great Queen Street on 26 October 1863, at a meeting of representatives of a dozen London and suburban clubs.",
+   "sources": [
+    "fa_hist"
+   ]
+  },
+  {
+   "text": "Ebenezer Morley, a London solicitor, wrote to Bell's Life suggesting football should have a set of rules; his letter led to the first meeting.",
+   "sources": [
+    "fa_hist"
+   ]
+  },
+  {
+   "text": "Six meetings took place in 44 days.",
+   "sources": [
+    "fa_hist"
+   ]
+  },
+  {
+   "text": "In drafting the laws, players would be able to handle the ball: a fair catch accompanied by a mark with the heel would win a free kick.",
+   "sources": [
+    "fa_hist"
+   ]
+  },
+  {
+   "text": "The sticking point was hacking, kicking an opponent on the leg, which Blackheath FC wanted to keep; the laws approved at the sixth meeting on 8 December had no hacking.",
+   "sources": [
+    "fa_hist"
+   ]
+  },
+  {
+   "text": "A match between Barnes and Richmond was played under the new laws at Limes Field, Barnes, on 19 December 1863; it was a 0-0 draw.",
+   "sources": [
+    "fa_hist"
+   ]
+  }
+ ]
+}

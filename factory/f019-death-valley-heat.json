@@ -1,0 +1,71 @@
+{
+ "id": "f019-death-valley-heat",
+ "title": "The Hottest Air Ever Measured",
+ "series": "STILL HERE",
+ "duration_s": 50.0,
+ "qc": "25/25",
+ "packaging": {
+  "first_frame_text": "The hottest air ever recorded was measured here",
+  "caption": "Death Valley: the world record air temperature, 134 F (57 C), was recorded at Furnace Creek on July 10, 1913. The valley dips to 282 ft below sea level, and the ground once hit 201 F. NPS figures; NASA and NPS images, depth-animated. AI narration.",
+  "hashtags": [
+   "#deathvalley",
+   "#heat",
+   "#weather",
+   "#nationalpark",
+   "#oddlight"
+  ],
+  "pinned_comment": "Source: National Park Service, Death Valley NP, 'Weather and Climate'. Images: NASA/JPL (images.nasa.gov) and NPS, public domain. AI narration."
+ },
+ "ai_disclosure": "AI narration voice (Kokoro). Public-domain photographs, depth-animated: not original footage.",
+ "film": null,
+ "image_credits": [
+  "E. Deldin / National Park Service",
+  "NASA/JPL",
+  "NASA/JPL-Caltech",
+  "NPS"
+ ],
+ "sources": [
+  {
+   "citation": "National Park Service, Death Valley National Park, 'Weather and Climate'",
+   "url": "https://www.nps.gov/deva/learn/nature/weather-and-climate.htm"
+  }
+ ],
+ "claims": [
+  {
+   "text": "The world record highest air temperature of 134 F (57 C) was recorded at Furnace Creek on July 10, 1913.",
+   "sources": [
+    "nps_wx"
+   ]
+  },
+  {
+   "text": "The valley is a long, narrow basin 282 feet (86 m) below sea level, walled by high, steep mountain ranges.",
+   "sources": [
+    "nps_wx"
+   ]
+  },
+  {
+   "text": "Clear, dry air and sparse plant cover allow sunlight to heat the desert surface; heat radiates back from the rocks and soil.",
+   "sources": [
+    "nps_wx"
+   ]
+  },
+  {
+   "text": "Summer temperatures often top 120 F (49 C) in the shade.",
+   "sources": [
+    "nps_wx"
+   ]
+  },
+  {
+   "text": "The highest ground temperature recorded was 201 F at Furnace Creek on July 15, 1972.",
+   "sources": [
+    "nps_wx"
+   ]
+  },
+  {
+   "text": "Average rainfall is less than 2 inches (5 cm); occasional thunderstorms can cause flash floods.",
+   "sources": [
+    "nps_wx"
+   ]
+  }
+ ]
+}

@@ -19,4 +19,9 @@ Rendered by GitHub Actions from `factory/specs` (code branches). AI narration; p
 | [f013-crater-lake.mp4](f013-crater-lake.mp4) | The Lake No River Fills | 50.7 s | 25/25 |
 | [f014-carlsbad-bats.mp4](f014-carlsbad-bats.mp4) | The Cave That Breathes Out Bats | 46.8 s | 25/25 |
 | [f015-petrified-forest.mp4](f015-petrified-forest.mp4) | Trees Made of Stone | 44.2 s | 25/25 |
+| [f016-hammer-feather.mp4](f016-hammer-feather.mp4) | The Hammer and the Feather | 46.8 s | 25/25 |
 | [f017-white-sands.mp4](f017-white-sands.mp4) | Dunes Made of Gypsum | 52.9 s | 25/25 |
+| [f018-iss-sunrises.mp4](f018-iss-sunrises.mp4) | Sixteen Sunrises a Day | 44.2 s | 25/25 |
+| [f019-death-valley-heat.mp4](f019-death-valley-heat.mp4) | The Hottest Air Ever Measured | 50.0 s | 25/25 |
+| [f020-first-international.mp4](f020-first-international.mp4) | Football's First International | 59.6 s | 25/25 |
+| [f021-first-rules.mp4](f021-first-rules.mp4) | When Football Let You Catch | 54.6 s | 25/25 |

@@ -1,0 +1,63 @@
+{
+ "id": "f020-first-international",
+ "title": "Football's First International",
+ "series": "STILL HERE",
+ "duration_s": 59.6,
+ "qc": "25/25",
+ "packaging": {
+  "first_frame_text": "The first international football match. Nobody scored.",
+  "caption": "Scotland 0-0 England, 30 November 1872, Hamilton Crescent, Partick: the first official international. Admission a shilling, about 4,000 there. Facts from The FA's own history; 1872 engravings by William Ralston (public domain). AI narration.",
+  "hashtags": [
+   "#football",
+   "#footballhistory",
+   "#scotland",
+   "#england",
+   "#oddlight"
+  ],
+  "pinned_comment": "Source: The Football Association, 'The History of The FA' (thefa.com). Images: William Ralston engravings (1872) and the 1872 match notice, public domain via Wikimedia Commons. AI narration."
+ },
+ "ai_disclosure": "AI narration voice (Kokoro). Public-domain photographs, depth-animated: not original footage.",
+ "film": null,
+ "image_credits": [
+  "Unknown author, 1872 match notice",
+  "William Ralston (1848-1911), The Graphic, 1872"
+ ],
+ "sources": [
+  {
+   "citation": "The Football Association, 'The History of The FA'",
+   "url": "https://www.thefa.com/about-football-association/what-we-do/history"
+  }
+ ],
+ "claims": [
+  {
+   "text": "The first official international between England and Scotland took place at Hamilton Crescent, the Partick home of the West of Scotland Cricket Club, on 30 November 1872, and was a 0-0 draw.",
+   "sources": [
+    "fa_hist"
+   ]
+  },
+  {
+   "text": "The Scottish FA had not yet been formed; the Queen's Park club agreed to organise the match.",
+   "sources": [
+    "fa_hist"
+   ]
+  },
+  {
+   "text": "The admission fee was a shilling and a crowd of 4,000, including a good number of ladies, was present.",
+   "sources": [
+    "fa_hist"
+   ]
+  },
+  {
+   "text": "Charles Alcock organised an earlier unofficial 'England' v 'Scotland' match at the Oval (announced November 1870); England won 1-0 and all the players lived in London.",
+   "sources": [
+    "fa_hist"
+   ]
+  },
+  {
+   "text": "Bell's Life called it 'one of the jolliest, one of the most spirited and most pleasant matches that have ever been played according to Association rules'.",
+   "sources": [
+    "fa_hist"
+   ]
+  }
+ ]
+}
