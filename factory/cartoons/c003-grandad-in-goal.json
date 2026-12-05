@@ -1,0 +1,187 @@
+{
+ "id": "c003-grandad-in-goal",
+ "series": "Impossible Dribbles",
+ "title": "Grandad in Goal",
+ "kind": "cartoon",
+ "topic": "Impossible Dribbles ep. 2: a park match, a duck pond and a dribble across the water (original fiction)",
+ "voice": "bm_lewis",
+ "lang": "en-gb",
+ "speed": 0.98,
+ "mood": "wonder",
+ "char": "Pim, small round clay boy footballer, big curly orange hair, freckles, gap-toothed grin, plain green football shirt without any logo, white shorts, one red sock one yellow sock, scuffed black boots",
+ "style": "claymation stop-motion film still, plasticine with fingerprints, miniature handmade set, warm golden light, soft bokeh",
+ "ref": {
+  "prompt": "full body front view of a small round clay boy, big curly orange hair, freckles, gap-toothed grin, plain green football shirt without any logo or badge, white shorts, one red sock and one yellow sock, scuffed black football boots, holding a white football",
+  "style": "claymation stop-motion character puppet, plasticine with fingerprints, studio photo, plain warm beige background, soft light",
+  "seed": 71
+ },
+ "ref_scale": 0.22,
+ "packaging": {
+  "first_frame_text": "Last minute. One-nil down. Grandad's in our goal.",
+  "caption": "Impossible Dribbles, ep. 2: Grandad in Goal. An original clay short about the most impossible dribble in the park. AI-generated images and AI narration.",
+  "hashtags": [
+   "#claymation",
+   "#football",
+   "#stopmotion",
+   "#shortfilm",
+   "#impossibledribbles"
+  ],
+  "pinned_comment": "Original fiction; Pim and his team are original characters, not based on any real player or club. Images generated locally with an open model (SDXL + SDXL-Lightning), animated in 2.5D; AI narration."
+ },
+ "shots": [
+  {
+   "text": "Last minute. One-nil to the big kids. Grandad is in our goal.",
+   "scene": "park football match with jumpers for goalposts, a tall clay kids team in blue bibs, wide shot, late afternoon",
+   "char": false,
+   "camera": "punch",
+   "seed": 3001,
+   "sfx": "sting"
+  },
+  {
+   "text": "Grandad is in our goal mostly because he brought his own chair.",
+   "scene": "smiling old clay grandad with a white moustache sitting on a folding chair between two jumpers used as goalposts",
+   "char": false,
+   "camera": "push",
+   "seed": 3002
+  },
+  {
+   "text": "The big kids booted it. Way too hard.",
+   "scene": "white football flying high over a park toward a duck pond, motion lines, wide shot",
+   "char": false,
+   "camera": "pullback",
+   "seed": 3003,
+   "sfx": "whoosh"
+  },
+  {
+   "text": "Right into the duck pond.",
+   "scene": "white football landing with a splash in a green duck pond with lily pads, close-up",
+   "char": false,
+   "camera": "punch",
+   "seed": 3004,
+   "sfx": "drip"
+  },
+  {
+   "text": "Everyone looked at me. I looked at the lily pads.",
+   "scene": "standing at the edge of a duck pond looking at big floating lily pads, determined face",
+   "char": true,
+   "camera": "push",
+   "seed": 3005
+  },
+  {
+   "text": "Lily pad one. Wobbly.",
+   "scene": "standing on one foot on a big green lily pad in a pond, arms out, a white football beside him",
+   "char": true,
+   "camera": "arc",
+   "seed": 3006,
+   "sfx": "boink"
+  },
+  {
+   "text": "Lily pad two. Wobblier.",
+   "scene": "balancing on a tilting lily pad, tongue out in concentration, ripples on the water",
+   "char": true,
+   "camera": "drift",
+   "seed": 3007,
+   "sfx": "boink"
+  },
+  {
+   "text": "Lily pad three was a frog.",
+   "scene": "big green clay frog with wide eyes sitting where a lily pad should be, close-up",
+   "char": false,
+   "camera": "punch",
+   "seed": 3008,
+   "sfx": "boink"
+  },
+  {
+   "text": "Sorry, frog.",
+   "scene": "close-up, apologetic face, one boot on a startled green frog's back, pond water",
+   "char": true,
+   "camera": "push",
+   "seed": 3009
+  },
+  {
+   "text": "Then the geese.",
+   "scene": "line of three grumpy white clay geese swimming in a pond, necks raised, wide shot",
+   "char": false,
+   "camera": "pullback",
+   "seed": 3010,
+   "sfx": "sting"
+  },
+  {
+   "text": "I did not dribble past the geese. The geese let me past.",
+   "scene": "tiptoeing past three suspicious white geese at the edge of a pond with a white football",
+   "char": true,
+   "camera": "drift",
+   "seed": 3011
+  },
+  {
+   "text": "Out of the pond, soggy, still dribbling.",
+   "scene": "running out of a pond soaked, water dripping from his orange hair, white football at his feet",
+   "char": true,
+   "camera": "punch",
+   "seed": 3012,
+   "sfx": "drip"
+  },
+  {
+   "text": "Past one big kid. Past two big kids. Past the dog.",
+   "scene": "dribbling a white football past tall clay kids in blue bibs and a fluffy brown dog in a park, low angle",
+   "char": true,
+   "camera": "drift",
+   "seed": 3013,
+   "sfx": "whoosh"
+  },
+  {
+   "text": "Their keeper was enormous.",
+   "scene": "very tall clay teenage goalkeeper with huge gloves standing between jumper goalposts, low angle, looming",
+   "char": false,
+   "camera": "push",
+   "seed": 3014,
+   "sfx": "creak"
+  },
+  {
+   "text": "So I did the only thing I could.",
+   "scene": "close-up, eyes narrowed, muddy white football at his feet, dramatic light",
+   "char": true,
+   "camera": "punch",
+   "seed": 3015
+  },
+  {
+   "text": "I rolled it through his legs.",
+   "scene": "white football rolling slowly between the legs of a tall goalkeeper, low angle from the grass",
+   "char": false,
+   "camera": "push",
+   "seed": 3016,
+   "sfx": "boink"
+  },
+  {
+   "text": "One-all.",
+   "scene": "celebrating with arms up and knees sliding on wet grass, splash of mud",
+   "char": true,
+   "camera": "pullback",
+   "seed": 3017,
+   "sfx": "chime"
+  },
+  {
+   "text": "Grandad didn't get up from his chair. He just clapped and clapped.",
+   "scene": "old clay grandad with a white moustache clapping happily from a folding chair, park at sunset",
+   "char": false,
+   "camera": "arc",
+   "seed": 3018
+  },
+  {
+   "text": "Then the ducks wanted their pond back.",
+   "scene": "angry white ducks and geese marching out of a pond across the grass toward the camera, sunset",
+   "char": false,
+   "camera": "push",
+   "seed": 3019,
+   "sfx": "sting"
+  },
+  {
+   "text": "Last minute. Everyone ran. Grandad brought the chair.",
+   "scene": "kids and an old man carrying a folding chair running across a park at sunset, geese chasing, wide shot",
+   "char": true,
+   "camera": "pullback",
+   "seed": 3020,
+   "sfx": "whoosh"
+  }
+ ]
+}

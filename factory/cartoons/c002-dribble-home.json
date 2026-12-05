@@ -1,0 +1,186 @@
+{
+ "id": "c002-dribble-home",
+ "series": "Impossible Dribbles",
+ "title": "The Long Way Home",
+ "kind": "cartoon",
+ "topic": "Impossible Dribbles ep. 1: a clay kid dribbles his football all the way home across town (original fiction)",
+ "voice": "bm_lewis",
+ "lang": "en-gb",
+ "speed": 0.98,
+ "mood": "wonder",
+ "char": "Pim, small round clay boy footballer, big curly orange hair, freckles, gap-toothed grin, plain green football shirt without any logo, white shorts, one red sock one yellow sock, scuffed black boots",
+ "style": "claymation stop-motion film still, plasticine with fingerprints, miniature handmade set, warm golden light, soft bokeh",
+ "ref": {
+  "prompt": "full body front view of a small round clay boy, big curly orange hair, freckles, gap-toothed grin, plain green football shirt without any logo or badge, white shorts, one red sock and one yellow sock, scuffed black football boots, holding a white football",
+  "style": "claymation stop-motion character puppet, plasticine with fingerprints, studio photo, plain warm beige background, soft light",
+  "seed": 71
+ },
+ "ref_scale": 0.22,
+ "packaging": {
+  "first_frame_text": "Home by six. One ball. One idea.",
+  "caption": "Impossible Dribbles, ep. 1: The Long Way Home. An original clay short about a kid who dribbles all the way home. AI-generated images and AI narration.",
+  "hashtags": [
+   "#claymation",
+   "#football",
+   "#stopmotion",
+   "#shortfilm",
+   "#impossibledribbles"
+  ],
+  "pinned_comment": "Original fiction; Pim is an original character, not based on any real player or club. Images generated locally with an open model (SDXL + SDXL-Lightning), animated in 2.5D; AI narration. Ep. 2 next: Grandad in Goal."
+ },
+ "shots": [
+  {
+   "text": "Mum said be home by six. I had one ball and one idea.",
+   "scene": "standing in a small green park at sunset, a white football under one arm, a clock tower behind",
+   "char": true,
+   "camera": "punch",
+   "seed": 2001,
+   "sfx": "chime"
+  },
+  {
+   "text": "Dribble the whole way home.",
+   "scene": "close-up, grinning, white football at his boots on the grass",
+   "char": true,
+   "camera": "push",
+   "seed": 2002
+  },
+  {
+   "text": "First, the market.",
+   "scene": "busy little clay market street with fruit stalls and striped awnings, a white football rolling between crates, wide shot",
+   "char": false,
+   "camera": "drift",
+   "seed": 2003,
+   "sfx": "whoosh"
+  },
+  {
+   "text": "Left of the melons. Right of the man selling melons.",
+   "scene": "dribbling a white football between crates of watermelons past a surprised moustached clay fruit seller",
+   "char": true,
+   "camera": "arc",
+   "seed": 2004,
+   "sfx": "clatter"
+  },
+  {
+   "text": "Through the bakery, in one door and out the other.",
+   "scene": "dribbling a white football through a tiny bakery full of bread loaves, puff of flour in the air",
+   "char": true,
+   "camera": "punch",
+   "seed": 2005,
+   "sfx": "whoosh"
+  },
+  {
+   "text": "The baker didn't even look up.",
+   "scene": "plump clay baker in a white hat calmly kneading dough at a floury counter, close-up",
+   "char": false,
+   "camera": "push",
+   "seed": 2006
+  },
+  {
+   "text": "Then the canal bridge. Narrow. Very narrow.",
+   "scene": "balancing on the narrow top of a stone canal bridge wall with a white football at his feet, water below",
+   "char": true,
+   "camera": "pullback",
+   "seed": 2007,
+   "sfx": "creak"
+  },
+  {
+   "text": "A duck had the same idea.",
+   "scene": "white clay duck waddling along the top of a stone bridge wall toward the camera, canal behind",
+   "char": false,
+   "camera": "push",
+   "seed": 2008
+  },
+  {
+   "text": "I chipped the ball over the duck.",
+   "scene": "kicking a white football in a high arc over a white duck on a stone bridge wall, mid-air",
+   "char": true,
+   "camera": "punch",
+   "seed": 2009,
+   "sfx": "boink"
+  },
+  {
+   "text": "The duck chipped itself over me.",
+   "scene": "white duck flapping in the air over a ducking clay boy on a bridge wall, feathers floating",
+   "char": true,
+   "camera": "arc",
+   "seed": 2010,
+   "sfx": "whoosh"
+  },
+  {
+   "text": "Fair.",
+   "scene": "close-up, shrugging with a white feather stuck in his curly hair",
+   "char": true,
+   "camera": "push",
+   "seed": 2011
+  },
+  {
+   "text": "Down the hill, faster than I meant.",
+   "scene": "running down a steep crooked cobblestone street chasing a bouncing white football, tilted houses",
+   "char": true,
+   "camera": "drift",
+   "seed": 2012
+  },
+  {
+   "text": "The ball hit the post box, the lamp post, and the cat.",
+   "scene": "white football bouncing off a red pillar box and an iron lamp post on a cobbled street, motion lines",
+   "char": false,
+   "camera": "punch",
+   "seed": 2013,
+   "sfx": "clatter"
+  },
+  {
+   "text": "The cat was fine. The cat is always fine.",
+   "scene": "fat ginger clay cat sitting unbothered on a doorstep, licking its paw, close-up",
+   "char": false,
+   "camera": "push",
+   "seed": 2014
+  },
+  {
+   "text": "And there it was. My front gate.",
+   "scene": "small blue cottage with a white wooden garden gate and a vegetable patch at dusk, wide shot",
+   "char": false,
+   "camera": "pullback",
+   "seed": 2015,
+   "sfx": "birds"
+  },
+  {
+   "text": "One touch. Two touches. Through the gate.",
+   "scene": "flicking a white football through an open white garden gate, mid-kick, dusk",
+   "char": true,
+   "camera": "punch",
+   "seed": 2016,
+   "sfx": "whoosh"
+  },
+  {
+   "text": "Goal. Well, into Mum's tomatoes.",
+   "scene": "white football nestled among squashed red tomato plants in a garden bed, close-up",
+   "char": false,
+   "camera": "push",
+   "seed": 2017,
+   "sfx": "boink"
+  },
+  {
+   "text": "Six o'clock, said the kitchen clock. Six o'clock, said Mum.",
+   "scene": "round clay mum in a flowery apron with hands on hips at a cottage door, a wall clock behind, warm kitchen light",
+   "char": false,
+   "camera": "arc",
+   "seed": 2018,
+   "sfx": "tick"
+  },
+  {
+   "text": "She looked at the tomatoes. She looked at me.",
+   "scene": "close-up, sheepish grin, muddy knees, holding a white football behind his back",
+   "char": true,
+   "camera": "push",
+   "seed": 2019
+  },
+  {
+   "text": "Tomorrow, I'm dribbling to school.",
+   "scene": "sitting at a bedroom window at night hugging a muddy white football, moon and rooftops outside",
+   "char": true,
+   "camera": "pullback",
+   "seed": 2020,
+   "sfx": "chime"
+  }
+ ]
+}
