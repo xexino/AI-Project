@@ -12,7 +12,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: "factory-${{ github.ref }}"
+  group: factory-codex-factory-download-retries
   cancel-in-progress: false
 jobs:
   plan:
