@@ -48,6 +48,7 @@ jobs:
             tools/stills
             engine
             productions
+            customers
             assets
             requirements.txt
             requirements-core.txt
