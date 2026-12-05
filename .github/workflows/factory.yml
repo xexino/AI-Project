@@ -11,7 +11,7 @@ on:
       specs: {description: "space-separated spec ids to (re)render; blank = every spec without a video", required: false, default: ""}
 permissions:
   contents: write
-concurrency: {group: factory, cancel-in-progress: false}
+concurrency: {group: factory-${{ github.sha }}, cancel-in-progress: false}
 jobs:
   plan:
     runs-on: ubuntu-latest
