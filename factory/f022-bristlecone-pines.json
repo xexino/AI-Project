@@ -1,0 +1,71 @@
+{
+ "id": "f022-bristlecone-pines",
+ "title": "Twisted Pines Alive for Ages",
+ "series": "STILL HERE",
+ "duration_s": 59.9,
+ "qc": "25/25",
+ "packaging": {
+  "first_frame_text": "Some of these trees are about 5,000 years old",
+  "caption": "Great Basin bristlecone pines are the oldest non-clonal species on the planet (NPS). Prometheus held 4,862 growth rings; in 2012 a bristlecone in California's White Mountains proved to be 5,065 years old. Photos: White Mountains (CC0) and Great Basin NP (public domain), depth-animated. AI narration.",
+  "hashtags": [
+   "#bristlecone",
+   "#trees",
+   "#nature",
+   "#nationalpark",
+   "#oddlight"
+  ],
+  "pinned_comment": "Source: National Park Service, Great Basin National Park, 'Bristlecone Pines'. Images: Wikimedia Commons, CC0 (Z3lvs) and public domain (NPS, L. Reinhold, DraxFelton). AI narration."
+ },
+ "ai_disclosure": "AI narration voice (Kokoro). Public-domain photographs, depth-animated: not original footage.",
+ "film": null,
+ "image_credits": [
+  "DraxFelton",
+  "Loren Reinhold",
+  "NPS Natural Resources",
+  "Z3lvs"
+ ],
+ "sources": [
+  {
+   "citation": "National Park Service, Great Basin National Park, 'Bristlecone Pines'",
+   "url": "https://www.nps.gov/grba/planyourvisit/identifying-bristlecone-pines.htm"
+  }
+ ],
+ "claims": [
+  {
+   "text": "After the death of Prometheus, the oldest known living tree was a 4,847 year old bristlecone in the White Mountains of California; in 2012 another bristlecone from the same area proved to be 5,065 years old.",
+   "sources": [
+    "nps_bcp"
+   ]
+  },
+  {
+   "text": "Great Basin Bristlecone Pines (Pinus longaeva) are the oldest non-clonal species on the planet.",
+   "sources": [
+    "nps_bcp"
+   ]
+  },
+  {
+   "text": "They grow along the park's limestone ridges, with temperatures well below freezing, a short growing season and high winds.",
+   "sources": [
+    "nps_bcp"
+   ]
+  },
+  {
+   "text": "They grow very slowly, in some years not even adding a ring; this gives dense wood resistant to insects, fungi, rot and erosion.",
+   "sources": [
+    "nps_bcp"
+   ]
+  },
+  {
+   "text": "Prometheus contained 4,862 growth rings; because a ring likely did not form every year it was estimated at 4,900 years old. In summer 1964 researcher Donald R. Currey, working beneath Wheeler Peak, had Forest Service permission to have the tree cut down.",
+   "sources": [
+    "nps_bcp"
+   ]
+  },
+  {
+   "text": "There is a good chance there are older bristlecone pines that have not yet been dated.",
+   "sources": [
+    "nps_bcp"
+   ]
+  }
+ ]
+}

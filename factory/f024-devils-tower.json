@@ -1,0 +1,85 @@
+{
+ "id": "f024-devils-tower",
+ "title": "The Tower of Giant Columns",
+ "series": "STILL HERE",
+ "duration_s": 63.0,
+ "qc": "25/25",
+ "packaging": {
+  "first_frame_text": "The largest example of columnar jointing in the world",
+  "caption": "Devils Tower, Wyoming, is the largest example of columnar jointing in the world (NPS). It formed from magma about 50 million years ago, one to two miles underground; erosion began exposing it 5 to 10 million years ago. Public domain and CC0 photos, depth-animated. AI narration.",
+  "hashtags": [
+   "#devilstower",
+   "#geology",
+   "#wyoming",
+   "#nationalpark",
+   "#oddlight"
+  ],
+  "pinned_comment": "Sources: National Park Service, Devils Tower NM, 'Tower Formation' and 'Geologic Formations'. Images via Wikimedia Commons: public domain (C. Faulkingham, J. Grabill, NPS, Wyoming GIAC, 1921 portfolio) and CC0 (D. Perkins, DimiTalen). AI narration."
+ },
+ "ai_disclosure": "AI narration voice (Kokoro). Public-domain photographs, depth-animated: not original footage.",
+ "film": null,
+ "image_credits": [
+  "Colin Faulkingham",
+  "Dexter Perkins",
+  "DimiTalen",
+  "John C. H. Grabill",
+  "NPS",
+  "The national parks portfolio (1921), via Internet Archive",
+  "Wyoming Geographic Information Advisory Council"
+ ],
+ "sources": [
+  {
+   "citation": "National Park Service, Devils Tower National Monument, 'Tower Formation'",
+   "url": "https://www.nps.gov/deto/learn/nature/tower-formation.htm"
+  },
+  {
+   "citation": "National Park Service, Devils Tower National Monument, 'Geologic Formations'",
+   "url": "https://www.nps.gov/deto/learn/nature/geologicformations.htm"
+  }
+ ],
+ "claims": [
+  {
+   "text": "The Tower is the largest example of columnar jointing in the world.",
+   "sources": [
+    "nps_dt"
+   ]
+  },
+  {
+   "text": "The Tower is formed of a rare igneous rock, phonolite porphyry.",
+   "sources": [
+    "nps_dt"
+   ]
+  },
+  {
+   "text": "Devils Tower began as magma; when it formed around 50 million years ago it was one to two miles below the Earth's surface.",
+   "sources": [
+    "nps_dt"
+   ]
+  },
+  {
+   "text": "Cooling molten rock contracts and cracks, forming hexagonal (6-sided) shapes; there are also many 5-sided columns on the Tower.",
+   "sources": [
+    "nps_dt"
+   ]
+  },
+  {
+   "text": "Columnar jointing is not unique to the Tower (e.g. Devils Postpile NM, California), but the size of its columns is unmatched: hundreds of feet high and up to 10 feet wide.",
+   "sources": [
+    "nps_dt"
+   ]
+  },
+  {
+   "text": "Somewhere between 5 and 10 million years ago, erosive forces began to expose the Tower; the softer sedimentary rocks erode around it.",
+   "sources": [
+    "nps_dt"
+   ]
+  },
+  {
+   "text": "Small rocks fall from the Tower with regularity, but no one has witnessed a significant column fall in recorded history.",
+   "sources": [
+    "nps_dt",
+    "nps_dtg"
+   ]
+  }
+ ]
+}

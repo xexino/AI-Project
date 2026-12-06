@@ -1,0 +1,64 @@
+{
+ "id": "f025-steamboat-geyser",
+ "title": "The Geyser That Waits Decades",
+ "series": "STILL HERE",
+ "duration_s": 52.1,
+ "qc": "25/25",
+ "packaging": {
+  "first_frame_text": "The world's tallest active geyser can wait decades between big eruptions",
+  "caption": "Steamboat Geyser in Yellowstone's Norris Geyser Basin is the world's tallest active geyser: major eruptions send water more than 300 ft (91 m) high. Intervals have ranged from three days to 50 years. NPS facts; NPS and USGS photos (public domain), depth-animated. AI narration.",
+  "hashtags": [
+   "#yellowstone",
+   "#geyser",
+   "#steamboatgeyser",
+   "#nationalpark",
+   "#oddlight"
+  ],
+  "pinned_comment": "Source: National Park Service, Yellowstone NP, 'Steamboat Geyser'. Images: NPS / Jacob W. Frank, NPS / Jeff Hungerford, USGS / I. J. Witkind (public domain) via Wikimedia Commons. AI narration."
+ },
+ "ai_disclosure": "AI narration voice (Kokoro). Public-domain photographs, depth-animated: not original footage.",
+ "film": null,
+ "image_credits": [
+  "I. J. Witkind / USGS",
+  "NPS / Jacob W. Frank",
+  "NPS / Jeff Hungerford"
+ ],
+ "sources": [
+  {
+   "citation": "National Park Service, Yellowstone National Park, 'Steamboat Geyser'",
+   "url": "https://www.nps.gov/yell/learn/nature/steamboat-geyser.htm"
+  }
+ ],
+ "claims": [
+  {
+   "text": "Steamboat Geyser, in the Norris Geyser Basin, is the world's tallest active geyser; its major eruptions shoot water more than 300 feet (91 m).",
+   "sources": [
+    "nps_sg"
+   ]
+  },
+  {
+   "text": "The water phase of a major eruption lasts 3 to more than 40 minutes, followed by a steam phase.",
+   "sources": [
+    "nps_sg"
+   ]
+  },
+  {
+   "text": "Minor eruptions are most common and reach 6-40 ft (2-12 m).",
+   "sources": [
+    "nps_sg"
+   ]
+  },
+  {
+   "text": "The 1959 Hebgen Lake earthquake (7.5 on the Richter scale per NPS) was centred outside Yellowstone's western boundary; two years later, for the first time in 50 years, Steamboat erupted. Some scientists link the two; others say it was coincidental.",
+   "sources": [
+    "nps_sg"
+   ]
+  },
+  {
+   "text": "Intervals range from three days to 50 years, with as many as 48 eruptions in 2019 and 2020.",
+   "sources": [
+    "nps_sg"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "id": "f026-sequoias-need-fire",
+ "title": "The Trees That Need Fire",
+ "series": "STILL HERE",
+ "duration_s": 55.0,
+ "qc": "25/25",
+ "packaging": {
+  "first_frame_text": "The world's largest trees need fire to start new life",
+  "caption": "Giant sequoia cones can stay closed for perhaps 20 years; fire's hot air dries them and seeds fall onto bare soil, the only ground where they can germinate. Bark up to 18 inches thick resists burning. But recent high-severity fires have killed many large sequoias. NPS facts; NPS, USDA Forest Service (public domain) and CC0 photos, depth-animated. AI narration.",
+  "hashtags": [
+   "#sequoia",
+   "#trees",
+   "#fire",
+   "#nationalpark",
+   "#oddlight"
+  ],
+  "pinned_comment": "Sources: National Park Service, Sequoia & Kings Canyon NP, 'Giant Sequoias' and 'Giant Sequoias and Fire'. Images: NPS and USDA Forest Service (public domain), 5snake5 (CC0) via Wikimedia Commons. AI narration."
+ },
+ "ai_disclosure": "AI narration voice (Kokoro). Public-domain photographs, depth-animated: not original footage.",
+ "film": null,
+ "image_credits": [
+  "5snake5",
+  "NPS",
+  "USDA Forest Service",
+  "USDA Forest Service / Jamie Hinrichs",
+  "USDA Forest Service, Region 5"
+ ],
+ "sources": [
+  {
+   "citation": "National Park Service, Sequoia & Kings Canyon NP, 'Giant Sequoias'",
+   "url": "https://www.nps.gov/seki/learn/nature/bigtrees.htm"
+  },
+  {
+   "citation": "National Park Service, Sequoia & Kings Canyon NP, 'Giant Sequoias and Fire'",
+   "url": "https://www.nps.gov/seki/learn/nature/giant-sequoias-and-fire.htm"
+  }
+ ],
+ "claims": [
+  {
+   "text": "Giant sequoias are the largest trees in the world (the General Sherman Tree is the largest by volume).",
+   "sources": [
+    "nps_bt"
+   ]
+  },
+  {
+   "text": "Sequoia cones retain their seeds in closed cones for perhaps 20 years; fire's hot air dries older cones, which open and within one to two weeks rain seeds onto fire-swept bare soil.",
+   "sources": [
+    "nps_bt"
+   ]
+  },
+  {
+   "text": "A sequoia seed is the size of a grain of oatmeal; 91,000 seeds weigh 1 pound.",
+   "sources": [
+    "nps_bt"
+   ]
+  },
+  {
+   "text": "Seeds must fall on mineral soil left bare by fire to germinate and survive; without it they will not grow into seedlings.",
+   "sources": [
+    "nps_bt"
+   ]
+  },
+  {
+   "text": "Sequoia bark up to 18 inches (46 cm) thick resists burning and insulates the tree against fire's heat.",
+   "sources": [
+    "nps_bt"
+   ]
+  },
+  {
+   "text": "Fire scars in tree rings dating back 2,000 years show widespread fires at intervals of 6 to 35 years.",
+   "sources": [
+    "nps_bt"
+   ]
+  },
+  {
+   "text": "Managers use prescribed fire to restore fire in sequoia groves, creating sunlit gaps where young trees grow; recent high-severity wildfires (2020-2021) killed large numbers of large sequoias.",
+   "sources": [
+    "nps_sf"
+   ]
+  }
+ ]
+}

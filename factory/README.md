@@ -25,3 +25,7 @@ Rendered by GitHub Actions from `factory/specs` (code branches). AI narration; p
 | [f019-death-valley-heat.mp4](f019-death-valley-heat.mp4) | The Hottest Air Ever Measured | 50.0 s | 25/25 |
 | [f020-first-international.mp4](f020-first-international.mp4) | Football's First International | 59.6 s | 25/25 |
 | [f021-first-rules.mp4](f021-first-rules.mp4) | When Football Let You Catch | 54.6 s | 25/25 |
+| [f022-bristlecone-pines.mp4](f022-bristlecone-pines.mp4) | Twisted Pines Alive for Ages | 59.9 s | 25/25 |
+| [f024-devils-tower.mp4](f024-devils-tower.mp4) | The Tower of Giant Columns | 63.0 s | 25/25 |
+| [f025-steamboat-geyser.mp4](f025-steamboat-geyser.mp4) | The Geyser That Waits Decades | 52.1 s | 25/25 |
+| [f026-sequoias-need-fire.mp4](f026-sequoias-need-fire.mp4) | The Trees That Need Fire | 55.0 s | 25/25 |
