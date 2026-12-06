@@ -1,0 +1,71 @@
+{
+ "id": "f023-synchronous-fireflies",
+ "title": "Fireflies That Flash Together",
+ "series": "STILL HERE",
+ "duration_s": 50.9,
+ "qc": "25/25",
+ "packaging": {
+  "first_frame_text": "In these mountains, one kind of firefly flashes in sync",
+  "caption": "Photinus carolinus, the synchronous firefly of Great Smoky Mountains NP, flashes five to eight times, then pauses about eight seconds; as more males join in, their rhythms align. Why is not yet fully understood. NPS facts; NPS (public domain) and CC0 photos, depth-animated. AI narration.",
+  "hashtags": [
+   "#fireflies",
+   "#smokymountains",
+   "#nature",
+   "#nationalpark",
+   "#oddlight"
+  ],
+  "pinned_comment": "Source: National Park Service, Great Smoky Mountains NP, 'Synchronous Fireflies'. Images: NPS / Warren Bielenberg (public domain), Tyler C. (CC0) via Wikimedia Commons. AI narration."
+ },
+ "ai_disclosure": "AI narration voice (Kokoro). Public-domain photographs, depth-animated: not original footage.",
+ "film": null,
+ "image_credits": [
+  "Great Smoky Mountains NP",
+  "National Park Service",
+  "Tyler C.",
+  "Warren Bielenberg / Great Smoky Mountains NP"
+ ],
+ "sources": [
+  {
+   "citation": "National Park Service, Great Smoky Mountains National Park, 'Synchronous Fireflies'",
+   "url": "https://www.nps.gov/grsm/learn/nature/fireflies.htm"
+  }
+ ],
+ "claims": [
+  {
+   "text": "Synchronous fireflies (Photinus carolinus) are one of few species with the ability to synchronize their flashing patterns; the Elkmont area of the park has a large population.",
+   "sources": [
+    "nps_ff"
+   ]
+  },
+  {
+   "text": "The flash attracts a mate; males typically flash in flight while females, often perched on the forest floor, respond from below.",
+   "sources": [
+    "nps_ff"
+   ]
+  },
+  {
+   "text": "The flash pattern is five to eight flashes followed by an eight-second pause; flashing may appear random at first, but as more males join in their rhythms align.",
+   "sources": [
+    "nps_ff"
+   ]
+  },
+  {
+   "text": "The synchronous behaviour is not yet fully understood; one theory is a call-and-response, and a study found females respond only when enough flashing is presented.",
+   "sources": [
+    "nps_ff"
+   ]
+  },
+  {
+   "text": "Fireflies produce a cool glow that is nearly 100% light; incandescent bulbs emit only about 10% of their energy as light and 90% as heat.",
+   "sources": [
+    "nps_ff"
+   ]
+  },
+  {
+   "text": "The mating season lasts about two to three weeks a year; since 1993 peak dates have ranged from the third week of May to the third week of June.",
+   "sources": [
+    "nps_ff"
+   ]
+  }
+ ]
+}
