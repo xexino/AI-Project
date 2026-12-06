@@ -7,8 +7,8 @@ True things that feel impossible, documented by USGS/NASA/NOAA/NPS/USFS/Smithson
 - [x] Pando, the aspen forest that is one organism -> f003
 - [x] New Madrid earthquakes (1811-12) made the Mississippi flow backward (USGS) -> f005
 - [x] The Moon drifts about 3.8 cm farther from Earth every year (NASA lunar laser ranging) -> f004
-- [ ] Great Basin bristlecone pines nearly 5,000 years old (USFS/NPS)
-- [ ] Synchronous fireflies of Great Smoky Mountains (NPS)
+- [x] Great Basin bristlecone pines nearly 5,000 years old (USFS/NPS) -> f022
+- [x] Synchronous fireflies of Great Smoky Mountains (NPS) -> f023
 - [x] Voyager 1, one light-day from Earth (NASA/JPL) -> f006
 - [x] Mammoth Cave, the longest known cave system (NPS) -> f009
 - [x] Old Faithful, Yellowstone (NPS) -> f010
@@ -16,7 +16,7 @@ True things that feel impossible, documented by USGS/NASA/NOAA/NPS/USFS/Smithson
 - [x] Kīlauea's 2018 eruption added new land to Hawaiʻi (USGS) -> f008
 - [x] Hawaiian hotspot: every island born in the same spot (USGS) -> f011
 - [x] Grand Prismatic Spring's colours are made by microbes (NPS) -> f012
-- [ ] Devils Tower's giant rock columns (NPS/USGS)
+- [x] Devils Tower's giant rock columns (NPS/USGS) -> f024
 - [x] Crater Lake, the deepest lake in the US, filled only by rain and snow (NPS) -> f013
 - [x] Carlsbad Caverns' evening bat flight (NPS) -> f014
 - [x] Petrified Forest: logs turned to stone (NPS) -> f015
@@ -25,9 +25,9 @@ True things that feel impossible, documented by USGS/NASA/NOAA/NPS/USFS/Smithson
 - [x] Apollo 15: a hammer and a feather fall at the same speed on the Moon (NASA) -> f016
 - [x] The ISS circles Earth about 16 times a day (NASA) -> f018
 - [ ] Monarch butterflies migrate thousands of miles (USFS)
-- [ ] Old Faithful's neighbour: Steamboat, the world's tallest active geyser (NPS)
+- [x] Old Faithful's neighbour: Steamboat, the world's tallest active geyser (NPS) -> f025
 - [ ] Mount Washington's 231 mph wind gust record (NOAA)
-- [ ] Sequoia trees need fire to release their seeds (NPS)
+- [x] Sequoia trees need fire to release their seeds (NPS) -> f026
 - [ ] Lightning strikes the US about 20 million times a year (NOAA)
 - [ ] Earth's oldest rocks: zircon crystals 4.4 billion years old (USGS)
 - [ ] Saturn's rings are thinner than a football field is long in places (NASA)

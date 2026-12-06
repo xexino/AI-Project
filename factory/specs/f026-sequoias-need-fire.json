@@ -1,0 +1,225 @@
+{
+ "id": "f026-sequoias-need-fire",
+ "series": "STILL HERE",
+ "title": "The Trees That Need Fire",
+ "style": "kinetic",
+ "topic": "Giant sequoias depend on fire: closed cones open in fire's heat, seeds need bare soil, thick bark resists burning",
+ "mood": "wonder",
+ "voice": "am_michael",
+ "lang": "en-us",
+ "move_offset": 1,
+ "cover": {
+  "scene": "s01",
+  "lines": [
+   "The largest trees",
+   "need fire"
+  ]
+ },
+ "packaging": {
+  "first_frame_text": "The world's largest trees need fire to start new life",
+  "caption": "Giant sequoia cones can stay closed for perhaps 20 years; fire's hot air dries them and seeds fall onto bare soil, the only ground where they can germinate. Bark up to 18 inches thick resists burning. But recent high-severity fires have killed many large sequoias. NPS facts; NPS, USDA Forest Service (public domain) and CC0 photos, depth-animated. AI narration.",
+  "hashtags": [
+   "#sequoia",
+   "#trees",
+   "#fire",
+   "#nationalpark",
+   "#oddlight"
+  ],
+  "pinned_comment": "Sources: National Park Service, Sequoia & Kings Canyon NP, 'Giant Sequoias' and 'Giant Sequoias and Fire'. Images: NPS and USDA Forest Service (public domain), 5snake5 (CC0) via Wikimedia Commons. AI narration."
+ },
+ "shots": [
+  {
+   "text": "The world's largest trees need fire to start new life.",
+   "claims": [
+    "c_largest",
+    "c_soil"
+   ],
+   "image": {
+    "commons": "20150730-FS-UNK-0030 (21600128145).jpg",
+    "license": "Public domain",
+    "credit": "USDA Forest Service",
+    "page": "https://commons.wikimedia.org/wiki/File:20150730-FS-UNK-0030_(21600128145).jpg"
+   }
+  },
+  {
+   "text": "Giant sequoias keep their seeds in closed cones, for perhaps twenty years.",
+   "claims": [
+    "c_cones"
+   ],
+   "pop": {
+    "text": "20 YEARS",
+    "sub": "CONES STAY CLOSED",
+    "says": "for perhaps twenty years."
+   },
+   "image": {
+    "commons": "SQF A1 -1351 (52335263025).jpg",
+    "license": "Public domain",
+    "credit": "USDA Forest Service, Region 5",
+    "page": "https://commons.wikimedia.org/wiki/File:SQF_A1_-1351_(52335263025).jpg"
+   }
+  },
+  {
+   "text": "When fire burns through, hot air dries the cones. They open, and within one to two weeks, seeds rain down.",
+   "claims": [
+    "c_cones"
+   ],
+   "image": {
+    "commons": "PostFire Monitoring Sequoias Burnt Cones-Sequoia-JEH-03 (52250291008).jpg",
+    "license": "Public domain",
+    "credit": "USDA Forest Service / Jamie Hinrichs",
+    "page": "https://commons.wikimedia.org/wiki/File:PostFire_Monitoring_Sequoias_Burnt_Cones-Sequoia-JEH-03_(52250291008).jpg"
+   }
+  },
+  {
+   "text": "Each seed is about the size of a grain of oatmeal. Ninety-one thousand of them weigh just one pound.",
+   "claims": [
+    "c_seed"
+   ],
+   "pop": {
+    "text": "91,000 SEEDS",
+    "sub": "= ONE POUND",
+    "says": "Ninety-one thousand of them weigh just one pound."
+   },
+   "image": {
+    "commons": "Sequoiadendron giganteum cone & seed.jpg",
+    "license": "CC0",
+    "credit": "5snake5",
+    "page": "https://commons.wikimedia.org/wiki/File:Sequoiadendron_giganteum_cone_&_seed.jpg"
+   }
+  },
+  {
+   "text": "They can only grow on bare mineral soil, the kind fire leaves behind.",
+   "claims": [
+    "c_soil"
+   ],
+   "image": {
+    "commons": "A prescribed fire conducted in June 2015 in the Sunset Rock area of the Giant Forest of Sequoia and Kings Canyon National Parks (746b0073-1dd8-b71b-0b28-caab369790da).jpg",
+    "license": "Public domain",
+    "credit": "NPS",
+    "page": "https://commons.wikimedia.org/wiki/File:A_prescribed_fire_conducted_in_June_2015_in_the_Sunset_Rock_area_of_the_Giant_Forest_of_Sequoia_and_Kings_Canyon_National_Parks_(746b0073-1dd8-b71b-0b28-caab369790da).jpg"
+   }
+  },
+  {
+   "text": "And their bark, up to eighteen inches thick, resists burning and insulates the tree from the heat.",
+   "claims": [
+    "c_bark"
+   ],
+   "image": {
+    "commons": "20150730-FS-UNK-0027 (20978937863).jpg",
+    "license": "Public domain",
+    "credit": "USDA Forest Service",
+    "page": "https://commons.wikimedia.org/wiki/File:20150730-FS-UNK-0027_(20978937863).jpg"
+   }
+  },
+  {
+   "text": "Tree rings show fires swept these groves every six to thirty-five years, for two thousand years.",
+   "claims": [
+    "c_history"
+   ],
+   "image": {
+    "commons": "20150730-FS-UNK-0028 (21413130659).jpg",
+    "license": "Public domain",
+    "credit": "USDA Forest Service",
+    "page": "https://commons.wikimedia.org/wiki/File:20150730-FS-UNK-0028_(21413130659).jpg"
+   }
+  },
+  {
+   "text": "Today, crews set planned fires to help young sequoias grow. But fires that burn too hot now kill even the giants.",
+   "claims": [
+    "c_today"
+   ],
+   "image": {
+    "commons": "A prescribed fire at Sequoia and Kings Canyon National Parks was conducted in June 2016 to reduce hazardous fuel loading (0b76fb48-1dd8-b71b-0b5c-889739d06f89).jpg",
+    "license": "Public domain",
+    "credit": "NPS",
+    "page": "https://commons.wikimedia.org/wiki/File:A_prescribed_fire_at_Sequoia_and_Kings_Canyon_National_Parks_was_conducted_in_June_2016_to_reduce_hazardous_fuel_loading_(0b76fb48-1dd8-b71b-0b5c-889739d06f89).jpg"
+   }
+  },
+  {
+   "text": "So remember: the world's largest trees need fire to start new life.",
+   "claims": [
+    "c_largest",
+    "c_soil"
+   ],
+   "tail": 1.2,
+   "image": {
+    "commons": "Seedlings surround a monarch SQF-2079 (52322163441).jpg",
+    "license": "Public domain",
+    "credit": "USDA Forest Service, Region 5",
+    "page": "https://commons.wikimedia.org/wiki/File:Seedlings_surround_a_monarch_SQF-2079_(52322163441).jpg"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "nps_bt",
+   "citation": "National Park Service, Sequoia & Kings Canyon NP, 'Giant Sequoias'",
+   "url": "https://www.nps.gov/seki/learn/nature/bigtrees.htm",
+   "accessed": "2026-12-06"
+  },
+  {
+   "id": "nps_sf",
+   "citation": "National Park Service, Sequoia & Kings Canyon NP, 'Giant Sequoias and Fire'",
+   "url": "https://www.nps.gov/seki/learn/nature/giant-sequoias-and-fire.htm",
+   "accessed": "2026-12-06"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c_largest",
+   "text": "Giant sequoias are the largest trees in the world (the General Sherman Tree is the largest by volume).",
+   "sources": [
+    "nps_bt"
+   ],
+   "note": "NPS page"
+  },
+  {
+   "id": "c_cones",
+   "text": "Sequoia cones retain their seeds in closed cones for perhaps 20 years; fire's hot air dries older cones, which open and within one to two weeks rain seeds onto fire-swept bare soil.",
+   "sources": [
+    "nps_bt"
+   ],
+   "note": "NPS page"
+  },
+  {
+   "id": "c_seed",
+   "text": "A sequoia seed is the size of a grain of oatmeal; 91,000 seeds weigh 1 pound.",
+   "sources": [
+    "nps_bt"
+   ],
+   "note": "NPS page"
+  },
+  {
+   "id": "c_soil",
+   "text": "Seeds must fall on mineral soil left bare by fire to germinate and survive; without it they will not grow into seedlings.",
+   "sources": [
+    "nps_bt"
+   ],
+   "note": "NPS page"
+  },
+  {
+   "id": "c_bark",
+   "text": "Sequoia bark up to 18 inches (46 cm) thick resists burning and insulates the tree against fire's heat.",
+   "sources": [
+    "nps_bt"
+   ],
+   "note": "NPS page"
+  },
+  {
+   "id": "c_history",
+   "text": "Fire scars in tree rings dating back 2,000 years show widespread fires at intervals of 6 to 35 years.",
+   "sources": [
+    "nps_bt"
+   ],
+   "note": "NPS page"
+  },
+  {
+   "id": "c_today",
+   "text": "Managers use prescribed fire to restore fire in sequoia groves, creating sunlit gaps where young trees grow; recent high-severity wildfires (2020-2021) killed large numbers of large sequoias.",
+   "sources": [
+    "nps_sf"
+   ],
+   "note": "NPS 'Giant Sequoias and Fire'"
+  }
+ ]
+}

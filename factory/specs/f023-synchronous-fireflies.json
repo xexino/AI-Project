@@ -1,0 +1,209 @@
+{
+ "id": "f023-synchronous-fireflies",
+ "series": "STILL HERE",
+ "title": "Fireflies That Flash Together",
+ "style": "kinetic",
+ "topic": "Synchronous fireflies (Photinus carolinus) in Great Smoky Mountains National Park: flash pattern, why they sync, cold light",
+ "mood": "wonder",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "move_offset": 5,
+ "cover": {
+  "scene": "s01",
+  "lines": [
+   "Fireflies that",
+   "flash in sync"
+  ]
+ },
+ "packaging": {
+  "first_frame_text": "In these mountains, one kind of firefly flashes in sync",
+  "caption": "Photinus carolinus, the synchronous firefly of Great Smoky Mountains NP, flashes five to eight times, then pauses about eight seconds; as more males join in, their rhythms align. Why is not yet fully understood. NPS facts; NPS (public domain) and CC0 photos, depth-animated. AI narration.",
+  "hashtags": [
+   "#fireflies",
+   "#smokymountains",
+   "#nature",
+   "#nationalpark",
+   "#oddlight"
+  ],
+  "pinned_comment": "Source: National Park Service, Great Smoky Mountains NP, 'Synchronous Fireflies'. Images: NPS / Warren Bielenberg (public domain), Tyler C. (CC0) via Wikimedia Commons. AI narration."
+ },
+ "shots": [
+  {
+   "text": "In the Great Smoky Mountains, one kind of firefly can flash in sync.",
+   "claims": [
+    "c_sync"
+   ],
+   "image": {
+    "commons": "Great Smoky Mountains National Park GRSM8833.jpg",
+    "license": "Public domain",
+    "credit": "National Park Service",
+    "page": "https://commons.wikimedia.org/wiki/File:Great_Smoky_Mountains_National_Park_GRSM8833.jpg"
+   }
+  },
+  {
+   "text": "Photinus carolinus is one of few species able to synchronize its flashing.",
+   "claims": [
+    "c_sync"
+   ],
+   "image": {
+    "commons": "Synchronous Fireflies, June 2013--Warren Bielenberg (28337897949).jpg",
+    "license": "Public domain",
+    "credit": "Warren Bielenberg / Great Smoky Mountains NP",
+    "page": "https://commons.wikimedia.org/wiki/File:Synchronous_Fireflies,_June_2013--Warren_Bielenberg_(28337897949).jpg"
+   }
+  },
+  {
+   "text": "Each flash helps find a mate. Males typically flash in flight, and females, often perched on the forest floor, answer from below.",
+   "claims": [
+    "c_mate"
+   ],
+   "image": {
+    "commons": "Lightningbug.jpg",
+    "license": "CC0",
+    "credit": "Tyler C.",
+    "page": "https://commons.wikimedia.org/wiki/File:Lightningbug.jpg"
+   }
+  },
+  {
+   "text": "Their pattern is five to eight flashes, then eight seconds of darkness, then it repeats.",
+   "claims": [
+    "c_pattern"
+   ],
+   "pop": {
+    "text": "8 SECONDS",
+    "sub": "OF DARKNESS",
+    "says": "eight seconds of darkness,"
+   },
+   "image": {
+    "commons": "Synchronous Fireflies event, June 2013--Warren Bielenberg (40118999771).jpg",
+    "license": "Public domain",
+    "credit": "Warren Bielenberg / Great Smoky Mountains NP",
+    "page": "https://commons.wikimedia.org/wiki/File:Synchronous_Fireflies_event,_June_2013--Warren_Bielenberg_(40118999771).jpg"
+   }
+  },
+  {
+   "text": "At first it looks random. As more males join, their rhythms line up.",
+   "claims": [
+    "c_pattern"
+   ],
+   "image": {
+    "commons": "Great Smoky Mountains National Park GRSM1783.jpg",
+    "license": "Public domain",
+    "credit": "National Park Service",
+    "page": "https://commons.wikimedia.org/wiki/File:Great_Smoky_Mountains_National_Park_GRSM1783.jpg"
+   }
+  },
+  {
+   "text": "Why? Still not fully understood. One idea: females answer only when there is enough flashing.",
+   "claims": [
+    "c_why"
+   ],
+   "image": {
+    "commons": "Synchronous Fireflies event, June 2013--Warren Bielenberg (40118999771).jpg",
+    "license": "Public domain",
+    "credit": "Warren Bielenberg / Great Smoky Mountains NP",
+    "page": "https://commons.wikimedia.org/wiki/File:Synchronous_Fireflies_event,_June_2013--Warren_Bielenberg_(40118999771).jpg"
+   }
+  },
+  {
+   "text": "Their glow is nearly all light. An old bulb loses about ninety percent of its energy as heat.",
+   "claims": [
+    "c_cold"
+   ],
+   "pop": {
+    "text": "90% HEAT",
+    "sub": "OLD LIGHT BULB",
+    "says": "about ninety percent of its energy"
+   },
+   "image": {
+    "commons": "Lightningbug.jpg",
+    "license": "CC0",
+    "credit": "Tyler C.",
+    "page": "https://commons.wikimedia.org/wiki/File:Lightningbug.jpg"
+   }
+  },
+  {
+   "text": "The season lasts about two to three weeks, peaking from the third week of May to the third week of June.",
+   "claims": [
+    "c_season"
+   ],
+   "image": {
+    "commons": "Synchronous fireflies rangers and trolley, June 2012 (28337906849).jpg",
+    "license": "Public domain",
+    "credit": "Great Smoky Mountains NP",
+    "page": "https://commons.wikimedia.org/wiki/File:Synchronous_fireflies_rangers_and_trolley,_June_2012_(28337906849).jpg"
+   }
+  },
+  {
+   "text": "So remember: in the Great Smoky Mountains, one kind of firefly can flash in sync.",
+   "claims": [
+    "c_sync"
+   ],
+   "tail": 1.2,
+   "image": {
+    "commons": "Great Smoky Mountains National Park GRSM8833.jpg",
+    "license": "Public domain",
+    "credit": "National Park Service",
+    "page": "https://commons.wikimedia.org/wiki/File:Great_Smoky_Mountains_National_Park_GRSM8833.jpg"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "nps_ff",
+   "citation": "National Park Service, Great Smoky Mountains National Park, 'Synchronous Fireflies'",
+   "url": "https://www.nps.gov/grsm/learn/nature/fireflies.htm",
+   "accessed": "2026-12-06"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c_sync",
+   "text": "Synchronous fireflies (Photinus carolinus) are one of few species with the ability to synchronize their flashing patterns; the Elkmont area of the park has a large population.",
+   "sources": [
+    "nps_ff"
+   ],
+   "note": "NPS page"
+  },
+  {
+   "id": "c_mate",
+   "text": "The flash attracts a mate; males typically flash in flight while females, often perched on the forest floor, respond from below.",
+   "sources": [
+    "nps_ff"
+   ],
+   "note": "NPS page; Lightningbug.jpg is a generic firefly, not P. carolinus"
+  },
+  {
+   "id": "c_pattern",
+   "text": "The flash pattern is five to eight flashes followed by an eight-second pause; flashing may appear random at first, but as more males join in their rhythms align.",
+   "sources": [
+    "nps_ff"
+   ],
+   "note": "NPS page"
+  },
+  {
+   "id": "c_why",
+   "text": "The synchronous behaviour is not yet fully understood; one theory is a call-and-response, and a study found females respond only when enough flashing is presented.",
+   "sources": [
+    "nps_ff"
+   ],
+   "note": "NPS page"
+  },
+  {
+   "id": "c_cold",
+   "text": "Fireflies produce a cool glow that is nearly 100% light; incandescent bulbs emit only about 10% of their energy as light and 90% as heat.",
+   "sources": [
+    "nps_ff"
+   ],
+   "note": "NPS page"
+  },
+  {
+   "id": "c_season",
+   "text": "The mating season lasts about two to three weeks a year; since 1993 peak dates have ranged from the third week of May to the third week of June.",
+   "sources": [
+    "nps_ff"
+   ],
+   "note": "NPS page"
+  }
+ ]
+}

@@ -1,0 +1,224 @@
+{
+ "id": "f024-devils-tower",
+ "series": "STILL HERE",
+ "title": "The Tower of Giant Columns",
+ "style": "kinetic",
+ "topic": "Devils Tower: the largest example of columnar jointing in the world, formed from magma about 50 million years ago",
+ "mood": "dark",
+ "voice": "bm_george",
+ "lang": "en-gb",
+ "move_offset": 4,
+ "cover": {
+  "scene": "s01",
+  "lines": [
+   "The world's largest",
+   "rock columns"
+  ]
+ },
+ "packaging": {
+  "first_frame_text": "The largest example of columnar jointing in the world",
+  "caption": "Devils Tower, Wyoming, is the largest example of columnar jointing in the world (NPS). It formed from magma about 50 million years ago, one to two miles underground; erosion began exposing it 5 to 10 million years ago. Public domain and CC0 photos, depth-animated. AI narration.",
+  "hashtags": [
+   "#devilstower",
+   "#geology",
+   "#wyoming",
+   "#nationalpark",
+   "#oddlight"
+  ],
+  "pinned_comment": "Sources: National Park Service, Devils Tower NM, 'Tower Formation' and 'Geologic Formations'. Images via Wikimedia Commons: public domain (C. Faulkingham, J. Grabill, NPS, Wyoming GIAC, 1921 portfolio) and CC0 (D. Perkins, DimiTalen). AI narration."
+ },
+ "shots": [
+  {
+   "text": "This tower is the largest example of columnar jointing in the world.",
+   "claims": [
+    "c_largest"
+   ],
+   "image": {
+    "commons": "Devils Tower.jpg",
+    "license": "Public domain",
+    "credit": "Colin Faulkingham",
+    "page": "https://commons.wikimedia.org/wiki/File:Devils_Tower.jpg"
+   }
+  },
+  {
+   "text": "Devils Tower, Wyoming. It is made of a rare igneous rock called phonolite porphyry.",
+   "claims": [
+    "c_rock"
+   ],
+   "image": {
+    "commons": "Devils Tower (GeoDIL number - 805).jpg",
+    "license": "CC0",
+    "credit": "Dexter Perkins",
+    "page": "https://commons.wikimedia.org/wiki/File:Devils_Tower_(GeoDIL_number_-_805).jpg"
+   }
+  },
+  {
+   "text": "It began as magma, molten rock that formed around fifty million years ago, one to two miles underground.",
+   "claims": [
+    "c_magma"
+   ],
+   "pop": {
+    "text": "50 MILLION",
+    "sub": "YEARS AGO",
+    "says": "around fifty million years ago,"
+   },
+   "image": {
+    "commons": "Grabill - Devils Tower or Bear Lodge.jpg",
+    "license": "Public domain",
+    "credit": "John C. H. Grabill",
+    "page": "https://commons.wikimedia.org/wiki/File:Grabill_-_Devils_Tower_or_Bear_Lodge.jpg"
+   }
+  },
+  {
+   "text": "As molten rock cools, it shrinks and cracks into columns, often with six sides. Many here have five.",
+   "claims": [
+    "c_cool"
+   ],
+   "image": {
+    "commons": "Devils Tower (GeoDIL number - 805).jpg",
+    "license": "CC0",
+    "credit": "Dexter Perkins",
+    "page": "https://commons.wikimedia.org/wiki/File:Devils_Tower_(GeoDIL_number_-_805).jpg"
+   }
+  },
+  {
+   "text": "Columns like these form elsewhere, like Devils Postpile in California. But none match the size of these.",
+   "claims": [
+    "c_size"
+   ],
+   "image": {
+    "commons": "Devils Postpile National Monument, California (9bba9777-9053-4b67-a462-a6caa9a1171d).jpg",
+    "license": "Public domain",
+    "credit": "NPS",
+    "page": "https://commons.wikimedia.org/wiki/File:Devils_Postpile_National_Monument,_California_(9bba9777-9053-4b67-a462-a6caa9a1171d).jpg"
+   }
+  },
+  {
+   "text": "They soar hundreds of feet into the air and stretch up to ten feet wide.",
+   "claims": [
+    "c_size"
+   ],
+   "pop": {
+    "text": "10 FEET",
+    "sub": "WIDE",
+    "says": "up to ten feet wide."
+   },
+   "image": {
+    "commons": "The national parks portfolio (1921) Devils Tower.jpg",
+    "license": "Public domain",
+    "credit": "The national parks portfolio (1921), via Internet Archive",
+    "page": "https://commons.wikimedia.org/wiki/File:The_national_parks_portfolio_(1921)_Devils_Tower.jpg"
+   }
+  },
+  {
+   "text": "Five to ten million years ago, erosion began stripping away the softer rock around it.",
+   "claims": [
+    "c_erosion"
+   ],
+   "image": {
+    "commons": "View of the Belle Fourche River valley from Red Beds Trail, Devils Tower National Monument, 2009.jpg",
+    "license": "CC0",
+    "credit": "DimiTalen",
+    "page": "https://commons.wikimedia.org/wiki/File:View_of_the_Belle_Fourche_River_valley_from_Red_Beds_Trail,_Devils_Tower_National_Monument,_2009.jpg"
+   }
+  },
+  {
+   "text": "Small rocks fall from it regularly. But no one has witnessed a significant column fall in recorded history.",
+   "claims": [
+    "c_fall"
+   ],
+   "image": {
+    "commons": "Devil’s Tower, Wyoming.jpg",
+    "license": "Public domain",
+    "credit": "Wyoming Geographic Information Advisory Council",
+    "page": "https://commons.wikimedia.org/wiki/File:Devil’s_Tower,_Wyoming.jpg"
+   }
+  },
+  {
+   "text": "So remember: this tower is the largest example of columnar jointing in the world.",
+   "claims": [
+    "c_largest"
+   ],
+   "tail": 1.2,
+   "image": {
+    "commons": "Devils Tower around sunrise, from Devils Tower Black Hills KOA campground, 2009.jpg",
+    "license": "CC0",
+    "credit": "DimiTalen",
+    "page": "https://commons.wikimedia.org/wiki/File:Devils_Tower_around_sunrise,_from_Devils_Tower_Black_Hills_KOA_campground,_2009.jpg"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "nps_dt",
+   "citation": "National Park Service, Devils Tower National Monument, 'Tower Formation'",
+   "url": "https://www.nps.gov/deto/learn/nature/tower-formation.htm",
+   "accessed": "2026-12-06"
+  },
+  {
+   "id": "nps_dtg",
+   "citation": "National Park Service, Devils Tower National Monument, 'Geologic Formations'",
+   "url": "https://www.nps.gov/deto/learn/nature/geologicformations.htm",
+   "accessed": "2026-12-06"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c_largest",
+   "text": "The Tower is the largest example of columnar jointing in the world.",
+   "sources": [
+    "nps_dt"
+   ],
+   "note": "NPS page"
+  },
+  {
+   "id": "c_rock",
+   "text": "The Tower is formed of a rare igneous rock, phonolite porphyry.",
+   "sources": [
+    "nps_dt"
+   ],
+   "note": "NPS page"
+  },
+  {
+   "id": "c_magma",
+   "text": "Devils Tower began as magma; when it formed around 50 million years ago it was one to two miles below the Earth's surface.",
+   "sources": [
+    "nps_dt"
+   ],
+   "note": "NPS page"
+  },
+  {
+   "id": "c_cool",
+   "text": "Cooling molten rock contracts and cracks, forming hexagonal (6-sided) shapes; there are also many 5-sided columns on the Tower.",
+   "sources": [
+    "nps_dt"
+   ],
+   "note": "NPS page"
+  },
+  {
+   "id": "c_size",
+   "text": "Columnar jointing is not unique to the Tower (e.g. Devils Postpile NM, California), but the size of its columns is unmatched: hundreds of feet high and up to 10 feet wide.",
+   "sources": [
+    "nps_dt"
+   ],
+   "note": "NPS page"
+  },
+  {
+   "id": "c_erosion",
+   "text": "Somewhere between 5 and 10 million years ago, erosive forces began to expose the Tower; the softer sedimentary rocks erode around it.",
+   "sources": [
+    "nps_dt"
+   ],
+   "note": "NPS page"
+  },
+  {
+   "id": "c_fall",
+   "text": "Small rocks fall from the Tower with regularity, but no one has witnessed a significant column fall in recorded history.",
+   "sources": [
+    "nps_dt",
+    "nps_dtg"
+   ],
+   "note": "NPS pages; image description: blocks from collapsed columns bury the base"
+  }
+ ]
+}

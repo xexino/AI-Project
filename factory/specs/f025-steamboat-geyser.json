@@ -1,0 +1,203 @@
+{
+ "id": "f025-steamboat-geyser",
+ "series": "STILL HERE",
+ "title": "The Geyser That Waits Decades",
+ "style": "kinetic",
+ "topic": "Steamboat Geyser, Yellowstone: the world's tallest active geyser, 300+ ft eruptions, intervals from 3 days to 50 years",
+ "mood": "tense",
+ "voice": "bf_emma",
+ "lang": "en-gb",
+ "move_offset": 6,
+ "cover": {
+  "scene": "s01",
+  "lines": [
+   "The world's tallest",
+   "active geyser"
+  ]
+ },
+ "packaging": {
+  "first_frame_text": "The world's tallest active geyser can wait decades between big eruptions",
+  "caption": "Steamboat Geyser in Yellowstone's Norris Geyser Basin is the world's tallest active geyser: major eruptions send water more than 300 ft (91 m) high. Intervals have ranged from three days to 50 years. NPS facts; NPS and USGS photos (public domain), depth-animated. AI narration.",
+  "hashtags": [
+   "#yellowstone",
+   "#geyser",
+   "#steamboatgeyser",
+   "#nationalpark",
+   "#oddlight"
+  ],
+  "pinned_comment": "Source: National Park Service, Yellowstone NP, 'Steamboat Geyser'. Images: NPS / Jacob W. Frank, NPS / Jeff Hungerford, USGS / I. J. Witkind (public domain) via Wikimedia Commons. AI narration."
+ },
+ "shots": [
+  {
+   "text": "The world's tallest active geyser can wait decades between major eruptions.",
+   "claims": [
+    "c_tallest",
+    "c_interval"
+   ],
+   "image": {
+    "commons": "Steamboat Geyser erupts into the air on a clear morning (44068769794).jpg",
+    "license": "Public domain",
+    "credit": "NPS / Jacob W. Frank",
+    "page": "https://commons.wikimedia.org/wiki/File:Steamboat_Geyser_erupts_into_the_air_on_a_clear_morning_(44068769794).jpg"
+   }
+  },
+  {
+   "text": "Steamboat Geyser, in Yellowstone. Its major eruptions shoot water more than three hundred feet high.",
+   "claims": [
+    "c_tallest"
+   ],
+   "pop": {
+    "text": "300+ FEET",
+    "sub": "MAJOR ERUPTIONS",
+    "says": "more than three hundred feet high."
+   },
+   "image": {
+    "commons": "Photographing a Steamboat Geyser eruption (44555575354).jpg",
+    "license": "Public domain",
+    "credit": "NPS / Jacob W. Frank",
+    "page": "https://commons.wikimedia.org/wiki/File:Photographing_a_Steamboat_Geyser_eruption_(44555575354).jpg"
+   }
+  },
+  {
+   "text": "The water phase can last from three to more than forty minutes. Then comes the steam.",
+   "claims": [
+    "c_major"
+   ],
+   "image": {
+    "commons": "Steamboat Geyser eruption and outflow channel (44738878252).jpg",
+    "license": "Public domain",
+    "credit": "NPS / Jacob W. Frank",
+    "page": "https://commons.wikimedia.org/wiki/File:Steamboat_Geyser_eruption_and_outflow_channel_(44738878252).jpg"
+   }
+  },
+  {
+   "text": "Most of the time, it only manages minor eruptions, six to forty feet high.",
+   "claims": [
+    "c_minor"
+   ],
+   "image": {
+    "commons": "Steamboat Geyser minor eruptions the day after the April 27th eruption (41834024821).jpg",
+    "license": "Public domain",
+    "credit": "NPS / Jeff Hungerford",
+    "page": "https://commons.wikimedia.org/wiki/File:Steamboat_Geyser_minor_eruptions_the_day_after_the_April_27th_eruption_(41834024821).jpg"
+   }
+  },
+  {
+   "text": "In nineteen fifty-nine, a major earthquake struck just outside the park's western boundary.",
+   "claims": [
+    "c_quake"
+   ],
+   "image": {
+    "commons": "State Highway 287 slumped into Hebgen Lake.jpg",
+    "license": "Public domain",
+    "credit": "I. J. Witkind / USGS",
+    "page": "https://commons.wikimedia.org/wiki/File:State_Highway_287_slumped_into_Hebgen_Lake.jpg"
+   }
+  },
+  {
+   "text": "Two years later, Steamboat erupted for the first time in fifty years. Scientists still debate whether the quake woke it.",
+   "claims": [
+    "c_quake"
+   ],
+   "pop": {
+    "text": "50 YEARS",
+    "sub": "BETWEEN MAJOR ERUPTIONS",
+    "says": "first time in fifty years."
+   },
+   "image": {
+    "commons": "Steamboat Geyser steam cloud on a cold winter morning (49597308113).jpg",
+    "license": "Public domain",
+    "credit": "NPS / Jacob W. Frank",
+    "page": "https://commons.wikimedia.org/wiki/File:Steamboat_Geyser_steam_cloud_on_a_cold_winter_morning_(49597308113).jpg"
+   }
+  },
+  {
+   "text": "The gaps between its major eruptions have ranged from three days to fifty years.",
+   "claims": [
+    "c_interval"
+   ],
+   "image": {
+    "commons": "Steamboat Geyser steam phase (44738866092).jpg",
+    "license": "Public domain",
+    "credit": "NPS / Jacob W. Frank",
+    "page": "https://commons.wikimedia.org/wiki/File:Steamboat_Geyser_steam_phase_(44738866092).jpg"
+   }
+  },
+  {
+   "text": "Yet in twenty nineteen and twenty twenty, it had as many as forty-eight major eruptions.",
+   "claims": [
+    "c_interval"
+   ],
+   "image": {
+    "commons": "Sunrise steam rises into the air at Steamboat Geyser (44738893002).jpg",
+    "license": "Public domain",
+    "credit": "NPS / Jacob W. Frank",
+    "page": "https://commons.wikimedia.org/wiki/File:Sunrise_steam_rises_into_the_air_at_Steamboat_Geyser_(44738893002).jpg"
+   }
+  },
+  {
+   "text": "So remember: the world's tallest active geyser can wait decades between major eruptions.",
+   "claims": [
+    "c_tallest",
+    "c_interval"
+   ],
+   "tail": 1.2,
+   "image": {
+    "commons": "Steamboat Geyser erupts into the air on a clear morning (44068769794).jpg",
+    "license": "Public domain",
+    "credit": "NPS / Jacob W. Frank",
+    "page": "https://commons.wikimedia.org/wiki/File:Steamboat_Geyser_erupts_into_the_air_on_a_clear_morning_(44068769794).jpg"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "nps_sg",
+   "citation": "National Park Service, Yellowstone National Park, 'Steamboat Geyser'",
+   "url": "https://www.nps.gov/yell/learn/nature/steamboat-geyser.htm",
+   "accessed": "2026-12-06"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c_tallest",
+   "text": "Steamboat Geyser, in the Norris Geyser Basin, is the world's tallest active geyser; its major eruptions shoot water more than 300 feet (91 m).",
+   "sources": [
+    "nps_sg"
+   ],
+   "note": "NPS page"
+  },
+  {
+   "id": "c_major",
+   "text": "The water phase of a major eruption lasts 3 to more than 40 minutes, followed by a steam phase.",
+   "sources": [
+    "nps_sg"
+   ],
+   "note": "NPS page"
+  },
+  {
+   "id": "c_minor",
+   "text": "Minor eruptions are most common and reach 6-40 ft (2-12 m).",
+   "sources": [
+    "nps_sg"
+   ],
+   "note": "NPS page"
+  },
+  {
+   "id": "c_quake",
+   "text": "The 1959 Hebgen Lake earthquake (7.5 on the Richter scale per NPS) was centred outside Yellowstone's western boundary; two years later, for the first time in 50 years, Steamboat erupted. Some scientists link the two; others say it was coincidental.",
+   "sources": [
+    "nps_sg"
+   ],
+   "note": "NPS page; narration avoids the magnitude because the USGS image caption gives M7.3"
+  },
+  {
+   "id": "c_interval",
+   "text": "Intervals range from three days to 50 years, with as many as 48 eruptions in 2019 and 2020.",
+   "sources": [
+    "nps_sg"
+   ],
+   "note": "NPS page wording mirrored: 'as many as 48 times in 2019 and 2020'"
+  }
+ ]
+}
