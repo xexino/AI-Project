@@ -1,0 +1,222 @@
+{
+ "id": "f030-saturn-rings-thin",
+ "series": "STILL HERE",
+ "title": "Saturn's Surprisingly Thin Rings",
+ "style": "kinetic",
+ "topic": "Saturn's rings extend up to 175,000 miles but the main rings are typically about 30 feet thick",
+ "mood": "wonder",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "move_offset": 3,
+ "cover": {
+  "scene": "s01",
+  "lines": [
+   "Saturn's main rings:",
+   "about thirty feet thick"
+  ]
+ },
+ "packaging": {
+  "first_frame_text": "Saturn's main rings are typically only about thirty feet thick",
+  "caption": "Saturn's ring system extends up to 175,000 miles (282,000 km) from the planet, yet the vertical height of the main rings is typically about 30 feet (10 m), per NASA. Cassini images (NASA/JPL, public domain), depth-animated. AI narration.",
+  "hashtags": [
+   "#saturn",
+   "#space",
+   "#cassini",
+   "#nasa",
+   "#oddlight"
+  ],
+  "pinned_comment": "Source: NASA Science, 'Saturn: Facts'. Images: NASA/JPL-Caltech/Space Science Institute (Cassini), public domain via images.nasa.gov. AI narration."
+ },
+ "shots": [
+  {
+   "text": "Saturn's main rings are typically only about thirty feet thick.",
+   "claims": [
+    "c_thin"
+   ],
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/PIA17199/PIA17199~orig.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JPL-Caltech/Space Science Institute",
+    "page": "https://images.nasa.gov/details/PIA17199"
+   }
+  },
+  {
+   "text": "The ring system reaches up to one hundred and seventy-five thousand miles from the planet.",
+   "claims": [
+    "c_wide"
+   ],
+   "pop": {
+    "text": "175,000 MILES",
+    "sub": "FROM THE PLANET",
+    "says": "one hundred and seventy-five thousand miles"
+   },
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/PIA11541/PIA11541~orig.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JPL/Space Science Institute",
+    "page": "https://images.nasa.gov/details/PIA11541"
+   }
+  },
+  {
+   "text": "Yet in the main rings, the height is typically about thirty feet. That's about ten meters.",
+   "claims": [
+    "c_thin"
+   ],
+   "pop": {
+    "text": "30 FEET",
+    "sub": "TYPICAL THICKNESS",
+    "says": "about thirty feet."
+   },
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/PIA18303/PIA18303~orig.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JPL-Caltech/Space Science Institute",
+    "page": "https://images.nasa.gov/details/PIA18303"
+   }
+  },
+  {
+   "text": "They are billions of chunks of ice and rock, from dust-sized grains to pieces as big as a house.",
+   "claims": [
+    "c_parts"
+   ],
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/PIA07872/PIA07872~large.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JPL/Space Science Institute",
+    "page": "https://images.nasa.gov/details/PIA07872"
+   }
+  },
+  {
+   "text": "They are thought to be pieces of comets, asteroids or shattered moons, torn apart by Saturn's gravity.",
+   "claims": [
+    "c_origin"
+   ],
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/PIA21894/PIA21894~orig.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JPL-Caltech/Space Science Institute",
+    "page": "https://images.nasa.gov/details/PIA21894"
+   }
+  },
+  {
+   "text": "And each ring orbits the planet at a different speed.",
+   "claims": [
+    "c_speed"
+   ],
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/PIA08243/PIA08243~orig.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JPL/Space Science Institute",
+    "page": "https://images.nasa.gov/details/PIA08243"
+   }
+  },
+  {
+   "text": "The Cassini Division, a gap between rings A and B, is two thousand nine hundred and twenty miles wide.",
+   "claims": [
+    "c_gap"
+   ],
+   "pop": {
+    "text": "2,920 MILES",
+    "sub": "CASSINI DIVISION",
+    "says": "two thousand nine hundred and twenty miles wide."
+   },
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/PIA12735/PIA12735~orig.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JPL/Space Science Institute",
+    "page": "https://images.nasa.gov/details/PIA12735"
+   }
+  },
+  {
+   "text": "Other planets have rings, but none as spectacular or complex as Saturn's.",
+   "claims": [
+    "c_unique"
+   ],
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/PIA06092/PIA06092~orig.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JPL/Space Science Institute",
+    "page": "https://images.nasa.gov/details/PIA06092"
+   }
+  },
+  {
+   "text": "So remember: Saturn's main rings are typically only about thirty feet thick.",
+   "claims": [
+    "c_thin"
+   ],
+   "tail": 1.2,
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/PIA17199/PIA17199~orig.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JPL-Caltech/Space Science Institute",
+    "page": "https://images.nasa.gov/details/PIA17199"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "nasa_sat",
+   "citation": "NASA Science, 'Saturn: Facts'",
+   "url": "https://science.nasa.gov/saturn/facts/",
+   "accessed": "2026-12-07"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c_thin",
+   "text": "The vertical height of the main rings is typically about 30 feet (10 meters).",
+   "sources": [
+    "nasa_sat"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_wide",
+   "text": "Saturn's ring system extends up to 175,000 miles (282,000 km) from the planet.",
+   "sources": [
+    "nasa_sat"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_parts",
+   "text": "The rings are billions of small chunks of ice and rock; particles range from dust-sized icy grains to chunks as big as a house.",
+   "sources": [
+    "nasa_sat"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_origin",
+   "text": "The rings are thought to be pieces of comets, asteroids or shattered moons that broke up, torn apart by Saturn's powerful gravity.",
+   "sources": [
+    "nasa_sat"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_speed",
+   "text": "Each ring orbits at a different speed around the planet.",
+   "sources": [
+    "nasa_sat"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_gap",
+   "text": "The Cassini Division, separating Rings A and B, is a gap 2,920 miles (4,700 km) wide.",
+   "sources": [
+    "nasa_sat"
+   ],
+   "note": "NASA page"
+  },
+  {
+   "id": "c_unique",
+   "text": "Saturn is not the only planet with rings, but none are as spectacular or as complex as Saturn's.",
+   "sources": [
+    "nasa_sat"
+   ],
+   "note": "primary page"
+  }
+ ]
+}

@@ -24,17 +24,27 @@ True things that feel impossible, documented by USGS/NASA/NOAA/NPS/USFS/Smithson
 - [x] Death Valley's 134 F record (NPS) -> f019
 - [x] Apollo 15: a hammer and a feather fall at the same speed on the Moon (NASA) -> f016
 - [x] The ISS circles Earth about 16 times a day (NASA) -> f018
-- [ ] Monarch butterflies migrate thousands of miles (USFS)
+- [x] Monarch butterflies migrate thousands of miles (USFS) -> f027
 - [x] Old Faithful's neighbour: Steamboat, the world's tallest active geyser (NPS) -> f025
-- [ ] Mount Washington's 231 mph wind gust record (NOAA)
+- [ ] Mount Washington's 231 mph wind gust record (NOAA) (thin: record is kept by Mount Washington Observatory, not a NOAA page; no longer the world record)
 - [x] Sequoia trees need fire to release their seeds (NPS) -> f026
-- [ ] Lightning strikes the US about 20 million times a year (NOAA)
-- [ ] Earth's oldest rocks: zircon crystals 4.4 billion years old (USGS)
-- [ ] Saturn's rings are thinner than a football field is long in places (NASA)
-- [ ] Hubble's Deep Field: thousands of galaxies in a tiny patch of sky (NASA)
+- [x] Lightning strikes the US about 20 million times a year (NOAA) -> f028 (NWS: about 25 million flashes)
+- [x] Earth's oldest rocks: zircon crystals 4.4 billion years old (USGS) -> f029
+- [x] Saturn's rings are thinner than a football field is long in places (NASA) -> f030
+- [ ] Hubble's Deep Field: thousands of galaxies in a tiny patch of sky (NASA) (thin: deep-field images are too dark for the render QC)
 - [ ] Yellowstone's grizzlies and the 1988 fires: how the forest regrew (NPS)
 - [ ] Kilauea's lava lake and Pele's hair (USGS)
-- [ ] The Great Salt Lake is pink in its north arm because of microbes (USGS)
+- [x] The Great Salt Lake is pink in its north arm because of microbes (USGS) -> f031
+- [ ] Hoh Rain Forest gets up to 14 feet of rain a year (NPS Olympic)
+- [ ] Arches National Park holds more than 2,000 natural stone arches (NPS)
+- [ ] Mauna Kea is taller than Everest when measured from its base on the sea floor (USGS/NOAA)
+- [ ] The Challenger Deep, the deepest known point in the ocean (NOAA)
+- [ ] Grand Canyon's rock layers span nearly two billion years (NPS)
+- [ ] Wood frogs in Denali freeze solid in winter and thaw back to life (NPS)
+- [ ] Jupiter's Great Red Spot, a storm wider than Earth (NASA)
+- [ ] Mount Rainier is the most glaciated peak in the contiguous US (NPS)
+- [ ] Sea otters use rocks as tools to crack open shellfish (USGS/USFWS)
+- [ ] Olympus Mons on Mars, the largest volcano in the solar system (NASA)
 
 ## football
 Facts only from governing bodies (The FA, IFAB, FIFA, national FAs) or peer-reviewed work; images only PD/CC0 (check the

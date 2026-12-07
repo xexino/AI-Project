@@ -1,0 +1,217 @@
+{
+ "id": "f027-monarch-migration",
+ "series": "STILL HERE",
+ "title": "The Butterflies That Know the Way",
+ "style": "kinetic",
+ "topic": "Monarch butterfly migration: up to 3,000 miles to Mexican fir forests, by a generation that has never been there",
+ "mood": "wonder",
+ "voice": "bf_emma",
+ "lang": "en-gb",
+ "move_offset": 4,
+ "cover": {
+  "scene": "s01",
+  "lines": [
+   "They fly to a place",
+   "they've never been"
+  ]
+ },
+ "packaging": {
+  "first_frame_text": "Every fall, these butterflies fly to a place they have never been",
+  "caption": "Monarchs are the only butterfly known to make a two-way migration like birds; some fly as far as 3,000 miles, and the eastern migrating generation has never been to Mexico before (USDA Forest Service). USFWS and US Space Force photos (public domain), depth-animated. AI narration.",
+  "hashtags": [
+   "#monarchbutterfly",
+   "#migration",
+   "#butterflies",
+   "#nature",
+   "#oddlight"
+  ],
+  "pinned_comment": "Source: USDA Forest Service, 'Monarch Butterfly Migration and Overwintering'. Images: USFWS (L. Nordstrom, G. Nieminen, C. Wirick) and U.S. Space Force, public domain via Wikimedia Commons. AI narration."
+ },
+ "shots": [
+  {
+   "text": "Every fall, these butterflies fly to a place they have never been.",
+   "claims": [
+    "c_never"
+   ],
+   "image": {
+    "commons": "Monarch butterflies clustering on trees in Mexico (33809229238).jpg",
+    "license": "Public domain",
+    "credit": "Lori Nordstrom / USFWS",
+    "page": "https://commons.wikimedia.org/wiki/File:Monarch_butterflies_clustering_on_trees_in_Mexico_(33809229238).jpg"
+   }
+  },
+  {
+   "text": "Monarchs are the only butterfly known to make a two-way migration, as birds do.",
+   "claims": [
+    "c_twoway"
+   ],
+   "image": {
+    "commons": "Monarch butterfly migration.jpg",
+    "license": "Public domain",
+    "credit": "Gene Nieminen, USFWS",
+    "page": "https://commons.wikimedia.org/wiki/File:Monarch_butterfly_migration.jpg"
+   }
+  },
+  {
+   "text": "They cannot survive cold northern winters, so some fly as far as three thousand miles.",
+   "claims": [
+    "c_far"
+   ],
+   "pop": {
+    "text": "3,000 MILES",
+    "sub": "TO THEIR WINTER HOME",
+    "says": "as far as three thousand miles."
+   },
+   "image": {
+    "commons": "Monarch Butterfly during migration in Utah Photo Credit USFWS-Clint Wirick (52308419426).jpg",
+    "license": "Public domain",
+    "credit": "Clint Wirick / USFWS",
+    "page": "https://commons.wikimedia.org/wiki/File:Monarch_Butterfly_during_migration_in_Utah_Photo_Credit_USFWS-Clint_Wirick_(52308419426).jpg"
+   }
+  },
+  {
+   "text": "They cover fifty to one hundred miles a day. One was recorded flying two hundred and sixty-five miles in a single day.",
+   "claims": [
+    "c_speed"
+   ],
+   "pop": {
+    "text": "265 MILES",
+    "sub": "IN ONE DAY",
+    "says": "two hundred and sixty-five miles in a single day."
+   },
+   "image": {
+    "commons": "Monarch Migration- Buckley tracks butterflies to support conservation (10060124).jpg",
+    "license": "Public domain",
+    "credit": "U.S. Space Force",
+    "page": "https://commons.wikimedia.org/wiki/File:Monarch_Migration-_Buckley_tracks_butterflies_to_support_conservation_(10060124).jpg"
+   }
+  },
+  {
+   "text": "Eastern monarchs winter in the same mountain areas of Mexico, in fir forests nearly two miles up.",
+   "claims": [
+    "c_mexico"
+   ],
+   "image": {
+    "commons": "Scenic views near the monarch butterfly's overwintering grounds in Mexico (46770707455).jpg",
+    "license": "Public domain",
+    "credit": "Lori Nordstrom / USFWS",
+    "page": "https://commons.wikimedia.org/wiki/File:Scenic_views_near_the_monarch_butterfly's_overwintering_grounds_in_Mexico_(46770707455).jpg"
+   }
+  },
+  {
+   "text": "Yet the generation making this trip has never been to Mexico before.",
+   "claims": [
+    "c_never"
+   ],
+   "image": {
+    "commons": "Monarch butterflies clustering on trees in Mexico (40720474523).jpg",
+    "license": "Public domain",
+    "credit": "Lori Nordstrom / USFWS",
+    "page": "https://commons.wikimedia.org/wiki/File:Monarch_butterflies_clustering_on_trees_in_Mexico_(40720474523).jpg"
+   }
+  },
+  {
+   "text": "How they find the way is still being studied. It seems to be a mix of cues, like the sun and Earth's magnetic pull.",
+   "claims": [
+    "c_nav"
+   ],
+   "image": {
+    "commons": "Monarch butterflies in flight in Mexico (46770710125).jpg",
+    "license": "Public domain",
+    "credit": "Lori Nordstrom / USFWS",
+    "page": "https://commons.wikimedia.org/wiki/File:Monarch_butterflies_in_flight_in_Mexico_(46770710125).jpg"
+   }
+  },
+  {
+   "text": "In spring they breed, and successive generations carry the journey back north.",
+   "claims": [
+    "c_north"
+   ],
+   "image": {
+    "commons": "Monarch butterflies clustering on trees in Mexico (46770719905).jpg",
+    "license": "Public domain",
+    "credit": "Lori Nordstrom / USFWS",
+    "page": "https://commons.wikimedia.org/wiki/File:Monarch_butterflies_clustering_on_trees_in_Mexico_(46770719905).jpg"
+   }
+  },
+  {
+   "text": "So remember: every fall, these butterflies fly to a place they have never been.",
+   "claims": [
+    "c_never"
+   ],
+   "tail": 1.2,
+   "image": {
+    "commons": "Monarch butterflies clustering on trees in Mexico (33809229238).jpg",
+    "license": "Public domain",
+    "credit": "Lori Nordstrom / USFWS",
+    "page": "https://commons.wikimedia.org/wiki/File:Monarch_butterflies_clustering_on_trees_in_Mexico_(33809229238).jpg"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "usfs_mon",
+   "citation": "USDA Forest Service, 'Monarch Butterfly Migration and Overwintering'",
+   "url": "https://www.fs.usda.gov/wildflowers/pollinators/Monarch_Butterfly/migration/index.shtml",
+   "accessed": "2026-12-07"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c_never",
+   "text": "Monarchs know the way to the overwintering sites even though this migrating generation has never before been to Mexico.",
+   "sources": [
+    "usfs_mon"
+   ],
+   "note": "USFS page; refers to the eastern population"
+  },
+  {
+   "id": "c_twoway",
+   "text": "The monarch is the only butterfly known to make a two-way migration as birds do.",
+   "sources": [
+    "usfs_mon"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_far",
+   "text": "Monarchs cannot survive the cold winters of northern climates; some fly as far as 3,000 miles to reach their winter home.",
+   "sources": [
+    "usfs_mon"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_speed",
+   "text": "Monarchs can travel 50-100 miles a day (up to two months for the journey); the farthest ranging monarch recorded traveled 265 miles in one day.",
+   "sources": [
+    "usfs_mon"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_mexico",
+   "text": "The eastern population overwinters in the same 11 to 12 mountain areas in Mexico, roosting in oyamel fir forests at 2,400-3,600 m (nearly 2 miles above sea level).",
+   "sources": [
+    "usfs_mon"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_nav",
+   "text": "Researchers are still investigating the directional aids; it appears to be a combination such as the magnetic pull of the earth and the position of the sun.",
+   "sources": [
+    "usfs_mon"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_north",
+   "text": "In spring the migratory generation becomes reproductive and lays eggs; successive generations make the journey north.",
+   "sources": [
+    "usfs_mon"
+   ],
+   "note": "primary page"
+  }
+ ]
+}

@@ -1,0 +1,220 @@
+{
+ "id": "f031-great-salt-lake-pink",
+ "series": "STILL HERE",
+ "title": "The Lake a Railroad Turned Pink",
+ "style": "kinetic",
+ "topic": "Great Salt Lake: a 1950s railroad causeway split the lake; the saltier north arm grows algae that make it look pink",
+ "mood": "wonder",
+ "voice": "bm_george",
+ "lang": "en-gb",
+ "move_offset": 7,
+ "cover": {
+  "scene": "s01",
+  "lines": [
+   "A railroad split",
+   "this lake in two"
+  ]
+ },
+ "packaging": {
+  "first_frame_text": "A railroad split this lake in two, and one side turned pink",
+  "caption": "In 1957-1959 a solid rock causeway replaced a railroad trestle across Utah's Great Salt Lake. Rivers feed mostly the south arm, so the north arm stays far saltier, and the algae that grew there made it look pink next to the blue south, until a 1984 breach reduced the contrast (USGS). NASA astronaut and satellite photos (public domain), depth-animated. AI narration.",
+  "hashtags": [
+   "#greatsaltlake",
+   "#utah",
+   "#earthfromspace",
+   "#science",
+   "#oddlight"
+  ],
+  "pinned_comment": "Sources: USGS EROS, 'Earthshots: Great Salt Lake Causeway'; USGS General Interest Publication, 'The Great Salt Lake'. Images: NASA/JSC astronaut photos (images.nasa.gov) and NASA GSFC MODIS, public domain. AI narration."
+ },
+ "shots": [
+  {
+   "text": "A railroad split this lake in two, and one side turned pink.",
+   "claims": [
+    "c_split",
+    "c_pink"
+   ],
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/s36-81-054/s36-81-054~large.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JSC",
+    "page": "https://images.nasa.gov/details/s36-81-054"
+   }
+  },
+  {
+   "text": "This is Utah's Great Salt Lake. In the late nineteen fifties, a solid causeway replaced the railroad's trestle bridge.",
+   "claims": [
+    "c_split"
+   ],
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/iss005e16729/iss005e16729~large.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JSC",
+    "page": "https://images.nasa.gov/details/iss005e16729"
+   }
+  },
+  {
+   "text": "It was built from fifty million cubic yards of rock, sand and gravel.",
+   "claims": [
+    "c_split"
+   ],
+   "pop": {
+    "text": "50 MILLION",
+    "sub": "CUBIC YARDS OF ROCK",
+    "says": "fifty million cubic yards"
+   },
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/s45-84-036/s45-84-036~large.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JSC",
+    "page": "https://images.nasa.gov/details/s45-84-036"
+   }
+  },
+  {
+   "text": "The old trestle let water flow freely for twelve miles. The causeway had just two small culverts.",
+   "claims": [
+    "c_flow"
+   ],
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/iss030e034228/iss030e034228~large.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JSC",
+    "page": "https://images.nasa.gov/details/iss030e034228"
+   }
+  },
+  {
+   "text": "Rivers flow mostly into the south arm, so the north arm stays much saltier.",
+   "claims": [
+    "c_salty"
+   ],
+   "image": {
+    "commons": "Great Salt Lake (MODIS 2025-06-16).jpg",
+    "license": "Public domain",
+    "credit": "MODIS Land Rapid Response Team, NASA GSFC",
+    "page": "https://commons.wikimedia.org/wiki/File:Great_Salt_Lake_(MODIS_2025-06-16).jpg"
+   }
+  },
+  {
+   "text": "The north arm's salt is kept near twenty-seven percent. Ocean water is about three and a half percent.",
+   "claims": [
+    "c_salt"
+   ],
+   "pop": {
+    "text": "27% SALT",
+    "sub": "OCEAN: ABOUT 3.5%",
+    "says": "near twenty-seven percent."
+   },
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/iss040e043230/iss040e043230~large.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JSC",
+    "page": "https://images.nasa.gov/details/iss040e043230"
+   }
+  },
+  {
+   "text": "The algae that grew in the saltier north made the water look pink next to the blue south.",
+   "claims": [
+    "c_pink"
+   ],
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/iss015e05815/iss015e05815~large.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JSC",
+    "page": "https://images.nasa.gov/details/iss015e05815"
+   }
+  },
+  {
+   "text": "Openings cut in the causeway now let some water through, but their salt levels still differ.",
+   "claims": [
+    "c_breach"
+   ],
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/iss073e0865636/iss073e0865636~large.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JSC",
+    "page": "https://images.nasa.gov/details/iss073e0865636"
+   }
+  },
+  {
+   "text": "So remember: a railroad split this lake in two, and one side turned pink.",
+   "claims": [
+    "c_split",
+    "c_pink"
+   ],
+   "tail": 1.2,
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/s36-81-054/s36-81-054~large.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JSC",
+    "page": "https://images.nasa.gov/details/s36-81-054"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "usgs_eros",
+   "citation": "USGS EROS, 'Earthshots: Great Salt Lake Causeway'",
+   "url": "https://eros.usgs.gov/earthshots/the-causeway",
+   "accessed": "2026-12-07"
+  },
+  {
+   "id": "usgs_gip",
+   "citation": "USGS General Interest Publication, 'The Great Salt Lake'",
+   "url": "https://pubs.usgs.gov/gip/70039229/report.pdf",
+   "accessed": "2026-12-07"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c_split",
+   "text": "In 1957-1959 the railroad trestle was replaced by a causeway of 50 million cubic yards of rock, sand and gravel, which split the lake into two arms.",
+   "sources": [
+    "usgs_eros",
+    "usgs_gip"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_flow",
+   "text": "The trestle allowed water to circulate freely for 12 miles; the causeway contained only two 15-foot culverts.",
+   "sources": [
+    "usgs_eros"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_salty",
+   "text": "Freshwater rivers flow primarily into the southern arm, so the northern arm has maintained higher salinity.",
+   "sources": [
+    "usgs_eros",
+    "usgs_gip"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_salt",
+   "text": "Pumps keep the north arm's salinity at saturation levels around 27%; the world's oceans average about 3.5%.",
+   "sources": [
+    "usgs_eros"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_pink",
+   "text": "The type of algae that grow in the north and more saline part of the lake make the water appear pink compared with the blue south.",
+   "sources": [
+    "usgs_gip"
+   ],
+   "note": "USGS GIP; image: ISS015-E-05815, 'Algae in Great Salt Lake'"
+  },
+  {
+   "id": "c_breach",
+   "text": "Breaches have been cut in the causeway to allow water exchange (USGS: 1984; EROS: 1988); salinity still differs (north ~27%, south 5-15%).",
+   "sources": [
+    "usgs_eros",
+    "usgs_gip"
+   ],
+   "note": "primary page"
+  }
+ ]
+}

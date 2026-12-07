@@ -1,0 +1,217 @@
+{
+ "id": "f029-oldest-crystals",
+ "series": "STILL HERE",
+ "title": "Older Than Any Rock on Earth",
+ "style": "kinetic",
+ "topic": "Earth's oldest materials: zircon crystals from Western Australia up to 4.4 billion years old, older than any known rock",
+ "mood": "dark",
+ "voice": "am_michael",
+ "lang": "en-us",
+ "move_offset": 5,
+ "cover": {
+  "scene": "s01",
+  "lines": [
+   "Older than",
+   "any rock on Earth"
+  ]
+ },
+ "packaging": {
+  "first_frame_text": "The oldest pieces of Earth found so far are tiny crystals",
+  "caption": "Earth's oldest known rocks are about 4.0 billion years old, but single zircon crystals from Western Australia have been dated to as much as 4.4 billion years; their source rocks have not been found (USGS). NASA and CC0 images, depth-animated. AI narration.",
+  "hashtags": [
+   "#geology",
+   "#earth",
+   "#zircon",
+   "#science",
+   "#oddlight"
+  ],
+  "pinned_comment": "Source: U.S. Geological Survey, 'Age of the Earth' (Geologic Time). Images: NASA (Earth Observatory, ASTER, JPL, JSC, Ames), public domain; zircon photo by Nessa Eull, CC0. AI narration."
+ },
+ "shots": [
+  {
+   "text": "The oldest pieces of Earth found so far are tiny crystals.",
+   "claims": [
+    "c_crystals"
+   ],
+   "image": {
+    "commons": "Zircon (GeoDIL number - 252).jpg",
+    "license": "CC0",
+    "credit": "Nessa Eull",
+    "page": "https://commons.wikimedia.org/wiki/File:Zircon_(GeoDIL_number_-_252).jpg"
+   }
+  },
+  {
+   "text": "Earth's oldest rocks are hard to find, because plate tectonics has recycled and destroyed them.",
+   "claims": [
+    "c_recycled"
+   ],
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/PIA06662/PIA06662~large.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JPL",
+    "page": "https://images.nasa.gov/details/PIA06662"
+   }
+  },
+  {
+   "text": "The oldest known rocks, in northwestern Canada, are about four billion years old.",
+   "claims": [
+    "c_acasta"
+   ],
+   "image": {
+    "commons": "Zircon (GeoDIL number - 252).jpg",
+    "license": "CC0",
+    "credit": "Nessa Eull",
+    "page": "https://commons.wikimedia.org/wiki/File:Zircon_(GeoDIL_number_-_252).jpg"
+   }
+  },
+  {
+   "text": "But in Western Australia, single zircon crystals were found inside younger rocks.",
+   "claims": [
+    "c_crystals"
+   ],
+   "image": {
+    "commons": "Jackhills etm 1999208 lrg.jpg",
+    "license": "Public domain",
+    "credit": "Robert Simmon, NASA Earth Observatory (Landsat data)",
+    "page": "https://commons.wikimedia.org/wiki/File:Jackhills_etm_1999208_lrg.jpg"
+   }
+  },
+  {
+   "text": "Some have been dated to four point four billion years old.",
+   "claims": [
+    "c_44"
+   ],
+   "pop": {
+    "text": "4.4 BILLION",
+    "sub": "YEARS OLD",
+    "says": "four point four billion years old."
+   },
+   "image": {
+    "commons": "Jack Hills, Australia (ASTER).jpg",
+    "license": "Public domain",
+    "credit": "NASA/METI/AIST/Japan Space Systems, U.S./Japan ASTER Science Team",
+    "page": "https://commons.wikimedia.org/wiki/File:Jack_Hills,_Australia_(ASTER).jpg"
+   }
+  },
+  {
+   "text": "The rocks they first formed in have not been found.",
+   "claims": [
+    "c_source"
+   ],
+   "image": {
+    "commons": "Jackhills etm 1999208 lrg.jpg",
+    "license": "Public domain",
+    "credit": "Robert Simmon, NASA Earth Observatory (Landsat data)",
+    "page": "https://commons.wikimedia.org/wiki/File:Jackhills_etm_1999208_lrg.jpg"
+   }
+  },
+  {
+   "text": "The oldest dated Moon rocks are between four point four and four point five billion years old.",
+   "claims": [
+    "c_moon"
+   ],
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/S71-42955/S71-42955~large.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JSC",
+    "page": "https://images.nasa.gov/details/S71-42955"
+   }
+  },
+  {
+   "text": "And meteorites show the Solar System, and Earth, are about four and a half billion years old.",
+   "claims": [
+    "c_solar"
+   ],
+   "pop": {
+    "text": "4.5 BILLION",
+    "sub": "YEARS: EARTH'S AGE",
+    "says": "about four and a half billion years old."
+   },
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/ARC-1971-A71-7431/ARC-1971-A71-7431~large.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA Ames",
+    "page": "https://images.nasa.gov/details/ARC-1971-A71-7431"
+   }
+  },
+  {
+   "text": "So remember: the oldest pieces of Earth found so far are tiny crystals.",
+   "claims": [
+    "c_crystals"
+   ],
+   "tail": 1.2,
+   "image": {
+    "commons": "Zircon (GeoDIL number - 252).jpg",
+    "license": "CC0",
+    "credit": "Nessa Eull",
+    "page": "https://commons.wikimedia.org/wiki/File:Zircon_(GeoDIL_number_-_252).jpg"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "usgs_age",
+   "citation": "U.S. Geological Survey, 'Age of the Earth' (Geologic Time)",
+   "url": "https://pubs.usgs.gov/gip/geotime/age.html",
+   "accessed": "2026-12-07"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c_crystals",
+   "text": "In Western Australia, single zircon crystals found in younger sedimentary rocks are the oldest materials found on Earth so far.",
+   "sources": [
+    "usgs_age"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_recycled",
+   "text": "Earth's oldest rocks have been recycled and destroyed by the process of plate tectonics.",
+   "sources": [
+    "usgs_age"
+   ],
+   "note": "USGS page; image: NASA SRTM relief of New Zealand on a plate boundary (illustrative)"
+  },
+  {
+   "id": "c_acasta",
+   "text": "The oldest rocks found so far are the Acasta Gneisses in northwestern Canada (4.03 Ga).",
+   "sources": [
+    "usgs_age"
+   ],
+   "note": "USGS page; image is a generic zircon close-up (no location shown)"
+  },
+  {
+   "id": "c_44",
+   "text": "Zircon grains with U-Pb ages of 4.4 Ga have been reported from sedimentary rocks in west-central Australia.",
+   "sources": [
+    "usgs_age"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_source",
+   "text": "The source rocks for these zircon crystals have not yet been found.",
+   "sources": [
+    "usgs_age"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_moon",
+   "text": "The oldest dated moon rocks have ages between 4.4 and 4.5 billion years.",
+   "sources": [
+    "usgs_age"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_solar",
+   "text": "Meteorites show the Solar System formed 4.53-4.58 billion years ago; Earth and the Solar System are 4.54 billion years old.",
+   "sources": [
+    "usgs_age"
+   ],
+   "note": "primary page"
+  }
+ ]
+}
