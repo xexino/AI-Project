@@ -1,0 +1,72 @@
+{
+ "id": "f036-grand-canyon-layers",
+ "title": "Almost Two Billion Years, Stacked",
+ "series": "STILL HERE",
+ "duration_s": 59.0,
+ "qc": "25/25",
+ "packaging": {
+  "first_frame_text": "The deepest rocks here are almost two billion years old",
+  "caption": "Grand Canyon's inner gorge holds igneous and metamorphic rocks formed almost two billion years ago; the top layer, the Kaibab Limestone, formed on an ocean floor and now sits up to 9,000 ft high. The Colorado River began carving the canyon just 5-6 million years ago (NPS). Public domain and CC0 photos, depth-animated. AI narration.",
+  "hashtags": [
+   "#grandcanyon",
+   "#geology",
+   "#arizona",
+   "#nationalpark",
+   "#oddlight"
+  ],
+  "pinned_comment": "Source: National Park Service, Grand Canyon NP, 'Geology'. Images: NPS (E. Whittaker, Grand Canyon NP), Nikater and V. Bloch (public domain), D. McCulley (CC0), via Wikimedia Commons. AI narration."
+ },
+ "ai_disclosure": "AI narration voice (Kokoro). Public-domain photographs, depth-animated: not original footage.",
+ "film": null,
+ "image_credits": [
+  "Don McCulley",
+  "Erin Whittaker, NPS",
+  "Grand Canyon National Park (NPS)",
+  "Nikater",
+  "Vincent Bloch"
+ ],
+ "sources": [
+  {
+   "citation": "National Park Service, Grand Canyon National Park, 'Geology'",
+   "url": "https://www.nps.gov/grca/learn/nature/grca-geology.htm"
+  }
+ ],
+ "claims": [
+  {
+   "text": "The story begins almost two billion years ago with the formation of the igneous and metamorphic rocks of the inner gorge.",
+   "sources": [
+    "nps_grca"
+   ]
+  },
+  {
+   "text": "Layer upon layer of sedimentary rock was laid on these basement rocks; the oldest layers are at the bottom and the youngest on top.",
+   "sources": [
+    "nps_grca"
+   ]
+  },
+  {
+   "text": "The Kaibab Limestone, the uppermost layer, formed at the bottom of the ocean and is now found at elevations up to 9,000 feet.",
+   "sources": [
+    "nps_grca"
+   ]
+  },
+  {
+   "text": "Between 70 and 30 million years ago plate tectonics uplifted the whole region, forming the Colorado Plateau.",
+   "sources": [
+    "nps_grca"
+   ]
+  },
+  {
+   "text": "Beginning just 5-6 million years ago, the Colorado River began to carve its way downward.",
+   "sources": [
+    "nps_grca"
+   ]
+  },
+  {
+   "text": "On its 277 mile (446 km) journey through Grand Canyon, the Colorado River descends about 2,000 feet (610 m).",
+   "sources": [
+    "nps_grca"
+   ]
+  }
+ ]
+}
