@@ -1,0 +1,226 @@
+{
+ "id": "f033-peles-hair",
+ "series": "STILL HERE",
+ "title": "Hair Made of Lava",
+ "style": "kinetic",
+ "topic": "Pele's hair: strands of volcanic glass stretched from fluid lava at Kilauea, carried by wind",
+ "mood": "wonder",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "move_offset": 2,
+ "cover": {
+  "scene": "s01",
+  "lines": [
+   "Golden hair",
+   "made of lava"
+  ]
+ },
+ "packaging": {
+  "first_frame_text": "Hawaii's volcanoes can make golden hair out of lava",
+  "caption": "Pele's hair is strands of volcanic glass, formed when blobs of fluid lava are torn apart and the lava between them is stretched thin; strands can be more than 3 ft long and under 1 mm thick (USGS Hawaiian Volcano Observatory). Don't touch: it breaks into glass splinters. USGS/NPS photos (public domain), depth-animated. AI narration.",
+  "hashtags": [
+   "#volcano",
+   "#hawaii",
+   "#kilauea",
+   "#geology",
+   "#oddlight"
+  ],
+  "pinned_comment": "Sources: USGS Hawaiian Volcano Observatory, Volcano Watch: 'Pele's hairs: a beautiful hazard on the Island of Hawaii' and 'Recent lava fountains highlight Pele's Hair hazards'. Images: USGS and NPS, public domain via Wikimedia Commons. AI narration."
+ },
+ "shots": [
+  {
+   "text": "Hawaii's volcanoes can make golden hair out of lava.",
+   "claims": [
+    "c_what"
+   ],
+   "image": {
+    "commons": "Pele's hair near Halemaumau, 2012.jpg",
+    "license": "Public domain",
+    "credit": "Matthew Patrick / USGS",
+    "page": "https://commons.wikimedia.org/wiki/File:Pele's_hair_near_Halemaumau,_2012.jpg"
+   }
+  },
+  {
+   "text": "It's called Pele's hair, and every strand is volcanic glass.",
+   "claims": [
+    "c_what"
+   ],
+   "image": {
+    "commons": "Pele's Hair.jpg",
+    "license": "Public domain",
+    "credit": "National Park Service / Ed Shiinoki",
+    "page": "https://commons.wikimedia.org/wiki/File:Pele's_Hair.jpg"
+   }
+  },
+  {
+   "text": "It forms when blobs of lava are torn apart, and the lava between them stretches thin, like sticky dough.",
+   "claims": [
+    "c_form"
+   ],
+   "image": {
+    "commons": "Lava fountaining (11 September 2023) (summit of Kilauea Volcano, Hawaii) 1.jpg",
+    "license": "Public domain",
+    "credit": "USGS (via James St. John)",
+    "page": "https://commons.wikimedia.org/wiki/File:Lava_fountaining_(11_September_2023)_(summit_of_Kilauea_Volcano,_Hawaii)_1.jpg"
+   }
+  },
+  {
+   "text": "The air cools the outer skin so fast that it freezes into glass.",
+   "claims": [
+    "c_form"
+   ],
+   "image": {
+    "commons": "Pele's hair at Halemaumau, 2013 (2).jpg",
+    "license": "Public domain",
+    "credit": "USGS HVO",
+    "page": "https://commons.wikimedia.org/wiki/File:Pele's_hair_at_Halemaumau,_2013_(2).jpg"
+   }
+  },
+  {
+   "text": "Strands can be more than three feet long, yet often less than a millimeter thick.",
+   "claims": [
+    "c_size"
+   ],
+   "pop": {
+    "text": "3+ FEET",
+    "sub": "LONG, UNDER 1 MM THICK",
+    "says": "more than three feet long,"
+   },
+   "image": {
+    "commons": "Pele's hair at Halemaumau, 2013 (1).jpg",
+    "license": "Public domain",
+    "credit": "USGS HVO",
+    "page": "https://commons.wikimedia.org/wiki/File:Pele's_hair_at_Halemaumau,_2013_(1).jpg"
+   }
+  },
+  {
+   "text": "It only forms from fluid lava, on volcanoes like Hawaii's. Its droplets are called Pele's tears.",
+   "claims": [
+    "c_fluid"
+   ],
+   "image": {
+    "commons": "Episode 14 (2025-03-20) of Kilauea's December 2024 eruption, Kilauea in foreground, Mauna Loa in background.jpg",
+    "license": "Public domain",
+    "credit": "USGS / M. Patrick",
+    "page": "https://commons.wikimedia.org/wiki/File:Episode_14_(2025-03-20)_of_Kilauea's_December_2024_eruption,_Kilauea_in_foreground,_Mauna_Loa_in_background.jpg"
+   }
+  },
+  {
+   "text": "It is so light that wind can carry it far from the vent. In one recent eruption, it fell on nearby communities.",
+   "claims": [
+    "c_wind"
+   ],
+   "image": {
+    "commons": "Episode 4 of Kilauea's December 2024 eruption 2025-01-16.jpg",
+    "license": "Public domain",
+    "credit": "USGS / K. Lynn",
+    "page": "https://commons.wikimedia.org/wiki/File:Episode_4_of_Kilauea's_December_2024_eruption_2025-01-16.jpg"
+   }
+  },
+  {
+   "text": "There it tangled into tumbleweeds up to about two feet long. But leave it be: it breaks into glass splinters.",
+   "claims": [
+    "c_tumble",
+    "c_hazard"
+   ],
+   "pop": {
+    "text": "2 FT",
+    "sub": "TUMBLEWEEDS OF GLASS",
+    "says": "about two feet long."
+   },
+   "image": {
+    "commons": "Pele's Hair explained by Ranger Noah (30567356180).jpg",
+    "license": "Public domain",
+    "credit": "NPS / Janice Wei",
+    "page": "https://commons.wikimedia.org/wiki/File:Pele's_Hair_explained_by_Ranger_Noah_(30567356180).jpg"
+   }
+  },
+  {
+   "text": "So remember: Hawaii's volcanoes can make golden hair out of lava.",
+   "claims": [
+    "c_what"
+   ],
+   "tail": 1.2,
+   "image": {
+    "commons": "Pele's hair near Halemaumau, 2012.jpg",
+    "license": "Public domain",
+    "credit": "Matthew Patrick / USGS",
+    "page": "https://commons.wikimedia.org/wiki/File:Pele's_hair_near_Halemaumau,_2012.jpg"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "hvo_beauty",
+   "citation": "USGS Hawaiian Volcano Observatory, Volcano Watch: 'Pele's hairs: a beautiful hazard on the Island of Hawaii'",
+   "url": "https://www.usgs.gov/observatories/hvo/news/volcano-watch-peles-hairs-a-beautiful-hazard-island-hawaii",
+   "accessed": "2026-12-07"
+  },
+  {
+   "id": "hvo_hazard",
+   "citation": "USGS Hawaiian Volcano Observatory, Volcano Watch: 'Recent lava fountains highlight Pele's Hair hazards'",
+   "url": "https://www.usgs.gov/observatories/hvo/news/volcano-watch-recent-lava-fountains-highlight-peles-hair-hazards",
+   "accessed": "2026-12-07"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c_what",
+   "text": "Pele's hair is strands of volcanic glass created when globs of liquid lava are stretched apart during an eruption; HVO calls them golden strands.",
+   "sources": [
+    "hvo_beauty",
+    "hvo_hazard"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_form",
+   "text": "Hairs form when blobs of lava are torn apart and the fluid lava connecting them is stretched thin, like sticky dough; the outer skin is cooled quickly by the air and forms volcanic glass.",
+   "sources": [
+    "hvo_beauty"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_size",
+   "text": "Pele's hairs can be more than 1 meter (3 feet) long and are often less than 1 millimeter thick.",
+   "sources": [
+    "hvo_beauty",
+    "hvo_hazard"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_fluid",
+   "text": "Pele's hairs only form on basaltic volcanoes that produce fluid lava like in Hawaii; the droplet form is known in Hawaii as Pele's tears.",
+   "sources": [
+    "hvo_beauty"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_wind",
+   "text": "Pele's hair is very light and can be carried by wind far from eruption sites; during episode 4 of the Kilauea summit eruption it fell on nearby communities.",
+   "sources": [
+    "hvo_hazard"
+   ],
+   "note": "HVO page; image: USGS photo of episode 4, 2025-01-16"
+  },
+  {
+   "id": "c_tumble",
+   "text": "In some areas the hair tangled into tumbleweed-like structures up to 60 cm (about two feet) long.",
+   "sources": [
+    "hvo_hazard"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_hazard",
+   "text": "The fragile hairs break into tiny pieces; glass splinters in eyes or skin keep breaking; leave the hairs be.",
+   "sources": [
+    "hvo_beauty"
+   ],
+   "note": "primary page"
+  }
+ ]
+}

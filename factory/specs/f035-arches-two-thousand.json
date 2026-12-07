@@ -1,0 +1,227 @@
+{
+ "id": "f035-arches-two-thousand",
+ "series": "STILL HERE",
+ "title": "Two Thousand Stone Arches",
+ "style": "kinetic",
+ "topic": "Arches National Park: over 2,000 documented arches, how salt, water and time make them, and why they fall",
+ "mood": "wonder",
+ "voice": "bm_george",
+ "lang": "en-gb",
+ "move_offset": 5,
+ "cover": {
+  "scene": "s01",
+  "lines": [
+   "Two thousand",
+   "stone arches"
+  ]
+ },
+ "packaging": {
+  "first_frame_text": "This park holds more than two thousand natural stone arches",
+  "caption": "Arches National Park, Utah, has the densest concentration of natural stone arches in the world: over 2,000 documented, from sliver-thin cracks to spans over 300 ft. Wall Arch fell in 2008 (NPS). NPS photos (public domain) and CC0 photos, depth-animated. AI narration.",
+  "hashtags": [
+   "#archesnationalpark",
+   "#utah",
+   "#geology",
+   "#nationalpark",
+   "#oddlight"
+  ],
+  "pinned_comment": "Sources: National Park Service, Arches NP, 'Arches' and 'Geologic Formations'. Images: NPS (N. Herbert, J. W. Frank), public domain; Guallendra and Vulturesong, CC0; via Wikimedia Commons. AI narration."
+ },
+ "shots": [
+  {
+   "text": "This park holds more than two thousand natural stone arches.",
+   "claims": [
+    "c_count"
+   ],
+   "image": {
+    "commons": "Delicate Arch (8206294616).jpg",
+    "license": "Public domain",
+    "credit": "NPS / Neal Herbert",
+    "page": "https://commons.wikimedia.org/wiki/File:Delicate_Arch_(8206294616).jpg"
+   }
+  },
+  {
+   "text": "Arches National Park, Utah, has the densest concentration of natural stone arches in the world.",
+   "claims": [
+    "c_densest"
+   ],
+   "image": {
+    "commons": "USA Arches National Park en Utah Window.jpg",
+    "license": "CC0",
+    "credit": "Guallendra",
+    "page": "https://commons.wikimedia.org/wiki/File:USA_Arches_National_Park_en_Utah_Window.jpg"
+   }
+  },
+  {
+   "text": "They range from sliver-thin cracks to spans of more than three hundred feet.",
+   "claims": [
+    "c_count"
+   ],
+   "pop": {
+    "text": "300+ FEET",
+    "sub": "LONGEST SPANS",
+    "says": "more than three hundred feet."
+   },
+   "image": {
+    "commons": "Landscape Arch (9627810403).jpg",
+    "license": "Public domain",
+    "credit": "NPS / Neal Herbert",
+    "page": "https://commons.wikimedia.org/wiki/File:Landscape_Arch_(9627810403).jpg"
+   }
+  },
+  {
+   "text": "Deep below lies a thick layer of salt. Squeezed by the rock above, it bulged upward into long domes.",
+   "claims": [
+    "c_salt"
+   ],
+   "image": {
+    "commons": "Arches National Park - HCP - November 10, 2022 - 112.jpg",
+    "license": "CC0",
+    "credit": "Vulturesong",
+    "page": "https://commons.wikimedia.org/wiki/File:Arches_National_Park_-_HCP_-_November_10,_2022_-_112.jpg"
+   }
+  },
+  {
+   "text": "Rainwater soaks into the sandstone and slowly dissolves what binds the sand, rotting the rock from the inside. Fractured rock becomes fins, and fins become arches.",
+   "claims": [
+    "c_water"
+   ],
+   "image": {
+    "commons": "Arches National Park - HCP - November 10, 2022 - 080.jpg",
+    "license": "CC0",
+    "credit": "Vulturesong",
+    "page": "https://commons.wikimedia.org/wiki/File:Arches_National_Park_-_HCP_-_November_10,_2022_-_080.jpg"
+   }
+  },
+  {
+   "text": "This was Wall Arch, until it fell in two thousand eight.",
+   "claims": [
+    "c_wall"
+   ],
+   "image": {
+    "commons": "Wall Arch, Before (8510628045).jpg",
+    "license": "Public domain",
+    "credit": "Arches National Park (NPS)",
+    "page": "https://commons.wikimedia.org/wiki/File:Wall_Arch,_Before_(8510628045).jpg"
+   }
+  },
+  {
+   "text": "The same forces that carve arches keep widening them, until they collapse.",
+   "claims": [
+    "c_collapse"
+   ],
+   "image": {
+    "commons": "Wall Arch, After (8511739762).jpg",
+    "license": "Public domain",
+    "credit": "Arches National Park (NPS)",
+    "page": "https://commons.wikimedia.org/wiki/File:Wall_Arch,_After_(8511739762).jpg"
+   }
+  },
+  {
+   "text": "Still, more than two thousand stand, a sign this land has been fairly stable for at least fifty thousand years.",
+   "claims": [
+    "c_stable"
+   ],
+   "pop": {
+    "text": "50,000 YEARS",
+    "sub": "OF STABLE GROUND",
+    "says": "at least fifty thousand years."
+   },
+   "image": {
+    "commons": "Delicate Arch Winter (8405356277).jpg",
+    "license": "Public domain",
+    "credit": "NPS / Jacob W. Frank",
+    "page": "https://commons.wikimedia.org/wiki/File:Delicate_Arch_Winter_(8405356277).jpg"
+   }
+  },
+  {
+   "text": "So remember: this park holds more than two thousand natural stone arches.",
+   "claims": [
+    "c_count"
+   ],
+   "tail": 1.2,
+   "image": {
+    "commons": "Delicate Arch (8206294616).jpg",
+    "license": "Public domain",
+    "credit": "NPS / Neal Herbert",
+    "page": "https://commons.wikimedia.org/wiki/File:Delicate_Arch_(8206294616).jpg"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "nps_arch",
+   "citation": "National Park Service, Arches National Park, 'Arches'",
+   "url": "https://www.nps.gov/arch/learn/nature/arches.htm",
+   "accessed": "2026-12-07"
+  },
+  {
+   "id": "nps_archgeo",
+   "citation": "National Park Service, Arches National Park, 'Geologic Formations'",
+   "url": "https://www.nps.gov/arch/learn/nature/geologicformations.htm",
+   "accessed": "2026-12-07"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c_count",
+   "text": "There are over 2,000 documented arches in the park, from sliver-thin cracks to spans greater than 300 feet (97 m).",
+   "sources": [
+    "nps_arch",
+    "nps_archgeo"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_densest",
+   "text": "Arches National Park has the densest concentration of natural stone arches in the world.",
+   "sources": [
+    "nps_arch",
+    "nps_archgeo"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_salt",
+   "text": "Deep beneath the surface lies a thick layer of salts; squeezed by the rock above, the salt flowed and bulged upward, creating long domes.",
+   "sources": [
+    "nps_arch",
+    "nps_archgeo"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_water",
+   "text": "Rainwater soaks into the porous Entrada sandstone and slowly dissolves the calcite bonding the sand, rotting the rock from the inside out; fractured rock layers become fins, and fins arches.",
+   "sources": [
+    "nps_arch",
+    "nps_archgeo"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_wall",
+   "text": "The fall of Wall Arch in 2008 shows the landscape continues to change.",
+   "sources": [
+    "nps_archgeo"
+   ],
+   "note": "NPS page; NPS photo caption: collapsed the night of August 4, 2008"
+  },
+  {
+   "id": "c_collapse",
+   "text": "The same forces that created the arches will continue to widen them until they collapse.",
+   "sources": [
+    "nps_archgeo"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_stable",
+   "text": "That over 2,000 arches still stand tells us the area has been rather geologically stable for at least 50,000 years.",
+   "sources": [
+    "nps_arch"
+   ],
+   "note": "primary page"
+  }
+ ]
+}

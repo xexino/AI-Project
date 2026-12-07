@@ -32,14 +32,14 @@ True things that feel impossible, documented by USGS/NASA/NOAA/NPS/USFS/Smithson
 - [x] Earth's oldest rocks: zircon crystals 4.4 billion years old (USGS) -> f029
 - [x] Saturn's rings are thinner than a football field is long in places (NASA) -> f030
 - [ ] Hubble's Deep Field: thousands of galaxies in a tiny patch of sky (NASA) (thin: deep-field images are too dark for the render QC)
-- [ ] Yellowstone's grizzlies and the 1988 fires: how the forest regrew (NPS)
-- [ ] Kilauea's lava lake and Pele's hair (USGS)
+- [x] Yellowstone's grizzlies and the 1988 fires: how the forest regrew (NPS) -> f032 (fires and regrowth; grizzlies not covered)
+- [x] Kilauea's lava lake and Pele's hair (USGS) -> f033
 - [x] The Great Salt Lake is pink in its north arm because of microbes (USGS) -> f031
-- [ ] Hoh Rain Forest gets up to 14 feet of rain a year (NPS Olympic)
-- [ ] Arches National Park holds more than 2,000 natural stone arches (NPS)
+- [x] Hoh Rain Forest gets up to 14 feet of rain a year (NPS Olympic) -> f034 (NPS: 140 inches average)
+- [x] Arches National Park holds more than 2,000 natural stone arches (NPS) -> f035
 - [ ] Mauna Kea is taller than Everest when measured from its base on the sea floor (USGS/NOAA)
 - [ ] The Challenger Deep, the deepest known point in the ocean (NOAA)
-- [ ] Grand Canyon's rock layers span nearly two billion years (NPS)
+- [x] Grand Canyon's rock layers span nearly two billion years (NPS) -> f036
 - [ ] Wood frogs in Denali freeze solid in winter and thaw back to life (NPS)
 - [ ] Jupiter's Great Red Spot, a storm wider than Earth (NASA)
 - [ ] Mount Rainier is the most glaciated peak in the contiguous US (NPS)

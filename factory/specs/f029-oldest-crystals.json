@@ -77,14 +77,15 @@
    }
   },
   {
-   "text": "Some have been dated to four point four billion years old.",
+   "text": "Some are nearly four hundred million years older than those Canadian rocks.",
    "claims": [
-    "c_44"
+    "c_44",
+    "c_acasta"
    ],
    "pop": {
     "text": "4.4 BILLION",
     "sub": "YEARS OLD",
-    "says": "four point four billion years old."
+    "says": "nearly four hundred million years older"
    },
    "image": {
     "commons": "Jack Hills, Australia (ASTER).jpg",
@@ -106,7 +107,7 @@
    }
   },
   {
-   "text": "The oldest dated Moon rocks are between four point four and four point five billion years old.",
+   "text": "The oldest dated Moon rocks are about as old as these crystals, or a little older.",
    "claims": [
     "c_moon"
    ],
@@ -118,15 +119,10 @@
    }
   },
   {
-   "text": "And meteorites show the Solar System, and Earth, are about four and a half billion years old.",
+   "text": "And meteorites show that the Solar System, and Earth, are older still.",
    "claims": [
     "c_solar"
    ],
-   "pop": {
-    "text": "4.5 BILLION",
-    "sub": "YEARS: EARTH'S AGE",
-    "says": "about four and a half billion years old."
-   },
    "image": {
     "url": "https://images-assets.nasa.gov/image/ARC-1971-A71-7431/ARC-1971-A71-7431~large.jpg",
     "license": "Public domain (NASA)",

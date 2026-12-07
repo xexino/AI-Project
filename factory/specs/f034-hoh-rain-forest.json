@@ -1,0 +1,192 @@
+{
+ "id": "f034-hoh-rain-forest",
+ "series": "STILL HERE",
+ "title": "Eleven Feet of Rain a Year",
+ "style": "kinetic",
+ "topic": "The Hoh Rain Forest, Olympic National Park: about 140 inches of precipitation a year and a temperate rainforest draped in moss",
+ "mood": "wonder",
+ "voice": "bf_emma",
+ "lang": "en-gb",
+ "move_offset": 1,
+ "cover": {
+  "scene": "s01",
+  "lines": [
+   "Eleven feet",
+   "of rain a year"
+  ]
+ },
+ "packaging": {
+  "first_frame_text": "More than eleven feet of rain falls here in an average year",
+  "caption": "The Hoh Rain Forest in Olympic National Park averages 140 inches (3.55 m) of precipitation a year (NPS), more than eleven feet. It is one of the finest remaining temperate rainforests in the US. NPS photos (public domain) and CC0 photos, depth-animated. AI narration.",
+  "hashtags": [
+   "#hohrainforest",
+   "#olympicnationalpark",
+   "#rainforest",
+   "#nature",
+   "#oddlight"
+  ],
+  "pinned_comment": "Source: National Park Service, Olympic NP, 'Visiting the Hoh Rain Forest'. Images: Olympic National Park (NPS, C. Bubar), public domain; Jeff Hollett (jhvanwa), CC0; via Wikimedia Commons. AI narration."
+ },
+ "shots": [
+  {
+   "text": "More than eleven feet of rain falls in this forest in an average year.",
+   "claims": [
+    "c_rain"
+   ],
+   "image": {
+    "commons": "Hoh Rain Forest at Olympic NP in WA.jpg",
+    "license": "CC0",
+    "credit": "jhvanwa (Jeff Hollett)",
+    "page": "https://commons.wikimedia.org/wiki/File:Hoh_Rain_Forest_at_Olympic_NP_in_WA.jpg"
+   }
+  },
+  {
+   "text": "This is the Hoh, in Washington's Olympic National Park, one of the finest remaining temperate rainforests in the United States.",
+   "claims": [
+    "c_finest"
+   ],
+   "image": {
+    "commons": "Hoh rainforest colanade 0090 (22453931843).jpg",
+    "license": "Public domain",
+    "credit": "Olympic National Park (NPS)",
+    "page": "https://commons.wikimedia.org/wiki/File:Hoh_rainforest_colanade_0090_(22453931843).jpg"
+   }
+  },
+  {
+   "text": "Rain falls often all winter, adding up to a yearly average of one hundred and forty inches.",
+   "claims": [
+    "c_rain"
+   ],
+   "pop": {
+    "text": "140 INCHES",
+    "sub": "A YEAR, ON AVERAGE",
+    "says": "one hundred and forty inches."
+   },
+   "image": {
+    "commons": "Hoh Rain Forest at Olympic NP in WA - 52816112863.jpg",
+    "license": "CC0",
+    "credit": "jhvanwa (Jeff Hollett)",
+    "page": "https://commons.wikimedia.org/wiki/File:Hoh_Rain_Forest_at_Olympic_NP_in_WA_-_52816112863.jpg"
+   }
+  },
+  {
+   "text": "Mosses and ferns blanket the surfaces.",
+   "claims": [
+    "c_moss"
+   ],
+   "image": {
+    "commons": "Hoh rainforest hall of mosses 0096 (22656775187).jpg",
+    "license": "Public domain",
+    "credit": "Olympic National Park (NPS)",
+    "page": "https://commons.wikimedia.org/wiki/File:Hoh_rainforest_hall_of_mosses_0096_(22656775187).jpg"
+   }
+  },
+  {
+   "text": "On the Hall of Mosses Trail, a grove of maple trees is draped in thick club moss.",
+   "claims": [
+    "c_hall"
+   ],
+   "image": {
+    "commons": "Hanging mossy branch hoh rainforest c bubar march 05-2015 (22656700368).jpg",
+    "license": "Public domain",
+    "credit": "C. Bubar / Olympic National Park (NPS)",
+    "page": "https://commons.wikimedia.org/wiki/File:Hanging_mossy_branch_hoh_rainforest_c_bubar_march_05-2015_(22656700368).jpg"
+   }
+  },
+  {
+   "text": "Forests like this once ran along the Pacific coast, from southeastern Alaska to central California.",
+   "claims": [
+    "c_range"
+   ],
+   "image": {
+    "commons": "Hoh Rain Forest at Olympic NP in WA - 52816112863.jpg",
+    "license": "CC0",
+    "credit": "jhvanwa (Jeff Hollett)",
+    "page": "https://commons.wikimedia.org/wiki/File:Hoh_Rain_Forest_at_Olympic_NP_in_WA_-_52816112863.jpg"
+   }
+  },
+  {
+   "text": "Today the Hoh is one of the park's most popular places, with a campground open all year in the old growth.",
+   "claims": [
+    "c_camp"
+   ],
+   "image": {
+    "commons": "Hoh rainforest colanade 0090 (22453931843).jpg",
+    "license": "Public domain",
+    "credit": "Olympic National Park (NPS)",
+    "page": "https://commons.wikimedia.org/wiki/File:Hoh_rainforest_colanade_0090_(22453931843).jpg"
+   }
+  },
+  {
+   "text": "So remember: more than eleven feet of rain falls in this forest in an average year.",
+   "claims": [
+    "c_rain"
+   ],
+   "tail": 1.2,
+   "image": {
+    "commons": "Hoh Rain Forest at Olympic NP in WA.jpg",
+    "license": "CC0",
+    "credit": "jhvanwa (Jeff Hollett)",
+    "page": "https://commons.wikimedia.org/wiki/File:Hoh_Rain_Forest_at_Olympic_NP_in_WA.jpg"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "nps_hoh",
+   "citation": "National Park Service, Olympic National Park, 'Visiting the Hoh Rain Forest'",
+   "url": "https://www.nps.gov/olym/planyourvisit/visiting-the-hoh.htm",
+   "accessed": "2026-12-07"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c_rain",
+   "text": "Rain falls frequently through winter in the Hoh, contributing to a yearly average of 140 inches (3.55 m) of precipitation (140 in = about 11.7 ft).",
+   "sources": [
+    "nps_hoh"
+   ],
+   "note": "NPS page; 'eleven feet' is our conversion of 140 inches"
+  },
+  {
+   "id": "c_finest",
+   "text": "The Hoh is one of the finest remaining examples of temperate rainforest in the United States.",
+   "sources": [
+    "nps_hoh"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_moss",
+   "text": "Mosses and ferns blanket the surfaces.",
+   "sources": [
+    "nps_hoh"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_hall",
+   "text": "The Hall of Mosses Trail features a grove of maple trees draped with abundant club moss.",
+   "sources": [
+    "nps_hoh"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_range",
+   "text": "The Hoh lies in the stretch of Pacific Northwest rainforest that once spanned the Pacific coast from southeastern Alaska to the central coast of California.",
+   "sources": [
+    "nps_hoh"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_camp",
+   "text": "The Hoh is one of the park's most popular destinations; its campground, open year round, sits in old growth forest along the river.",
+   "sources": [
+    "nps_hoh"
+   ],
+   "note": "primary page"
+  }
+ ]
+}

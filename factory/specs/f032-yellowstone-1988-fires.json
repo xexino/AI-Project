@@ -1,0 +1,225 @@
+{
+ "id": "f032-yellowstone-1988-fires",
+ "series": "STILL HERE",
+ "title": "The Summer Yellowstone Burned",
+ "style": "kinetic",
+ "topic": "Yellowstone's 1988 fires: more than a third of the park affected, and how the land came back",
+ "mood": "tense",
+ "voice": "am_michael",
+ "lang": "en-us",
+ "move_offset": 6,
+ "cover": {
+  "scene": "s01",
+  "lines": [
+   "The summer",
+   "Yellowstone burned"
+  ]
+ },
+ "packaging": {
+  "first_frame_text": "In 1988, fires swept through more than a third of Yellowstone",
+  "caption": "In 1988 fires affected 36% (793,880 acres) of Yellowstone. On 'Black Saturday' the fires doubled to more than 480,000 acres; only rain and snow in September stopped them. Most plants survived, and the burns left a mosaic that regrew (NPS). NPS, NASA, DoD photos (public domain), depth-animated. AI narration.",
+  "hashtags": [
+   "#yellowstone",
+   "#wildfire",
+   "#1988",
+   "#nationalpark",
+   "#oddlight"
+  ],
+  "pinned_comment": "Source: National Park Service, Yellowstone NP, '1988 Fires'. Images: NASA Earth Observatory (Landsat), NPS (J. Peaco, D. Renkin), U.S. DoD and uncredited public-domain photos via Wikimedia Commons. AI narration."
+ },
+ "shots": [
+  {
+   "text": "In nineteen eighty-eight, fires swept through more than a third of Yellowstone.",
+   "claims": [
+    "c_extent"
+   ],
+   "image": {
+    "commons": "Yellowstone - August 23, 1988.jpg",
+    "license": "Public domain",
+    "credit": "Robert Simmon, NASA Earth Observatory (Landsat)",
+    "page": "https://commons.wikimedia.org/wiki/File:Yellowstone_-_August_23,_1988.jpg"
+   }
+  },
+  {
+   "text": "That June, managers let eighteen lightning fires burn, as the fire plan allowed. Eleven burned themselves out.",
+   "claims": [
+    "c_june"
+   ],
+   "image": {
+    "commons": "Smoke billows from 1988 Yellowstone fires.jpg",
+    "license": "Public domain",
+    "credit": "Unknown author (public domain per Wikimedia Commons)",
+    "page": "https://commons.wikimedia.org/wiki/File:Smoke_billows_from_1988_Yellowstone_fires.jpg"
+   }
+  },
+  {
+   "text": "But July stayed extremely dry, and from late July every fire was fought.",
+   "claims": [
+    "c_july"
+   ],
+   "image": {
+    "commons": "Military firefighters in Yellowstone 1988.jpg",
+    "license": "Public domain",
+    "credit": "Unknown author (public domain per Wikimedia Commons)",
+    "page": "https://commons.wikimedia.org/wiki/File:Military_firefighters_in_Yellowstone_1988.jpg"
+   }
+  },
+  {
+   "text": "On Black Saturday, in August, the fires doubled to more than four hundred and eighty thousand acres.",
+   "claims": [
+    "c_black"
+   ],
+   "pop": {
+    "text": "480,000 ACRES",
+    "sub": "BLACK SATURDAY",
+    "says": "more than four hundred and eighty thousand acres."
+   },
+   "image": {
+    "commons": "Fire above Snake River.jpg",
+    "license": "Public domain",
+    "credit": "Unknown author (public domain per Wikimedia Commons)",
+    "page": "https://commons.wikimedia.org/wiki/File:Fire_above_Snake_River.jpg"
+   }
+  },
+  {
+   "text": "Firefighters agreed only rain or snow could stop them. In September, it finally did.",
+   "claims": [
+    "c_stop"
+   ],
+   "image": {
+    "commons": "A light blanket of snow covers a portion of the more than one million acres of forest burned in Yellowstone National Park. Army soldiers from Fort Lewis, Washington, and Marines fro - DPLA - c0399f4417f4dd7bc7da28a26836751b.jpeg",
+    "license": "Public domain",
+    "credit": "U.S. Department of Defense",
+    "page": "https://commons.wikimedia.org/wiki/File:A_light_blanket_of_snow_covers_a_portion_of_the_more_than_one_million_acres_of_forest_burned_in_Yellowstone_National_Park._Army_soldiers_from_Fort_Lewis,_Washington,_and_Marines_fro_-_DPLA_-_c0399f4417f4dd7bc7da28a26836751b.jpeg"
+   }
+  },
+  {
+   "text": "The fires killed many lodgepole pines, but not most other plants. Many burned only on top, leaving roots to grow back.",
+   "claims": [
+    "c_plants"
+   ],
+   "image": {
+    "commons": "Burned meadow & forest on Swan Lake Flats & Bunsen Peak (c7198df6-d02e-46ee-ac25-755c8fef45da).jpg",
+    "license": "Public domain",
+    "credit": "NPS / Jim Peaco",
+    "page": "https://commons.wikimedia.org/wiki/File:Burned_meadow_&_forest_on_Swan_Lake_Flats_&_Bunsen_Peak_(c7198df6-d02e-46ee-ac25-755c8fef45da).jpg"
+   }
+  },
+  {
+   "text": "Relatively few animals died. About three hundred large mammals were lost, most of them elk.",
+   "claims": [
+    "c_animals"
+   ],
+   "pop": {
+    "text": "ABOUT 300",
+    "sub": "LARGE MAMMALS",
+    "says": "About three hundred large mammals"
+   },
+   "image": {
+    "commons": "Bison crosses road during Yellowstone fires 1988.jpg",
+    "license": "Public domain",
+    "credit": "Unknown author (public domain per Wikimedia Commons)",
+    "page": "https://commons.wikimedia.org/wiki/File:Bison_crosses_road_during_Yellowstone_fires_1988.jpg"
+   }
+  },
+  {
+   "text": "The fires left a mosaic of burned and unburned land, and young lodgepole forests now grow in the old burns.",
+   "claims": [
+    "c_mosaic"
+   ],
+   "image": {
+    "commons": "Lodgepole pine forest regrowth after 1988 Fire - taken in 2019 (541eecfa-348a-47a9-9b07-dea9c22438c9).jpg",
+    "license": "Public domain",
+    "credit": "NPS / Diane Renkin",
+    "page": "https://commons.wikimedia.org/wiki/File:Lodgepole_pine_forest_regrowth_after_1988_Fire_-_taken_in_2019_(541eecfa-348a-47a9-9b07-dea9c22438c9).jpg"
+   }
+  },
+  {
+   "text": "So remember: in nineteen eighty-eight, fires swept through more than a third of Yellowstone.",
+   "claims": [
+    "c_extent"
+   ],
+   "tail": 1.2,
+   "image": {
+    "commons": "Yellowstone - September 15, 2008.jpg",
+    "license": "Public domain",
+    "credit": "Robert Simmon, NASA Earth Observatory (Landsat)",
+    "page": "https://commons.wikimedia.org/wiki/File:Yellowstone_-_September_15,_2008.jpg"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "nps_88",
+   "citation": "National Park Service, Yellowstone National Park, '1988 Fires'",
+   "url": "https://www.nps.gov/yell/learn/nature/1988-fires.htm",
+   "accessed": "2026-12-07"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c_extent",
+   "text": "36% (793,880 acres) of the park was affected by the 1988 fires.",
+   "sources": [
+    "nps_88"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_june",
+   "text": "In June 1988, managers allowed 18 lightning-caused fires to burn under the fire management plan; eleven burned themselves out.",
+   "sources": [
+    "nps_88"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_july",
+   "text": "Because of extremely dry conditions, after July 21 all fires were fully suppressed as staffing allowed.",
+   "sources": [
+    "nps_88"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_black",
+   "text": "August 20, 'Black Saturday': fires doubled to more than 480,000 acres.",
+   "sources": [
+    "nps_88"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_stop",
+   "text": "Fire experts generally agreed only rain or snow could stop the fires; rain and snow in September finally stopped their advance.",
+   "sources": [
+    "nps_88"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_plants",
+   "text": "The fires killed many lodgepole pines and other trees but did not kill most other plants; they burned the tops, leaving roots to regenerate.",
+   "sources": [
+    "nps_88"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_animals",
+   "text": "Relatively few animals died; about 300 large mammals perished as a direct result (246 elk, 9 bison, 4 mule deer, 2 moose).",
+   "sources": [
+    "nps_88"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_mosaic",
+   "text": "The fires created a mosaic of burns, partial burns and unburned areas.",
+   "sources": [
+    "nps_88"
+   ],
+   "note": "NPS page; regrowth shown in NPS photo 'Lodgepole pine forest regrowth after 1988 Fire - taken in 2019' and Landsat 2008 image description"
+  }
+ ]
+}

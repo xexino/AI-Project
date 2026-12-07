@@ -42,7 +42,7 @@
    }
   },
   {
-   "text": "This is Utah's Great Salt Lake. In the late nineteen fifties, a solid causeway replaced the railroad's trestle bridge.",
+   "text": "This is Utah's Great Salt Lake. Starting in nineteen fifty-seven, a solid causeway replaced the railroad's trestle bridge.",
    "claims": [
     "c_split"
    ],
@@ -95,14 +95,14 @@
    }
   },
   {
-   "text": "The north arm's salt is kept near twenty-seven percent. Ocean water is about three and a half percent.",
+   "text": "The north arm is kept near saturation, about eight times as salty as seawater.",
    "claims": [
     "c_salt"
    ],
    "pop": {
-    "text": "27% SALT",
-    "sub": "OCEAN: ABOUT 3.5%",
-    "says": "near twenty-seven percent."
+    "text": "8× SALTIER",
+    "sub": "THAN SEAWATER",
+    "says": "about eight times as salty as seawater."
    },
    "image": {
     "url": "https://images-assets.nasa.gov/image/iss040e043230/iss040e043230~large.jpg",
@@ -193,9 +193,10 @@
   },
   {
    "id": "c_salt",
-   "text": "Pumps keep the north arm's salinity at saturation levels around 27%; the world's oceans average about 3.5%.",
+   "text": "Pumps keep the north arm's salinity at saturation levels around 27% (EROS); salt percentages as great as 27 percent make the lake about 8 times as salty as sea water (GIP).",
    "sources": [
-    "usgs_eros"
+    "usgs_eros",
+    "usgs_gip"
    ],
    "note": "primary page"
   },
