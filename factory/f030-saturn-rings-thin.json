@@ -1,0 +1,75 @@
+{
+ "id": "f030-saturn-rings-thin",
+ "title": "Saturn's Surprisingly Thin Rings",
+ "series": "STILL HERE",
+ "duration_s": 48.3,
+ "qc": "25/25",
+ "packaging": {
+  "first_frame_text": "Saturn's main rings are typically only about thirty feet thick",
+  "caption": "Saturn's ring system extends up to 175,000 miles (282,000 km) from the planet, yet the vertical height of the main rings is typically about 30 feet (10 m), per NASA. Cassini images (NASA/JPL, public domain), depth-animated. AI narration.",
+  "hashtags": [
+   "#saturn",
+   "#space",
+   "#cassini",
+   "#nasa",
+   "#oddlight"
+  ],
+  "pinned_comment": "Source: NASA Science, 'Saturn: Facts'. Images: NASA/JPL-Caltech/Space Science Institute (Cassini), public domain via images.nasa.gov. AI narration."
+ },
+ "ai_disclosure": "AI narration voice (Kokoro). Public-domain photographs, depth-animated: not original footage.",
+ "film": null,
+ "image_credits": [
+  "NASA/JPL-Caltech/Space Science Institute",
+  "NASA/JPL/Space Science Institute"
+ ],
+ "sources": [
+  {
+   "citation": "NASA Science, 'Saturn: Facts'",
+   "url": "https://science.nasa.gov/saturn/facts/"
+  }
+ ],
+ "claims": [
+  {
+   "text": "The vertical height of the main rings is typically about 30 feet (10 meters).",
+   "sources": [
+    "nasa_sat"
+   ]
+  },
+  {
+   "text": "Saturn's ring system extends up to 175,000 miles (282,000 km) from the planet.",
+   "sources": [
+    "nasa_sat"
+   ]
+  },
+  {
+   "text": "The rings are billions of small chunks of ice and rock; particles range from dust-sized icy grains to chunks as big as a house.",
+   "sources": [
+    "nasa_sat"
+   ]
+  },
+  {
+   "text": "The rings are thought to be pieces of comets, asteroids or shattered moons that broke up, torn apart by Saturn's powerful gravity.",
+   "sources": [
+    "nasa_sat"
+   ]
+  },
+  {
+   "text": "Each ring orbits at a different speed around the planet.",
+   "sources": [
+    "nasa_sat"
+   ]
+  },
+  {
+   "text": "The Cassini Division, separating Rings A and B, is a gap 2,920 miles (4,700 km) wide.",
+   "sources": [
+    "nasa_sat"
+   ]
+  },
+  {
+   "text": "Saturn is not the only planet with rings, but none are as spectacular or as complex as Saturn's.",
+   "sources": [
+    "nasa_sat"
+   ]
+  }
+ ]
+}

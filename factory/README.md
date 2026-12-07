@@ -30,3 +30,6 @@ Rendered by GitHub Actions from `factory/specs` (code branches). AI narration; p
 | [f024-devils-tower.mp4](f024-devils-tower.mp4) | The Tower of Giant Columns | 63.0 s | 25/25 |
 | [f025-steamboat-geyser.mp4](f025-steamboat-geyser.mp4) | The Geyser That Waits Decades | 52.1 s | 25/25 |
 | [f026-sequoias-need-fire.mp4](f026-sequoias-need-fire.mp4) | The Trees That Need Fire | 55.0 s | 25/25 |
+| [f027-monarch-migration.mp4](f027-monarch-migration.mp4) | The Butterflies That Know the Way | 51.1 s | 25/25 |
+| [f028-lightning-heat.mp4](f028-lightning-heat.mp4) | Hotter Than the Sun's Surface | 60.3 s | 25/25 |
+| [f030-saturn-rings-thin.mp4](f030-saturn-rings-thin.mp4) | Saturn's Surprisingly Thin Rings | 48.3 s | 25/25 |

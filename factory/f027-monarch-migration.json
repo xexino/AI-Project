@@ -1,0 +1,77 @@
+{
+ "id": "f027-monarch-migration",
+ "title": "The Butterflies That Know the Way",
+ "series": "STILL HERE",
+ "duration_s": 51.1,
+ "qc": "25/25",
+ "packaging": {
+  "first_frame_text": "Every fall, these butterflies fly to a place they have never been",
+  "caption": "Monarchs are the only butterfly known to make a two-way migration like birds; some fly as far as 3,000 miles, and the eastern migrating generation has never been to Mexico before (USDA Forest Service). USFWS and US Space Force photos (public domain), depth-animated. AI narration.",
+  "hashtags": [
+   "#monarchbutterfly",
+   "#migration",
+   "#butterflies",
+   "#nature",
+   "#oddlight"
+  ],
+  "pinned_comment": "Source: USDA Forest Service, 'Monarch Butterfly Migration and Overwintering'. Images: USFWS (L. Nordstrom, G. Nieminen, C. Wirick) and U.S. Space Force, public domain via Wikimedia Commons. AI narration."
+ },
+ "ai_disclosure": "AI narration voice (Kokoro). Public-domain photographs, depth-animated: not original footage.",
+ "film": null,
+ "image_credits": [
+  "Clint Wirick / USFWS",
+  "Gene Nieminen, USFWS",
+  "Lori Nordstrom / USFWS",
+  "U.S. Space Force"
+ ],
+ "sources": [
+  {
+   "citation": "USDA Forest Service, 'Monarch Butterfly Migration and Overwintering'",
+   "url": "https://www.fs.usda.gov/wildflowers/pollinators/Monarch_Butterfly/migration/index.shtml"
+  }
+ ],
+ "claims": [
+  {
+   "text": "Monarchs know the way to the overwintering sites even though this migrating generation has never before been to Mexico.",
+   "sources": [
+    "usfs_mon"
+   ]
+  },
+  {
+   "text": "The monarch is the only butterfly known to make a two-way migration as birds do.",
+   "sources": [
+    "usfs_mon"
+   ]
+  },
+  {
+   "text": "Monarchs cannot survive the cold winters of northern climates; some fly as far as 3,000 miles to reach their winter home.",
+   "sources": [
+    "usfs_mon"
+   ]
+  },
+  {
+   "text": "Monarchs can travel 50-100 miles a day (up to two months for the journey); the farthest ranging monarch recorded traveled 265 miles in one day.",
+   "sources": [
+    "usfs_mon"
+   ]
+  },
+  {
+   "text": "The eastern population overwinters in the same 11 to 12 mountain areas in Mexico, roosting in oyamel fir forests at 2,400-3,600 m (nearly 2 miles above sea level).",
+   "sources": [
+    "usfs_mon"
+   ]
+  },
+  {
+   "text": "Researchers are still investigating the directional aids; it appears to be a combination such as the magnetic pull of the earth and the position of the sun.",
+   "sources": [
+    "usfs_mon"
+   ]
+  },
+  {
+   "text": "In spring the migratory generation becomes reproductive and lays eggs; successive generations make the journey north.",
+   "sources": [
+    "usfs_mon"
+   ]
+  }
+ ]
+}

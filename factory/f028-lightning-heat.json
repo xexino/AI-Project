@@ -1,0 +1,86 @@
+{
+ "id": "f028-lightning-heat",
+ "title": "Hotter Than the Sun's Surface",
+ "series": "STILL HERE",
+ "duration_s": 60.3,
+ "qc": "25/25",
+ "packaging": {
+  "first_frame_text": "Lightning can heat the air to about five times hotter than the Sun's surface",
+  "caption": "The US gets about 25 million lightning flashes a year. A lightning channel can heat the air to about 50,000 F, about five times hotter than the surface of the Sun (NWS, NOAA NSSL). Count seconds to thunder and divide by five for miles. NOAA/NWS photos (public domain), depth-animated. AI narration.",
+  "hashtags": [
+   "#lightning",
+   "#weather",
+   "#thunderstorm",
+   "#science",
+   "#oddlight"
+  ],
+  "pinned_comment": "Sources: NOAA National Weather Service, 'Understanding Lightning: Science'; NOAA NSSL, 'Severe Weather 101: Lightning'. Images: NOAA Photo Library, NOAA NSSL and NWS, public domain via Wikimedia Commons. AI narration."
+ },
+ "ai_disclosure": "AI narration voice (Kokoro). Public-domain photographs, depth-animated: not original footage.",
+ "film": null,
+ "image_credits": [
+  "Bob Hyatt / National Weather Service",
+  "Brad Smull / NOAA Photo Library",
+  "C. Clark / NOAA",
+  "Mike Coniglio / NOAA NSSL",
+  "NOAA Photo Library",
+  "NOAA Photo Library; OAR/ERL/NSSL"
+ ],
+ "sources": [
+  {
+   "citation": "NOAA National Weather Service, 'Understanding Lightning: Science'",
+   "url": "https://www.weather.gov/safety/lightning-science-overview"
+  },
+  {
+   "citation": "NOAA National Severe Storms Laboratory, 'Severe Weather 101: Lightning'",
+   "url": "https://www.nssl.noaa.gov/education/svrwx101/lightning/"
+  }
+ ],
+ "claims": [
+  {
+   "text": "As lightning passes through air it can heat the air to 50,000 F, about 5 times hotter than the surface of the sun.",
+   "sources": [
+    "nws_sci",
+    "nssl_lt"
+   ]
+  },
+  {
+   "text": "In the United States there are about 25 million lightning flashes every year.",
+   "sources": [
+    "nws_sci"
+   ]
+  },
+  {
+   "text": "Collisions of ice particles and air movements make the top of the thunderstorm cloud positively charged and the middle and lower part negatively charged.",
+   "sources": [
+    "nws_sci"
+   ]
+  },
+  {
+   "text": "Lightning occurs between opposite charges within the cloud (intra-cloud) or between the cloud and the ground (cloud-to-ground).",
+   "sources": [
+    "nws_sci",
+    "nssl_lt"
+   ]
+  },
+  {
+   "text": "The initial outward shock wave decreases rapidly and within ten yards or so is perceived as thunder.",
+   "sources": [
+    "nssl_lt"
+   ]
+  },
+  {
+   "text": "Thunder can be heard up to 25 miles away; dividing the seconds between flash and thunder by 5 gives the miles to the flash.",
+   "sources": [
+    "nws_sci",
+    "nssl_lt"
+   ]
+  },
+  {
+   "text": "If you hear thunder, even a distant rumble, you are already in danger of becoming a lightning victim.",
+   "sources": [
+    "nws_sci"
+   ]
+  }
+ ]
+}
