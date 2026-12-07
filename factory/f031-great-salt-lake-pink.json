@@ -1,0 +1,77 @@
+{
+ "id": "f031-great-salt-lake-pink",
+ "title": "The Lake a Railroad Turned Pink",
+ "series": "STILL HERE",
+ "duration_s": 58.2,
+ "qc": "25/25",
+ "packaging": {
+  "first_frame_text": "A railroad split this lake in two, and one side turned pink",
+  "caption": "In 1957-1959 a solid rock causeway replaced a railroad trestle across Utah's Great Salt Lake. Rivers feed mostly the south arm, so the north arm stays far saltier, and the algae that grew there made it look pink next to the blue south, until a 1984 breach reduced the contrast (USGS). NASA astronaut and satellite photos (public domain), depth-animated. AI narration.",
+  "hashtags": [
+   "#greatsaltlake",
+   "#utah",
+   "#earthfromspace",
+   "#science",
+   "#oddlight"
+  ],
+  "pinned_comment": "Sources: USGS EROS, 'Earthshots: Great Salt Lake Causeway'; USGS General Interest Publication, 'The Great Salt Lake'. Images: NASA/JSC astronaut photos (images.nasa.gov) and NASA GSFC MODIS, public domain. AI narration."
+ },
+ "ai_disclosure": "AI narration voice (Kokoro). Public-domain photographs, depth-animated: not original footage.",
+ "film": null,
+ "image_credits": [
+  "MODIS Land Rapid Response Team, NASA GSFC",
+  "NASA/JSC"
+ ],
+ "sources": [
+  {
+   "citation": "USGS EROS, 'Earthshots: Great Salt Lake Causeway'",
+   "url": "https://eros.usgs.gov/earthshots/the-causeway"
+  },
+  {
+   "citation": "USGS General Interest Publication, 'The Great Salt Lake'",
+   "url": "https://pubs.usgs.gov/gip/70039229/report.pdf"
+  }
+ ],
+ "claims": [
+  {
+   "text": "In 1957-1959 the railroad trestle was replaced by a causeway of 50 million cubic yards of rock, sand and gravel, which split the lake into two arms.",
+   "sources": [
+    "usgs_eros",
+    "usgs_gip"
+   ]
+  },
+  {
+   "text": "The trestle allowed water to circulate freely for 12 miles; the causeway contained only two 15-foot culverts.",
+   "sources": [
+    "usgs_eros"
+   ]
+  },
+  {
+   "text": "Freshwater rivers flow primarily into the southern arm, so the northern arm has maintained higher salinity.",
+   "sources": [
+    "usgs_eros",
+    "usgs_gip"
+   ]
+  },
+  {
+   "text": "Pumps keep the north arm's salinity at saturation levels around 27% (EROS); salt percentages as great as 27 percent make the lake about 8 times as salty as sea water (GIP).",
+   "sources": [
+    "usgs_eros",
+    "usgs_gip"
+   ]
+  },
+  {
+   "text": "The type of algae that grow in the north and more saline part of the lake make the water appear pink compared with the blue south.",
+   "sources": [
+    "usgs_gip"
+   ]
+  },
+  {
+   "text": "Breaches have been cut in the causeway to allow water exchange (USGS: 1984; EROS: 1988); salinity still differs (north ~27%, south 5-15%).",
+   "sources": [
+    "usgs_eros",
+    "usgs_gip"
+   ]
+  }
+ ]
+}

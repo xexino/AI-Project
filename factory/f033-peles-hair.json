@@ -1,0 +1,86 @@
+{
+ "id": "f033-peles-hair",
+ "title": "Hair Made of Lava",
+ "series": "STILL HERE",
+ "duration_s": 49.0,
+ "qc": "25/25",
+ "packaging": {
+  "first_frame_text": "Hawaii's volcanoes can make golden hair out of lava",
+  "caption": "Pele's hair is strands of volcanic glass, formed when blobs of fluid lava are torn apart and the lava between them is stretched thin; strands can be more than 3 ft long and under 1 mm thick (USGS Hawaiian Volcano Observatory). Don't touch: it breaks into glass splinters. USGS/NPS photos (public domain), depth-animated. AI narration.",
+  "hashtags": [
+   "#volcano",
+   "#hawaii",
+   "#kilauea",
+   "#geology",
+   "#oddlight"
+  ],
+  "pinned_comment": "Sources: USGS Hawaiian Volcano Observatory, Volcano Watch: 'Pele's hairs: a beautiful hazard on the Island of Hawaii' and 'Recent lava fountains highlight Pele's Hair hazards'. Images: USGS and NPS, public domain via Wikimedia Commons. AI narration."
+ },
+ "ai_disclosure": "AI narration voice (Kokoro). Public-domain photographs, depth-animated: not original footage.",
+ "film": null,
+ "image_credits": [
+  "Matthew Patrick / USGS",
+  "NPS / Janice Wei",
+  "National Park Service / Ed Shiinoki",
+  "USGS (via James St. John)",
+  "USGS / K. Lynn",
+  "USGS / M. Patrick",
+  "USGS HVO"
+ ],
+ "sources": [
+  {
+   "citation": "USGS Hawaiian Volcano Observatory, Volcano Watch: 'Pele's hairs: a beautiful hazard on the Island of Hawaii'",
+   "url": "https://www.usgs.gov/observatories/hvo/news/volcano-watch-peles-hairs-a-beautiful-hazard-island-hawaii"
+  },
+  {
+   "citation": "USGS Hawaiian Volcano Observatory, Volcano Watch: 'Recent lava fountains highlight Pele's Hair hazards'",
+   "url": "https://www.usgs.gov/observatories/hvo/news/volcano-watch-recent-lava-fountains-highlight-peles-hair-hazards"
+  }
+ ],
+ "claims": [
+  {
+   "text": "Pele's hair is strands of volcanic glass created when globs of liquid lava are stretched apart during an eruption; HVO calls them golden strands.",
+   "sources": [
+    "hvo_beauty",
+    "hvo_hazard"
+   ]
+  },
+  {
+   "text": "Hairs form when blobs of lava are torn apart and the fluid lava connecting them is stretched thin, like sticky dough; the outer skin is cooled quickly by the air and forms volcanic glass.",
+   "sources": [
+    "hvo_beauty"
+   ]
+  },
+  {
+   "text": "Pele's hairs can be more than 1 meter (3 feet) long and are often less than 1 millimeter thick.",
+   "sources": [
+    "hvo_beauty",
+    "hvo_hazard"
+   ]
+  },
+  {
+   "text": "Pele's hairs only form on basaltic volcanoes that produce fluid lava like in Hawaii; the droplet form is known in Hawaii as Pele's tears.",
+   "sources": [
+    "hvo_beauty"
+   ]
+  },
+  {
+   "text": "Pele's hair is very light and can be carried by wind far from eruption sites; during episode 4 of the Kilauea summit eruption it fell on nearby communities.",
+   "sources": [
+    "hvo_hazard"
+   ]
+  },
+  {
+   "text": "In some areas the hair tangled into tumbleweed-like structures up to 60 cm (about two feet) long.",
+   "sources": [
+    "hvo_hazard"
+   ]
+  },
+  {
+   "text": "The fragile hairs break into tiny pieces; glass splinters in eyes or skin keep breaking; leave the hairs be.",
+   "sources": [
+    "hvo_beauty"
+   ]
+  }
+ ]
+}

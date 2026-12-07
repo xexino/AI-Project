@@ -33,3 +33,8 @@ Rendered by GitHub Actions from `factory/specs` (code branches). AI narration; p
 | [f027-monarch-migration.mp4](f027-monarch-migration.mp4) | The Butterflies That Know the Way | 51.1 s | 25/25 |
 | [f028-lightning-heat.mp4](f028-lightning-heat.mp4) | Hotter Than the Sun's Surface | 60.3 s | 25/25 |
 | [f030-saturn-rings-thin.mp4](f030-saturn-rings-thin.mp4) | Saturn's Surprisingly Thin Rings | 48.3 s | 25/25 |
+| [f031-great-salt-lake-pink.mp4](f031-great-salt-lake-pink.mp4) | The Lake a Railroad Turned Pink | 58.2 s | 25/25 |
+| [f032-yellowstone-1988-fires.mp4](f032-yellowstone-1988-fires.mp4) | The Summer Yellowstone Burned | 59.5 s | 25/25 |
+| [f033-peles-hair.mp4](f033-peles-hair.mp4) | Hair Made of Lava | 49.0 s | 25/25 |
+| [f034-hoh-rain-forest.mp4](f034-hoh-rain-forest.mp4) | Eleven Feet of Rain a Year | 44.9 s | 25/25 |
+| [f035-arches-two-thousand.mp4](f035-arches-two-thousand.mp4) | Two Thousand Stone Arches | 62.7 s | 25/25 |

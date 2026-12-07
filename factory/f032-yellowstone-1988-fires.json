@@ -1,0 +1,84 @@
+{
+ "id": "f032-yellowstone-1988-fires",
+ "title": "The Summer Yellowstone Burned",
+ "series": "STILL HERE",
+ "duration_s": 59.5,
+ "qc": "25/25",
+ "packaging": {
+  "first_frame_text": "In 1988, fires swept through more than a third of Yellowstone",
+  "caption": "In 1988 fires affected 36% (793,880 acres) of Yellowstone. On 'Black Saturday' the fires doubled to more than 480,000 acres; only rain and snow in September stopped them. Most plants survived, and the burns left a mosaic that regrew (NPS). NPS, NASA, DoD photos (public domain), depth-animated. AI narration.",
+  "hashtags": [
+   "#yellowstone",
+   "#wildfire",
+   "#1988",
+   "#nationalpark",
+   "#oddlight"
+  ],
+  "pinned_comment": "Source: National Park Service, Yellowstone NP, '1988 Fires'. Images: NASA Earth Observatory (Landsat), NPS (J. Peaco, D. Renkin), U.S. DoD and uncredited public-domain photos via Wikimedia Commons. AI narration."
+ },
+ "ai_disclosure": "AI narration voice (Kokoro). Public-domain photographs, depth-animated: not original footage.",
+ "film": null,
+ "image_credits": [
+  "NPS / Diane Renkin",
+  "NPS / Jim Peaco",
+  "Robert Simmon, NASA Earth Observatory (Landsat)",
+  "U.S. Department of Defense",
+  "Unknown author (public domain per Wikimedia Commons)"
+ ],
+ "sources": [
+  {
+   "citation": "National Park Service, Yellowstone National Park, '1988 Fires'",
+   "url": "https://www.nps.gov/yell/learn/nature/1988-fires.htm"
+  }
+ ],
+ "claims": [
+  {
+   "text": "36% (793,880 acres) of the park was affected by the 1988 fires.",
+   "sources": [
+    "nps_88"
+   ]
+  },
+  {
+   "text": "In June 1988, managers allowed 18 lightning-caused fires to burn under the fire management plan; eleven burned themselves out.",
+   "sources": [
+    "nps_88"
+   ]
+  },
+  {
+   "text": "Because of extremely dry conditions, after July 21 all fires were fully suppressed as staffing allowed.",
+   "sources": [
+    "nps_88"
+   ]
+  },
+  {
+   "text": "August 20, 'Black Saturday': fires doubled to more than 480,000 acres.",
+   "sources": [
+    "nps_88"
+   ]
+  },
+  {
+   "text": "Fire experts generally agreed only rain or snow could stop the fires; rain and snow in September finally stopped their advance.",
+   "sources": [
+    "nps_88"
+   ]
+  },
+  {
+   "text": "The fires killed many lodgepole pines and other trees but did not kill most other plants; they burned the tops, leaving roots to regenerate.",
+   "sources": [
+    "nps_88"
+   ]
+  },
+  {
+   "text": "Relatively few animals died; about 300 large mammals perished as a direct result (246 elk, 9 bison, 4 mule deer, 2 moose).",
+   "sources": [
+    "nps_88"
+   ]
+  },
+  {
+   "text": "The fires created a mosaic of burns, partial burns and unburned areas.",
+   "sources": [
+    "nps_88"
+   ]
+  }
+ ]
+}

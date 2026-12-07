@@ -1,0 +1,70 @@
+{
+ "id": "f034-hoh-rain-forest",
+ "title": "Eleven Feet of Rain a Year",
+ "series": "STILL HERE",
+ "duration_s": 44.9,
+ "qc": "25/25",
+ "packaging": {
+  "first_frame_text": "More than eleven feet of rain falls here in an average year",
+  "caption": "The Hoh Rain Forest in Olympic National Park averages 140 inches (3.55 m) of precipitation a year (NPS), more than eleven feet. It is one of the finest remaining temperate rainforests in the US. NPS photos (public domain) and CC0 photos, depth-animated. AI narration.",
+  "hashtags": [
+   "#hohrainforest",
+   "#olympicnationalpark",
+   "#rainforest",
+   "#nature",
+   "#oddlight"
+  ],
+  "pinned_comment": "Source: National Park Service, Olympic NP, 'Visiting the Hoh Rain Forest'. Images: Olympic National Park (NPS, C. Bubar), public domain; Jeff Hollett (jhvanwa), CC0; via Wikimedia Commons. AI narration."
+ },
+ "ai_disclosure": "AI narration voice (Kokoro). Public-domain photographs, depth-animated: not original footage.",
+ "film": null,
+ "image_credits": [
+  "C. Bubar / Olympic National Park (NPS)",
+  "Olympic National Park (NPS)",
+  "jhvanwa (Jeff Hollett)"
+ ],
+ "sources": [
+  {
+   "citation": "National Park Service, Olympic National Park, 'Visiting the Hoh Rain Forest'",
+   "url": "https://www.nps.gov/olym/planyourvisit/visiting-the-hoh.htm"
+  }
+ ],
+ "claims": [
+  {
+   "text": "Rain falls frequently through winter in the Hoh, contributing to a yearly average of 140 inches (3.55 m) of precipitation (140 in = about 11.7 ft).",
+   "sources": [
+    "nps_hoh"
+   ]
+  },
+  {
+   "text": "The Hoh is one of the finest remaining examples of temperate rainforest in the United States.",
+   "sources": [
+    "nps_hoh"
+   ]
+  },
+  {
+   "text": "Mosses and ferns blanket the surfaces.",
+   "sources": [
+    "nps_hoh"
+   ]
+  },
+  {
+   "text": "The Hall of Mosses Trail features a grove of maple trees draped with abundant club moss.",
+   "sources": [
+    "nps_hoh"
+   ]
+  },
+  {
+   "text": "The Hoh lies in the stretch of Pacific Northwest rainforest that once spanned the Pacific coast from southeastern Alaska to the central coast of California.",
+   "sources": [
+    "nps_hoh"
+   ]
+  },
+  {
+   "text": "The Hoh is one of the park's most popular destinations; its campground, open year round, sits in old growth forest along the river.",
+   "sources": [
+    "nps_hoh"
+   ]
+  }
+ ]
+}
