@@ -1,0 +1,84 @@
+{
+ "id": "f043-glacier-bay-retreat",
+ "title": "The Glacier That Ran Away",
+ "series": "STILL HERE",
+ "duration_s": 52.8,
+ "qc": "25/25",
+ "packaging": {
+  "first_frame_text": "Since 1750, the glacier that filled this bay has retreated sixty-five miles",
+  "caption": "Around 1750 a massive glacier filled Glacier Bay; Vancouver found it 5 miles back, Muir in 1879 found it 40 miles farther, and today tidewater glaciers lie 65 miles up the bay (NPS). NPS photos and other public domain images (including an 1899 photo), depth-animated. AI narration.",
+  "hashtags": [
+   "#glacierbay",
+   "#alaska",
+   "#glaciers",
+   "#nationalpark",
+   "#oddlight"
+  ],
+  "pinned_comment": "Sources: National Park Service, Glacier Bay NP&P, 'Glacier Bay's Glacial History' and 'Glaciers'. Images: NPS, S. Kellam, A. C. Pillsbury (c. 1899), public domain via Wikimedia Commons. AI narration."
+ },
+ "ai_disclosure": "AI narration voice (Kokoro). Public-domain photographs, depth-animated: not original footage.",
+ "film": null,
+ "image_credits": [
+  "Arthur Clarence Pillsbury",
+  "NPS / Jacob W. Frank",
+  "National Park Service",
+  "Steve Kellam",
+  "U.S. National Park Service"
+ ],
+ "sources": [
+  {
+   "citation": "National Park Service, Glacier Bay National Park & Preserve, 'Glacier Bay's Glacial History'",
+   "url": "https://www.nps.gov/glba/learn/nature/glacier-bay-s-glacial-history.htm"
+  },
+  {
+   "citation": "National Park Service, Glacier Bay National Park & Preserve, 'Glaciers / Glacial Features'",
+   "url": "https://www.nps.gov/glba/learn/nature/glaciers.htm"
+  }
+ ],
+ "claims": [
+  {
+   "text": "Since the Little Ice Age maximum around 1750, the massive glacier that filled the bay has retreated 65 miles; today you must travel 65 miles up the bay to view tidewater glaciers.",
+   "sources": [
+    "nps_glba_hist"
+   ]
+  },
+  {
+   "text": "The Little Ice Age reached its maximum extent around 1750, when a massive glacier filled the bay.",
+   "sources": [
+    "nps_glba_hist",
+    "nps_glba_gl"
+   ]
+  },
+  {
+   "text": "When Captain George Vancouver sailed here 45 years later, the glacier had receded five miles.",
+   "sources": [
+    "nps_glba_hist"
+   ]
+  },
+  {
+   "text": "When John Muir traveled here in 1879, the glacier had retreated 40 more miles since Vancouver's visit.",
+   "sources": [
+    "nps_glba_hist"
+   ]
+  },
+  {
+   "text": "Waves and tides undermine ice fronts; blocks of ice up to 200 feet high may calve into the sea.",
+   "sources": [
+    "nps_glba_gl"
+   ]
+  },
+  {
+   "text": "The ice visible at the face of the park's glaciers is estimated at about 200 years old.",
+   "sources": [
+    "nps_glba_gl"
+   ]
+  },
+  {
+   "text": "Of Alaska's roughly 100,000 glaciers, 95% are thinning, stagnating or retreating.",
+   "sources": [
+    "nps_glba_hist",
+    "nps_glba_gl"
+   ]
+  }
+ ]
+}

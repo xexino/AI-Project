@@ -1,0 +1,85 @@
+{
+ "id": "f042-olympus-mons",
+ "title": "Three Times Taller Than Everest",
+ "series": "STILL HERE",
+ "duration_s": 53.8,
+ "qc": "25/25",
+ "packaging": {
+  "first_frame_text": "This volcano on Mars is about three times as tall as Everest",
+  "caption": "Olympus Mons on Mars is 27 km high and over 600 km across at the base, with a summit caldera almost 3 km deep (NASA); NASA calls it the largest known volcano in the Solar System. Everest stands 8,848 m above sea level (NOAA). NASA images (public domain), depth-animated. AI narration.",
+  "hashtags": [
+   "#mars",
+   "#olympusmons",
+   "#space",
+   "#nasa",
+   "#oddlight"
+  ],
+  "pinned_comment": "Sources: NASA Science, 'Olympus Mons'; NASA Photojournal PIA00300 caption; NOAA National Ocean Service (Everest height). Images: NASA/JPL, Arizona State University (THEMIS), NASA/JSC, public domain. AI narration."
+ },
+ "ai_disclosure": "AI narration voice (Kokoro). Public-domain photographs, depth-animated: not original footage.",
+ "film": null,
+ "image_credits": [
+  "NASA/JPL",
+  "NASA/JPL/Arizona State University",
+  "NASA/JSC"
+ ],
+ "sources": [
+  {
+   "citation": "NASA Science, 'Olympus Mons'",
+   "url": "https://science.nasa.gov/mars/olympus-mons/"
+  },
+  {
+   "citation": "NASA/JPL Photojournal, PIA00300 'Olympus Mons' caption",
+   "url": "https://images.nasa.gov/details/PIA00300"
+  },
+  {
+   "citation": "NOAA National Ocean Service, 'What is the highest point on Earth as measured from Earth's center?'",
+   "url": "https://oceanservice.noaa.gov/facts/highestpoint.html"
+  }
+ ],
+ "claims": [
+  {
+   "text": "Olympus Mons is 27 kilometers high (about three times Everest's 8,848 m above sea level; our comparison).",
+   "sources": [
+    "nasa_om",
+    "noaa_hp"
+   ]
+  },
+  {
+   "text": "Olympus Mons is the largest known volcano in the Solar System.",
+   "sources": [
+    "nasa_pia300"
+   ]
+  },
+  {
+   "text": "Mount Everest's peak is 8,848 meters (29,029 ft) above mean sea level.",
+   "sources": [
+    "noaa_hp"
+   ]
+  },
+  {
+   "text": "Olympus Mons is over 600 kilometers at the base.",
+   "sources": [
+    "nasa_om"
+   ]
+  },
+  {
+   "text": "It is surrounded by a well-defined scarp up to 6 km high.",
+   "sources": [
+    "nasa_om"
+   ]
+  },
+  {
+   "text": "The summit caldera is almost 3 km deep and 25 km across.",
+   "sources": [
+    "nasa_om"
+   ]
+  },
+  {
+   "text": "Much of the surrounding plains is covered by the ridged and grooved 'aureole'; its origin is controversial.",
+   "sources": [
+    "nasa_om"
+   ]
+  }
+ ]
+}

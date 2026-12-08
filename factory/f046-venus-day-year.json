@@ -1,0 +1,69 @@
+{
+ "id": "f046-venus-day-year",
+ "title": "A Day Longer Than a Year",
+ "series": "STILL HERE",
+ "duration_s": 45.8,
+ "qc": "25/25",
+ "packaging": {
+  "first_frame_text": "On Venus, a single day lasts longer than a whole year",
+  "caption": "A day on Venus (one rotation) is 243 Earth days, longer than its 225-day year. Venus spins backward, so the Sun rises in the west; sunrise to sunset takes 117 Earth days. Its surface is about 872 F, with pressure about 93 times Earth's (NASA). NASA Mariner 10 and Magellan images (public domain), depth-animated. AI narration.",
+  "hashtags": [
+   "#venus",
+   "#space",
+   "#planets",
+   "#nasa",
+   "#oddlight"
+  ],
+  "pinned_comment": "Source: NASA Science, 'Venus: Facts'. Images: NASA/JPL (Mariner 10, Magellan radar), NASA/JSC, public domain via images.nasa.gov. AI narration."
+ },
+ "ai_disclosure": "AI narration voice (Kokoro). Public-domain photographs, depth-animated: not original footage.",
+ "film": null,
+ "image_credits": [
+  "NASA/JPL",
+  "NASA/JSC"
+ ],
+ "sources": [
+  {
+   "citation": "NASA Science, 'Venus: Facts'",
+   "url": "https://science.nasa.gov/venus/facts/"
+  }
+ ],
+ "claims": [
+  {
+   "text": "A day on Venus is 243 Earth days long, longer than a Venus year (one trip around the Sun), which takes only 225 Earth days.",
+   "sources": [
+    "nasa_venus"
+   ]
+  },
+  {
+   "text": "The Sun would rise in the west and set in the east because Venus spins backward compared to Earth.",
+   "sources": [
+    "nasa_venus"
+   ]
+  },
+  {
+   "text": "Because of the planet's extremely slow rotation, sunrise to sunset would take 117 Earth days.",
+   "sources": [
+    "nasa_venus"
+   ]
+  },
+  {
+   "text": "Venus is the hottest planet in our solar system, with surface temperatures hot enough to melt lead, about 872 F (467 C).",
+   "sources": [
+    "nasa_venus"
+   ]
+  },
+  {
+   "text": "The atmospheric pressure at the surface is about 93 times that at sea level on Earth.",
+   "sources": [
+    "nasa_venus"
+   ]
+  },
+  {
+   "text": "Venus is a world of intense heat, crushing pressure and clouds of corrosive acid; dense, persistent clouds hide the surface.",
+   "sources": [
+    "nasa_venus"
+   ]
+  }
+ ]
+}

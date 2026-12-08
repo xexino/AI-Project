@@ -45,3 +45,6 @@ Rendered by GitHub Actions from `factory/specs` (code branches). AI narration; p
 | [f039-great-red-spot.mp4](f039-great-red-spot.mp4) | A Storm Twice as Wide as Earth | 55.5 s | 25/25 |
 | [f040-rainier-glaciers.mp4](f040-rainier-glaciers.mp4) | One Mountain, Twenty-Eight Glaciers | 50.7 s | 25/25 |
 | [f041-sea-otters-fur-tools.mp4](f041-sea-otters-fur-tools.mp4) | Up to a Million Hairs per Square Inch | 48.0 s | 25/25 |
+| [f042-olympus-mons.mp4](f042-olympus-mons.mp4) | Three Times Taller Than Everest | 53.8 s | 25/25 |
+| [f043-glacier-bay-retreat.mp4](f043-glacier-bay-retreat.mp4) | The Glacier That Ran Away | 52.8 s | 25/25 |
+| [f046-venus-day-year.mp4](f046-venus-day-year.mp4) | A Day Longer Than a Year | 45.8 s | 25/25 |
