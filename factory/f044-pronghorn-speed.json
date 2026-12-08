@@ -1,0 +1,77 @@
+{
+ "id": "f044-pronghorn-speed",
+ "title": "Built to Outrun a Ghost",
+ "series": "STILL HERE",
+ "duration_s": 53.8,
+ "qc": "25/25",
+ "packaging": {
+  "first_frame_text": "This animal can sprint fifty miles an hour, built to outrun an extinct cheetah",
+  "caption": "Pronghorn can sprint at 45-50 mph, an adaptation to outrun an extinct cheetah (NPS). They evolved in North America over 20 million years, are not true antelope, and shed their horn sheaths every year. NPS photos (public domain) and CC0 photos, depth-animated. AI narration.",
+  "hashtags": [
+   "#pronghorn",
+   "#yellowstone",
+   "#wildlife",
+   "#nationalpark",
+   "#oddlight"
+  ],
+  "pinned_comment": "Source: National Park Service, Yellowstone NP, 'Pronghorn'. Images: NPS (J. W. Frank, N. Herbert), public domain; Mr. Satterly (CC0); via Wikimedia Commons. AI narration."
+ },
+ "ai_disclosure": "AI narration voice (Kokoro). Public-domain photographs, depth-animated: not original footage.",
+ "film": null,
+ "image_credits": [
+  "Mr. Satterly",
+  "NPS",
+  "NPS / Jacob W. Frank",
+  "NPS / Neal Herbert"
+ ],
+ "sources": [
+  {
+   "citation": "National Park Service, Yellowstone National Park, 'Pronghorn'",
+   "url": "https://www.nps.gov/yell/learn/nature/pronghorn.htm"
+  }
+ ],
+ "claims": [
+  {
+   "text": "Pronghorn can run sprints at 45-50 miles per hour, an adaptation to outrun an extinct cheetah.",
+   "sources": [
+    "nps_prong"
+   ]
+  },
+  {
+   "text": "Pronghorn evolved in North America over the past 20 million years.",
+   "sources": [
+    "nps_prong"
+   ]
+  },
+  {
+   "text": "The pronghorn is not a true antelope, which is found in Africa and southeast Asia.",
+   "sources": [
+    "nps_prong"
+   ]
+  },
+  {
+   "text": "Pronghorn horns are modified, fused hair over bony cores; the sheaths are shed and grown every year.",
+   "sources": [
+    "nps_prong"
+   ]
+  },
+  {
+   "text": "Their eyes are very large, which provides a large field of vision.",
+   "sources": [
+    "nps_prong"
+   ]
+  },
+  {
+   "text": "Prior to European American settlement of the West, the pronghorn population is estimated at 35 million.",
+   "sources": [
+    "nps_prong"
+   ]
+  },
+  {
+   "text": "Numbers in Yellowstone: 500-600 in 2024.",
+   "sources": [
+    "nps_prong"
+   ]
+  }
+ ]
+}
