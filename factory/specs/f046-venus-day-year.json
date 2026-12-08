@@ -1,0 +1,209 @@
+{
+ "id": "f046-venus-day-year",
+ "series": "STILL HERE",
+ "title": "A Day Longer Than a Year",
+ "style": "kinetic",
+ "topic": "Venus: one rotation takes 243 Earth days, one orbit 225; it spins backward, and it's hot enough to melt lead",
+ "mood": "wonder",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "move_offset": 5,
+ "cover": {
+  "scene": "s01",
+  "lines": [
+   "A day longer",
+   "than a year"
+  ]
+ },
+ "packaging": {
+  "first_frame_text": "On Venus, a single day lasts longer than a whole year",
+  "caption": "A day on Venus (one rotation) is 243 Earth days, longer than its 225-day year. Venus spins backward, so the Sun rises in the west; sunrise to sunset takes 117 Earth days. Its surface is about 872 F, with pressure about 93 times Earth's (NASA). NASA Mariner 10 and Magellan images (public domain), depth-animated. AI narration.",
+  "hashtags": [
+   "#venus",
+   "#space",
+   "#planets",
+   "#nasa",
+   "#oddlight"
+  ],
+  "pinned_comment": "Source: NASA Science, 'Venus: Facts'. Images: NASA/JPL (Mariner 10, Magellan radar), NASA/JSC, public domain via images.nasa.gov. AI narration."
+ },
+ "shots": [
+  {
+   "text": "On Venus, a single day lasts longer than a whole year.",
+   "claims": [
+    "c_day"
+   ],
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/PIA23791/PIA23791~orig.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JPL",
+    "page": "https://images.nasa.gov/details/PIA23791"
+   }
+  },
+  {
+   "text": "Venus takes two hundred and forty-three Earth days to spin around once.",
+   "claims": [
+    "c_day"
+   ],
+   "pop": {
+    "text": "243 DAYS",
+    "sub": "ONE VENUS DAY",
+    "says": "two hundred and forty-three Earth days"
+   },
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/PIA00478/PIA00478~large.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JPL",
+    "page": "https://images.nasa.gov/details/PIA00478"
+   }
+  },
+  {
+   "text": "But one trip around the Sun takes only two hundred and twenty-five.",
+   "claims": [
+    "c_day"
+   ],
+   "pop": {
+    "text": "225 DAYS",
+    "sub": "ONE VENUS YEAR",
+    "says": "two hundred and twenty-five."
+   },
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/PIA00008/PIA00008~large.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JPL",
+    "page": "https://images.nasa.gov/details/PIA00008"
+   }
+  },
+  {
+   "text": "It also spins backward compared to Earth, so the Sun rises in the west and sets in the east.",
+   "claims": [
+    "c_backward"
+   ],
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/PIA00252/PIA00252~large.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JPL",
+    "page": "https://images.nasa.gov/details/PIA00252"
+   }
+  },
+  {
+   "text": "And because it turns so slowly, sunrise to sunset takes one hundred and seventeen Earth days.",
+   "claims": [
+    "c_sunrise"
+   ],
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/PIA00481/PIA00481~large.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JPL",
+    "page": "https://images.nasa.gov/details/PIA00481"
+   }
+  },
+  {
+   "text": "It's the hottest planet in the solar system, hot enough to melt lead: about eight hundred and seventy-two degrees Fahrenheit.",
+   "claims": [
+    "c_hot"
+   ],
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/S91-50687/S91-50687~large.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JSC",
+    "page": "https://images.nasa.gov/details/S91-50687"
+   }
+  },
+  {
+   "text": "The air pressure at the surface is about ninety-three times that at sea level on Earth.",
+   "claims": [
+    "c_pressure"
+   ],
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/PIA00248/PIA00248~orig.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JPL",
+    "page": "https://images.nasa.gov/details/PIA00248"
+   }
+  },
+  {
+   "text": "And all of it is hidden under thick clouds of corrosive acid.",
+   "claims": [
+    "c_clouds"
+   ],
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/PIA23791/PIA23791~orig.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JPL",
+    "page": "https://images.nasa.gov/details/PIA23791"
+   }
+  },
+  {
+   "text": "So remember: on Venus, a single day lasts longer than a whole year.",
+   "claims": [
+    "c_day"
+   ],
+   "tail": 1.2,
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/PIA00478/PIA00478~large.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JPL",
+    "page": "https://images.nasa.gov/details/PIA00478"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "nasa_venus",
+   "citation": "NASA Science, 'Venus: Facts'",
+   "url": "https://science.nasa.gov/venus/facts/",
+   "accessed": "2026-12-08"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c_day",
+   "text": "A day on Venus is 243 Earth days long, longer than a Venus year (one trip around the Sun), which takes only 225 Earth days.",
+   "sources": [
+    "nasa_venus"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_backward",
+   "text": "The Sun would rise in the west and set in the east because Venus spins backward compared to Earth.",
+   "sources": [
+    "nasa_venus"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_sunrise",
+   "text": "Because of the planet's extremely slow rotation, sunrise to sunset would take 117 Earth days.",
+   "sources": [
+    "nasa_venus"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_hot",
+   "text": "Venus is the hottest planet in our solar system, with surface temperatures hot enough to melt lead, about 872 F (467 C).",
+   "sources": [
+    "nasa_venus"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_pressure",
+   "text": "The atmospheric pressure at the surface is about 93 times that at sea level on Earth.",
+   "sources": [
+    "nasa_venus"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_clouds",
+   "text": "Venus is a world of intense heat, crushing pressure and clouds of corrosive acid; dense, persistent clouds hide the surface.",
+   "sources": [
+    "nasa_venus"
+   ],
+   "note": "NASA page; Magellan images are radar maps through the clouds"
+  }
+ ]
+}

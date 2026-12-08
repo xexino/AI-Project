@@ -1,0 +1,225 @@
+{
+ "id": "f043-glacier-bay-retreat",
+ "series": "STILL HERE",
+ "title": "The Glacier That Ran Away",
+ "style": "kinetic",
+ "topic": "Glacier Bay: since the Little Ice Age peak around 1750 the bay's glacier has retreated 65 miles",
+ "mood": "dark",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "move_offset": 4,
+ "cover": {
+  "scene": "s01",
+  "lines": [
+   "Sixty-five miles",
+   "of vanished ice"
+  ]
+ },
+ "packaging": {
+  "first_frame_text": "Since 1750, the glacier that filled this bay has retreated sixty-five miles",
+  "caption": "Around 1750 a massive glacier filled Glacier Bay; Vancouver found it 5 miles back, Muir in 1879 found it 40 miles farther, and today tidewater glaciers lie 65 miles up the bay (NPS). NPS photos and other public domain images (including an 1899 photo), depth-animated. AI narration.",
+  "hashtags": [
+   "#glacierbay",
+   "#alaska",
+   "#glaciers",
+   "#nationalpark",
+   "#oddlight"
+  ],
+  "pinned_comment": "Sources: National Park Service, Glacier Bay NP&P, 'Glacier Bay's Glacial History' and 'Glaciers'. Images: NPS, S. Kellam, A. C. Pillsbury (c. 1899), public domain via Wikimedia Commons. AI narration."
+ },
+ "shots": [
+  {
+   "text": "Since seventeen fifty, the glacier that filled this bay has retreated sixty-five miles.",
+   "claims": [
+    "c_65"
+   ],
+   "image": {
+    "commons": "Glacier Bay National Park and Preserve GLBA4428.jpg",
+    "license": "Public domain",
+    "credit": "National Park Service",
+    "page": "https://commons.wikimedia.org/wiki/File:Glacier_Bay_National_Park_and_Preserve_GLBA4428.jpg"
+   }
+  },
+  {
+   "text": "Around then, the Little Ice Age peaked here, and a massive glacier filled the whole of Glacier Bay.",
+   "claims": [
+    "c_1750"
+   ],
+   "image": {
+    "commons": "Margerie Glacier, Glacier Bay National Park, Alaska, USA, 2006.jpg",
+    "license": "Public domain",
+    "credit": "Steve Kellam",
+    "page": "https://commons.wikimedia.org/wiki/File:Margerie_Glacier,_Glacier_Bay_National_Park,_Alaska,_USA,_2006.jpg"
+   }
+  },
+  {
+   "text": "When Captain George Vancouver sailed here forty-five years later, it had already pulled back five miles.",
+   "claims": [
+    "c_vancouver"
+   ],
+   "pop": {
+    "text": "5 MILES",
+    "sub": "BY VANCOUVER'S VISIT",
+    "says": "five miles."
+   },
+   "image": {
+    "commons": "Glacier Bay National Park and Preserve GLBA1714.jpg",
+    "license": "Public domain",
+    "credit": "National Park Service",
+    "page": "https://commons.wikimedia.org/wiki/File:Glacier_Bay_National_Park_and_Preserve_GLBA1714.jpg"
+   }
+  },
+  {
+   "text": "When John Muir arrived in eighteen seventy-nine, it had retreated forty more miles.",
+   "claims": [
+    "c_muir"
+   ],
+   "pop": {
+    "text": "40 MORE MILES",
+    "sub": "BY MUIR'S VISIT, 1879",
+    "says": "forty more miles."
+   },
+   "image": {
+    "commons": "Muir Glacier, ca. 1899 - DPLA - 15b3c6cc3fdab8e40dffee5eb06b9c54.jpg",
+    "license": "Public domain",
+    "credit": "Arthur Clarence Pillsbury",
+    "page": "https://commons.wikimedia.org/wiki/File:Muir_Glacier,_ca._1899_-_DPLA_-_15b3c6cc3fdab8e40dffee5eb06b9c54.jpg"
+   }
+  },
+  {
+   "text": "Today you must travel sixty-five miles up the bay to see tidewater glaciers.",
+   "claims": [
+    "c_65"
+   ],
+   "image": {
+    "commons": "NPS glacier-bay-water-terminus-map.jpg",
+    "license": "Public domain",
+    "credit": "U.S. National Park Service",
+    "page": "https://commons.wikimedia.org/wiki/File:NPS_glacier-bay-water-terminus-map.jpg"
+   }
+  },
+  {
+   "text": "Where they meet the sea, blocks of ice up to two hundred feet high can break off and crash into the water.",
+   "claims": [
+    "c_calve"
+   ],
+   "image": {
+    "commons": "Glacier Bay National Park and Preserve GLBA1716.jpg",
+    "license": "Public domain",
+    "credit": "National Park Service",
+    "page": "https://commons.wikimedia.org/wiki/File:Glacier_Bay_National_Park_and_Preserve_GLBA1716.jpg"
+   }
+  },
+  {
+   "text": "The ice at the face of these glaciers is estimated at about two hundred years old.",
+   "claims": [
+    "c_age"
+   ],
+   "image": {
+    "commons": "Glacier Bay National Park and Preserve GLBA4361.jpg",
+    "license": "Public domain",
+    "credit": "National Park Service",
+    "page": "https://commons.wikimedia.org/wiki/File:Glacier_Bay_National_Park_and_Preserve_GLBA4361.jpg"
+   }
+  },
+  {
+   "text": "Across Alaska, nineteen out of every twenty glaciers are now thinning, stagnating or retreating.",
+   "claims": [
+    "c_alaska"
+   ],
+   "image": {
+    "commons": "Guyot Glacier and Icy Bay (4) (20989957604).jpg",
+    "license": "Public domain",
+    "credit": "NPS / Jacob W. Frank",
+    "page": "https://commons.wikimedia.org/wiki/File:Guyot_Glacier_and_Icy_Bay_(4)_(20989957604).jpg"
+   }
+  },
+  {
+   "text": "So remember: since seventeen fifty, the glacier that filled this bay has retreated sixty-five miles.",
+   "claims": [
+    "c_65"
+   ],
+   "tail": 1.2,
+   "image": {
+    "commons": "Glacier Bay National Park and Preserve GLBA4428.jpg",
+    "license": "Public domain",
+    "credit": "National Park Service",
+    "page": "https://commons.wikimedia.org/wiki/File:Glacier_Bay_National_Park_and_Preserve_GLBA4428.jpg"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "nps_glba_hist",
+   "citation": "National Park Service, Glacier Bay National Park & Preserve, 'Glacier Bay's Glacial History'",
+   "url": "https://www.nps.gov/glba/learn/nature/glacier-bay-s-glacial-history.htm",
+   "accessed": "2026-12-08"
+  },
+  {
+   "id": "nps_glba_gl",
+   "citation": "National Park Service, Glacier Bay National Park & Preserve, 'Glaciers / Glacial Features'",
+   "url": "https://www.nps.gov/glba/learn/nature/glaciers.htm",
+   "accessed": "2026-12-08"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c_65",
+   "text": "Since the Little Ice Age maximum around 1750, the massive glacier that filled the bay has retreated 65 miles; today you must travel 65 miles up the bay to view tidewater glaciers.",
+   "sources": [
+    "nps_glba_hist"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_1750",
+   "text": "The Little Ice Age reached its maximum extent around 1750, when a massive glacier filled the bay.",
+   "sources": [
+    "nps_glba_hist",
+    "nps_glba_gl"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_vancouver",
+   "text": "When Captain George Vancouver sailed here 45 years later, the glacier had receded five miles.",
+   "sources": [
+    "nps_glba_hist"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_muir",
+   "text": "When John Muir traveled here in 1879, the glacier had retreated 40 more miles since Vancouver's visit.",
+   "sources": [
+    "nps_glba_hist"
+   ],
+   "note": "NPS page; image: Muir Glacier c. 1899 (A. C. Pillsbury)"
+  },
+  {
+   "id": "c_calve",
+   "text": "Waves and tides undermine ice fronts; blocks of ice up to 200 feet high may calve into the sea.",
+   "sources": [
+    "nps_glba_gl"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_age",
+   "text": "The ice visible at the face of the park's glaciers is estimated at about 200 years old.",
+   "sources": [
+    "nps_glba_gl"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_alaska",
+   "text": "Of Alaska's roughly 100,000 glaciers, 95% are thinning, stagnating or retreating.",
+   "sources": [
+    "nps_glba_hist",
+    "nps_glba_gl"
+   ],
+   "note": "NPS pages; image: Guyot Glacier and Icy Bay, Alaska (not in Glacier Bay)"
+  }
+ ]
+}

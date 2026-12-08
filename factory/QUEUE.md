@@ -44,11 +44,11 @@ True things that feel impossible, documented by USGS/NASA/NOAA/NPS/USFS/Smithson
 - [x] Jupiter's Great Red Spot, a storm wider than Earth (NASA) -> f039
 - [x] Mount Rainier is the most glaciated peak in the contiguous US (NPS) -> f040 (NPS page: 28 major glaciers; 'most glaciated' not on it)
 - [x] Sea otters use rocks as tools to crack open shellfish (USGS/USFWS) -> f041
-- [ ] Olympus Mons on Mars, the largest volcano in the solar system (NASA)
-- [ ] Glacier Bay: the ice has retreated dozens of miles since the 1790s (NPS)
-- [ ] Pronghorn, the fastest land animal in North America (NPS)
-- [ ] Bison, the largest land mammal in North America (NPS/USFWS)
-- [ ] A day on Venus is longer than its year (NASA)
+- [x] Olympus Mons on Mars, the largest volcano in the solar system (NASA) -> f042
+- [x] Glacier Bay: the ice has retreated dozens of miles since the 1790s (NPS) -> f043 (NPS: 65 miles since about 1750)
+- [x] Pronghorn, the fastest land animal in North America (NPS) -> f044 (NPS: 45-50 mph sprints; 'fastest' not on the page)
+- [x] Bison, the largest land mammal in North America (NPS/USFWS) -> f045
+- [x] A day on Venus is longer than its year (NASA) -> f046
 - [ ] Great Sand Dunes: the tallest dunes in North America (NPS)
 - [ ] Wind Cave's boxwork, a rare honeycomb of thin rock fins (NPS)
 - [ ] The Everglades, a slow-moving river of grass (NPS)

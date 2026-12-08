@@ -1,0 +1,217 @@
+{
+ "id": "f044-pronghorn-speed",
+ "series": "STILL HERE",
+ "title": "Built to Outrun a Ghost",
+ "style": "kinetic",
+ "topic": "Pronghorn sprint at 45-50 mph, an adaptation to outrun an extinct cheetah; not a true antelope",
+ "mood": "tense",
+ "voice": "am_michael",
+ "lang": "en-us",
+ "move_offset": 3,
+ "cover": {
+  "scene": "s01",
+  "lines": [
+   "Built to outrun",
+   "a vanished cheetah"
+  ]
+ },
+ "packaging": {
+  "first_frame_text": "This animal can sprint fifty miles an hour, built to outrun an extinct cheetah",
+  "caption": "Pronghorn can sprint at 45-50 mph, an adaptation to outrun an extinct cheetah (NPS). They evolved in North America over 20 million years, are not true antelope, and shed their horn sheaths every year. NPS photos (public domain) and CC0 photos, depth-animated. AI narration.",
+  "hashtags": [
+   "#pronghorn",
+   "#yellowstone",
+   "#wildlife",
+   "#nationalpark",
+   "#oddlight"
+  ],
+  "pinned_comment": "Source: National Park Service, Yellowstone NP, 'Pronghorn'. Images: NPS (J. W. Frank, N. Herbert), public domain; Mr. Satterly (CC0); via Wikimedia Commons. AI narration."
+ },
+ "shots": [
+  {
+   "text": "This animal can sprint fifty miles an hour, built to outrun an extinct cheetah.",
+   "claims": [
+    "c_speed"
+   ],
+   "image": {
+    "commons": "North American pronghorn buck in Lamar Valley (0179bc0e-5f9f-4e84-9bb7-2551ce2afbbf).jpg",
+    "license": "Public domain",
+    "credit": "NPS / Jacob W. Frank",
+    "page": "https://commons.wikimedia.org/wiki/File:North_American_pronghorn_buck_in_Lamar_Valley_(0179bc0e-5f9f-4e84-9bb7-2551ce2afbbf).jpg"
+   }
+  },
+  {
+   "text": "It's the pronghorn. It can sprint at forty-five to fifty miles per hour, an adaptation to outrun that long-gone cheetah.",
+   "claims": [
+    "c_speed"
+   ],
+   "pop": {
+    "text": "50 MPH",
+    "sub": "TOP SPRINT",
+    "says": "forty-five to fifty miles per hour,"
+   },
+   "image": {
+    "commons": "Pronghorn feeding in Lamar Valley (48266863742).jpg",
+    "license": "Public domain",
+    "credit": "NPS / Jacob W. Frank",
+    "page": "https://commons.wikimedia.org/wiki/File:Pronghorn_feeding_in_Lamar_Valley_(48266863742).jpg"
+   }
+  },
+  {
+   "text": "Pronghorn evolved here in North America over the past twenty million years.",
+   "claims": [
+    "c_evolve"
+   ],
+   "image": {
+    "commons": "Antilocapra americana 400471915.jpg",
+    "license": "CC0",
+    "credit": "Mr. Satterly",
+    "page": "https://commons.wikimedia.org/wiki/File:Antilocapra_americana_400471915.jpg"
+   }
+  },
+  {
+   "text": "Despite the nickname antelope, it isn't a true antelope. Those live in Africa and southeast Asia.",
+   "claims": [
+    "c_antelope"
+   ],
+   "image": {
+    "commons": "Pronghorn, Blacktail Deer Plateau (22147861080).jpg",
+    "license": "Public domain",
+    "credit": "NPS / Neal Herbert",
+    "page": "https://commons.wikimedia.org/wiki/File:Pronghorn,_Blacktail_Deer_Plateau_(22147861080).jpg"
+   }
+  },
+  {
+   "text": "Its horns are unusual too: the outer sheaths, made of fused hair, are shed and regrown every year.",
+   "claims": [
+    "c_horns"
+   ],
+   "image": {
+    "commons": "Antilocapra americana 400471931.jpg",
+    "license": "CC0",
+    "credit": "Mr. Satterly",
+    "page": "https://commons.wikimedia.org/wiki/File:Antilocapra_americana_400471931.jpg"
+   }
+  },
+  {
+   "text": "And its very large eyes give it a wide field of vision.",
+   "claims": [
+    "c_eyes"
+   ],
+   "image": {
+    "commons": "North American pronghorn doe and fawn (d40374c8-bce2-4d41-96af-af863f3de97f).jpg",
+    "license": "Public domain",
+    "credit": "NPS / Jacob W. Frank",
+    "page": "https://commons.wikimedia.org/wiki/File:North_American_pronghorn_doe_and_fawn_(d40374c8-bce2-4d41-96af-af863f3de97f).jpg"
+   }
+  },
+  {
+   "text": "Before settlers came west, there were an estimated thirty-five million pronghorn.",
+   "claims": [
+    "c_history"
+   ],
+   "pop": {
+    "text": "35 MILLION",
+    "sub": "BEFORE SETTLEMENT",
+    "says": "thirty-five million pronghorn."
+   },
+   "image": {
+    "commons": "Antilocapra americana (Pronghorn, North End) (12).jpg",
+    "license": "Public domain",
+    "credit": "NPS",
+    "page": "https://commons.wikimedia.org/wiki/File:Antilocapra_americana_(Pronghorn,_North_End)_(12).jpg"
+   }
+  },
+  {
+   "text": "In twenty twenty-four, the Yellowstone area held about five to six hundred.",
+   "claims": [
+    "c_now"
+   ],
+   "image": {
+    "commons": "Pronghorn in the road in Lamar Valley (52183937332).jpg",
+    "license": "Public domain",
+    "credit": "NPS / Jacob W. Frank",
+    "page": "https://commons.wikimedia.org/wiki/File:Pronghorn_in_the_road_in_Lamar_Valley_(52183937332).jpg"
+   }
+  },
+  {
+   "text": "So remember: this animal runs fifty miles an hour to escape a cheetah that's extinct.",
+   "claims": [
+    "c_speed"
+   ],
+   "tail": 1.2,
+   "image": {
+    "commons": "North American pronghorn buck in Lamar Valley (0179bc0e-5f9f-4e84-9bb7-2551ce2afbbf).jpg",
+    "license": "Public domain",
+    "credit": "NPS / Jacob W. Frank",
+    "page": "https://commons.wikimedia.org/wiki/File:North_American_pronghorn_buck_in_Lamar_Valley_(0179bc0e-5f9f-4e84-9bb7-2551ce2afbbf).jpg"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "nps_prong",
+   "citation": "National Park Service, Yellowstone National Park, 'Pronghorn'",
+   "url": "https://www.nps.gov/yell/learn/nature/pronghorn.htm",
+   "accessed": "2026-12-08"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c_speed",
+   "text": "Pronghorn can run sprints at 45-50 miles per hour, an adaptation to outrun an extinct cheetah.",
+   "sources": [
+    "nps_prong"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_evolve",
+   "text": "Pronghorn evolved in North America over the past 20 million years.",
+   "sources": [
+    "nps_prong"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_antelope",
+   "text": "The pronghorn is not a true antelope, which is found in Africa and southeast Asia.",
+   "sources": [
+    "nps_prong"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_horns",
+   "text": "Pronghorn horns are modified, fused hair over bony cores; the sheaths are shed and grown every year.",
+   "sources": [
+    "nps_prong"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_eyes",
+   "text": "Their eyes are very large, which provides a large field of vision.",
+   "sources": [
+    "nps_prong"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_history",
+   "text": "Prior to European American settlement of the West, the pronghorn population is estimated at 35 million.",
+   "sources": [
+    "nps_prong"
+   ],
+   "note": "NPS page; image: NPS photo of pronghorn migrating through Craters of the Moon, Idaho"
+  },
+  {
+   "id": "c_now",
+   "text": "Numbers in Yellowstone: 500-600 in 2024.",
+   "sources": [
+    "nps_prong"
+   ],
+   "note": "primary page"
+  }
+ ]
+}

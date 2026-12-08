@@ -1,0 +1,225 @@
+{
+ "id": "f045-yellowstone-bison",
+ "series": "STILL HERE",
+ "title": "The Herd That Never Left",
+ "style": "kinetic",
+ "topic": "Yellowstone's bison: the only place in the US with bison continuously since prehistoric times; down to two dozen in 1902",
+ "mood": "wonder",
+ "voice": "bf_emma",
+ "lang": "en-gb",
+ "move_offset": 1,
+ "cover": {
+  "scene": "s01",
+  "lines": [
+   "The herd",
+   "that never left"
+  ]
+ },
+ "packaging": {
+  "first_frame_text": "Only here in the United States have bison lived continuously since prehistoric times",
+  "caption": "Yellowstone is the only place in the United States where bison have lived continuously since prehistoric times. Poachers cut the herd to about two dozen by 1902; recent counts range from 3,500 to nearly 6,000 (NPS). NPS photos (public domain) and a CC0 photo, depth-animated. AI narration.",
+  "hashtags": [
+   "#bison",
+   "#yellowstone",
+   "#wildlife",
+   "#nationalpark",
+   "#oddlight"
+  ],
+  "pinned_comment": "Source: National Park Service, Yellowstone NP, 'Bison'. Images: NPS (J. W. Frank, N. Herbert, J. Peaco, D. Renkin), public domain; Graham Morazán (CC0); via Wikimedia Commons. AI narration."
+ },
+ "shots": [
+  {
+   "text": "Only here in the United States have bison lived continuously since prehistoric times.",
+   "claims": [
+    "c_only"
+   ],
+   "image": {
+    "commons": "Bison grazing in Lamar Valley at sunrise (42023761225).jpg",
+    "license": "Public domain",
+    "credit": "NPS / Jacob W. Frank",
+    "page": "https://commons.wikimedia.org/wiki/File:Bison_grazing_in_Lamar_Valley_at_sunrise_(42023761225).jpg"
+   }
+  },
+  {
+   "text": "This is Yellowstone. And bison are the largest land mammal in North America.",
+   "claims": [
+    "c_largest"
+   ],
+   "image": {
+    "commons": "American Bison In Yellowstone National Park.jpg",
+    "license": "CC0",
+    "credit": "Graham Morazán",
+    "page": "https://commons.wikimedia.org/wiki/File:American_Bison_In_Yellowstone_National_Park.jpg"
+   }
+  },
+  {
+   "text": "A bull can weigh up to two thousand pounds.",
+   "claims": [
+    "c_weight"
+   ],
+   "pop": {
+    "text": "2,000 LB",
+    "sub": "A BULL",
+    "says": "up to two thousand pounds."
+   },
+   "image": {
+    "commons": "Bison & storm, Lamar Valley (32984063043).jpg",
+    "license": "Public domain",
+    "credit": "NPS / Neal Herbert",
+    "page": "https://commons.wikimedia.org/wiki/File:Bison_%26_storm,_Lamar_Valley_(32984063043).jpg"
+   }
+  },
+  {
+   "text": "Yet bison are agile and strong swimmers, and can jump objects about five feet high.",
+   "claims": [
+    "c_agile"
+   ],
+   "image": {
+    "commons": "Bison fording the Yellowstone River (48719203116).jpg",
+    "license": "Public domain",
+    "credit": "NPS / Jacob W. Frank",
+    "page": "https://commons.wikimedia.org/wiki/File:Bison_fording_the_Yellowstone_River_(48719203116).jpg"
+   }
+  },
+  {
+   "text": "Huge neck and shoulder muscles let them swing their heads side to side to clear snow from the grass.",
+   "claims": [
+    "c_snow"
+   ],
+   "image": {
+    "commons": "Bison near the North Entrance of Yellowstone (4af836b4-574b-4592-ace8-573bc66f743f).jpg",
+    "license": "Public domain",
+    "credit": "NPS / Jim Peaco",
+    "page": "https://commons.wikimedia.org/wiki/File:Bison_near_the_North_Entrance_of_Yellowstone_(4af836b4-574b-4592-ace8-573bc66f743f).jpg"
+   }
+  },
+  {
+   "text": "More than a century ago, poachers cut Yellowstone's herd to about two dozen animals.",
+   "claims": [
+    "c_1902"
+   ],
+   "pop": {
+    "text": "ABOUT 24",
+    "sub": "BISON LEFT",
+    "says": "about two dozen animals."
+   },
+   "image": {
+    "commons": "Bison, Lamar Valley (39070694075).jpg",
+    "license": "Public domain",
+    "credit": "NPS / Neal Herbert",
+    "page": "https://commons.wikimedia.org/wiki/File:Bison,_Lamar_Valley_(39070694075).jpg"
+   }
+  },
+  {
+   "text": "In recent years, it has ranged from three thousand five hundred to nearly six thousand.",
+   "claims": [
+    "c_now"
+   ],
+   "image": {
+    "commons": "Bison, Lamar Valley (92ddfbd2-3b56-4fa5-a714-3057ba96ec2f).jpg",
+    "license": "Public domain",
+    "credit": "NPS / Neal Herbert",
+    "page": "https://commons.wikimedia.org/wiki/File:Bison,_Lamar_Valley_(92ddfbd2-3b56-4fa5-a714-3057ba96ec2f).jpg"
+   }
+  },
+  {
+   "text": "It's the nation's largest bison population on public land.",
+   "claims": [
+    "c_public"
+   ],
+   "image": {
+    "commons": "Bison along the Yellowstone River Trail (30681327046).jpg",
+    "license": "Public domain",
+    "credit": "NPS / Diane Renkin",
+    "page": "https://commons.wikimedia.org/wiki/File:Bison_along_the_Yellowstone_River_Trail_(30681327046).jpg"
+   }
+  },
+  {
+   "text": "So remember: only here in the United States have bison lived continuously since prehistoric times.",
+   "claims": [
+    "c_only"
+   ],
+   "tail": 1.2,
+   "image": {
+    "commons": "Bison grazing in Lamar Valley at sunrise (42023761225).jpg",
+    "license": "Public domain",
+    "credit": "NPS / Jacob W. Frank",
+    "page": "https://commons.wikimedia.org/wiki/File:Bison_grazing_in_Lamar_Valley_at_sunrise_(42023761225).jpg"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "nps_bison",
+   "citation": "National Park Service, Yellowstone National Park, 'Bison'",
+   "url": "https://www.nps.gov/yell/learn/nature/bison.htm",
+   "accessed": "2026-12-08"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c_only",
+   "text": "Yellowstone is the only place in the United States where bison have lived continuously since prehistoric times.",
+   "sources": [
+    "nps_bison"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_largest",
+   "text": "Bison are the largest land-dwelling mammal in North America.",
+   "sources": [
+    "nps_bison"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_weight",
+   "text": "A male (bull) weighs up to 2,000 pounds.",
+   "sources": [
+    "nps_bison"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_agile",
+   "text": "Bison are agile, strong swimmers, and can jump over objects about 5 feet high.",
+   "sources": [
+    "nps_bison"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_snow",
+   "text": "Large shoulder and neck muscles let bison swing their heads side to side to clear snow from foraging patches.",
+   "sources": [
+    "nps_bison"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_1902",
+   "text": "By 1902, poachers reduced Yellowstone's herd to about two dozen animals.",
+   "sources": [
+    "nps_bison"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_now",
+   "text": "In recent years the Yellowstone bison population has ranged from 3,500 to nearly 6,000.",
+   "sources": [
+    "nps_bison"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_public",
+   "text": "Yellowstone bison comprise the nation's largest bison population on public land.",
+   "sources": [
+    "nps_bison"
+   ],
+   "note": "primary page"
+  }
+ ]
+}

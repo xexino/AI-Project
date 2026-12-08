@@ -1,0 +1,232 @@
+{
+ "id": "f042-olympus-mons",
+ "series": "STILL HERE",
+ "title": "Three Times Taller Than Everest",
+ "style": "kinetic",
+ "topic": "Olympus Mons on Mars: 27 km high, over 600 km across, the largest known volcano in the Solar System",
+ "mood": "wonder",
+ "voice": "bm_george",
+ "lang": "en-gb",
+ "move_offset": 6,
+ "cover": {
+  "scene": "s01",
+  "lines": [
+   "Three Everests",
+   "tall, on Mars"
+  ]
+ },
+ "packaging": {
+  "first_frame_text": "This volcano on Mars is about three times as tall as Everest",
+  "caption": "Olympus Mons on Mars is 27 km high and over 600 km across at the base, with a summit caldera almost 3 km deep (NASA); NASA calls it the largest known volcano in the Solar System. Everest stands 8,848 m above sea level (NOAA). NASA images (public domain), depth-animated. AI narration.",
+  "hashtags": [
+   "#mars",
+   "#olympusmons",
+   "#space",
+   "#nasa",
+   "#oddlight"
+  ],
+  "pinned_comment": "Sources: NASA Science, 'Olympus Mons'; NASA Photojournal PIA00300 caption; NOAA National Ocean Service (Everest height). Images: NASA/JPL, Arizona State University (THEMIS), NASA/JSC, public domain. AI narration."
+ },
+ "shots": [
+  {
+   "text": "This volcano on Mars is about three times as tall as Everest.",
+   "claims": [
+    "c_high",
+    "c_everest"
+   ],
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/PIA00300/PIA00300~large.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JPL",
+    "page": "https://images.nasa.gov/details/PIA00300"
+   }
+  },
+  {
+   "text": "It's Olympus Mons, the largest known volcano in the Solar System.",
+   "claims": [
+    "c_largest"
+   ],
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/PIA10822/PIA10822~orig.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JPL/Arizona State University",
+    "page": "https://images.nasa.gov/details/PIA10822"
+   }
+  },
+  {
+   "text": "It stands twenty-seven kilometers high.",
+   "claims": [
+    "c_high"
+   ],
+   "pop": {
+    "text": "27 KM",
+    "sub": "HIGH",
+    "says": "twenty-seven kilometers high."
+   },
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/PIA09996/PIA09996~orig.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JPL/Arizona State University",
+    "page": "https://images.nasa.gov/details/PIA09996"
+   }
+  },
+  {
+   "text": "Everest's peak, by comparison, is eight thousand eight hundred and forty-eight meters above sea level.",
+   "claims": [
+    "c_everest"
+   ],
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/STS058-101-014/STS058-101-014~large.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JSC",
+    "page": "https://images.nasa.gov/details/STS058-101-014"
+   }
+  },
+  {
+   "text": "Olympus Mons is more than six hundred kilometers across at its base.",
+   "claims": [
+    "c_base"
+   ],
+   "pop": {
+    "text": "600+ KM",
+    "sub": "ACROSS THE BASE",
+    "says": "more than six hundred kilometers across"
+   },
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/PIA10871/PIA10871~orig.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JPL/Arizona State University",
+    "page": "https://images.nasa.gov/details/PIA10871"
+   }
+  },
+  {
+   "text": "A cliff, or scarp, up to six kilometers high runs around its edge.",
+   "claims": [
+    "c_scarp"
+   ],
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/PIA10063/PIA10063~orig.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JPL/Arizona State University",
+    "page": "https://images.nasa.gov/details/PIA10063"
+   }
+  },
+  {
+   "text": "At the top, its caldera is almost three kilometers deep and twenty-five kilometers across.",
+   "claims": [
+    "c_caldera"
+   ],
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/PIA07497/PIA07497~orig.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JPL/Arizona State University",
+    "page": "https://images.nasa.gov/details/PIA07497"
+   }
+  },
+  {
+   "text": "The plains around it are covered in ridged and grooved ground, and how that formed is still debated.",
+   "claims": [
+    "c_aureole"
+   ],
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/PIA00300/PIA00300~large.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JPL",
+    "page": "https://images.nasa.gov/details/PIA00300"
+   }
+  },
+  {
+   "text": "So remember: this volcano on Mars is about three times as tall as Everest.",
+   "claims": [
+    "c_high",
+    "c_everest"
+   ],
+   "tail": 1.2,
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/PIA10822/PIA10822~orig.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JPL/Arizona State University",
+    "page": "https://images.nasa.gov/details/PIA10822"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "nasa_om",
+   "citation": "NASA Science, 'Olympus Mons'",
+   "url": "https://science.nasa.gov/mars/olympus-mons/",
+   "accessed": "2026-12-08"
+  },
+  {
+   "id": "nasa_pia300",
+   "citation": "NASA/JPL Photojournal, PIA00300 'Olympus Mons' caption",
+   "url": "https://images.nasa.gov/details/PIA00300",
+   "accessed": "2026-12-08"
+  },
+  {
+   "id": "noaa_hp",
+   "citation": "NOAA National Ocean Service, 'What is the highest point on Earth as measured from Earth's center?'",
+   "url": "https://oceanservice.noaa.gov/facts/highestpoint.html",
+   "accessed": "2026-12-08"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c_high",
+   "text": "Olympus Mons is 27 kilometers high (about three times Everest's 8,848 m above sea level; our comparison).",
+   "sources": [
+    "nasa_om",
+    "noaa_hp"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_largest",
+   "text": "Olympus Mons is the largest known volcano in the Solar System.",
+   "sources": [
+    "nasa_pia300"
+   ],
+   "note": "NASA image caption PIA00300"
+  },
+  {
+   "id": "c_everest",
+   "text": "Mount Everest's peak is 8,848 meters (29,029 ft) above mean sea level.",
+   "sources": [
+    "noaa_hp"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_base",
+   "text": "Olympus Mons is over 600 kilometers at the base.",
+   "sources": [
+    "nasa_om"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_scarp",
+   "text": "It is surrounded by a well-defined scarp up to 6 km high.",
+   "sources": [
+    "nasa_om"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_caldera",
+   "text": "The summit caldera is almost 3 km deep and 25 km across.",
+   "sources": [
+    "nasa_om"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_aureole",
+   "text": "Much of the surrounding plains is covered by the ridged and grooved 'aureole'; its origin is controversial.",
+   "sources": [
+    "nasa_om"
+   ],
+   "note": "primary page"
+  }
+ ]
+}
