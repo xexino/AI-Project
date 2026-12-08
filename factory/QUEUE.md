@@ -37,14 +37,24 @@ True things that feel impossible, documented by USGS/NASA/NOAA/NPS/USFS/Smithson
 - [x] The Great Salt Lake is pink in its north arm because of microbes (USGS) -> f031
 - [x] Hoh Rain Forest gets up to 14 feet of rain a year (NPS Olympic) -> f034 (NPS: 140 inches average)
 - [x] Arches National Park holds more than 2,000 natural stone arches (NPS) -> f035
-- [ ] Mauna Kea is taller than Everest when measured from its base on the sea floor (USGS/NOAA)
-- [ ] The Challenger Deep, the deepest known point in the ocean (NOAA)
+- [x] Mauna Kea is taller than Everest when measured from its base on the sea floor (USGS/NOAA) -> f037
+- [ ] The Challenger Deep, the deepest known point in the ocean (NOAA) (thin: NOAA page has only depth/name facts; few PD images of the trench itself)
 - [x] Grand Canyon's rock layers span nearly two billion years (NPS) -> f036
-- [ ] Wood frogs in Denali freeze solid in winter and thaw back to life (NPS)
-- [ ] Jupiter's Great Red Spot, a storm wider than Earth (NASA)
-- [ ] Mount Rainier is the most glaciated peak in the contiguous US (NPS)
-- [ ] Sea otters use rocks as tools to crack open shellfish (USGS/USFWS)
+- [x] Wood frogs in Denali freeze solid in winter and thaw back to life (NPS) -> f038
+- [x] Jupiter's Great Red Spot, a storm wider than Earth (NASA) -> f039
+- [x] Mount Rainier is the most glaciated peak in the contiguous US (NPS) -> f040 (NPS page: 28 major glaciers; 'most glaciated' not on it)
+- [x] Sea otters use rocks as tools to crack open shellfish (USGS/USFWS) -> f041
 - [ ] Olympus Mons on Mars, the largest volcano in the solar system (NASA)
+- [ ] Glacier Bay: the ice has retreated dozens of miles since the 1790s (NPS)
+- [ ] Pronghorn, the fastest land animal in North America (NPS)
+- [ ] Bison, the largest land mammal in North America (NPS/USFWS)
+- [ ] A day on Venus is longer than its year (NASA)
+- [ ] Great Sand Dunes: the tallest dunes in North America (NPS)
+- [ ] Wind Cave's boxwork, a rare honeycomb of thin rock fins (NPS)
+- [ ] The Everglades, a slow-moving river of grass (NPS)
+- [ ] Craters of the Moon: lava fields so moon-like astronauts trained there (NPS)
+- [ ] Earth's magnetic north pole is on the move (NOAA NCEI)
+- [ ] Mammoth Hot Springs builds new travertine terraces constantly (NPS)
 
 ## football
 Facts only from governing bodies (The FA, IFAB, FIFA, national FAs) or peer-reviewed work; images only PD/CC0 (check the

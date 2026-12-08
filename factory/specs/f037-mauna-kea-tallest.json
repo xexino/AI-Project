@@ -1,0 +1,210 @@
+{
+ "id": "f037-mauna-kea-tallest",
+ "series": "STILL HERE",
+ "title": "Taller Than Everest",
+ "style": "kinetic",
+ "topic": "Mauna Kea rises more than 10,210 m from its base on the Pacific floor, more than Everest's height above sea level",
+ "mood": "wonder",
+ "voice": "bf_emma",
+ "lang": "en-gb",
+ "move_offset": 4,
+ "cover": {
+  "scene": "s01",
+  "lines": [
+   "Taller than",
+   "Everest"
+  ]
+ },
+ "packaging": {
+  "first_frame_text": "Measured base to peak, the tallest mountain on Earth is not Everest",
+  "caption": "Everest is the highest point above sea level (8,848 m / 29,029 ft), but measured base to peak the tallest mountain is Mauna Kea, which rises more than 10,210 m from deep beneath the Pacific (NOAA). Its summit is 4,207 m above sea level (USGS). NASA, NOAA and NARA images (public domain), depth-animated. AI narration.",
+  "hashtags": [
+   "#maunakea",
+   "#hawaii",
+   "#everest",
+   "#geology",
+   "#oddlight"
+  ],
+  "pinned_comment": "Sources: NOAA National Ocean Service, 'What is the highest point on Earth as measured from Earth's center?'; USGS Hawaiian Volcano Observatory, 'Mauna Kea'. Images: NASA (ASTER, MISR, JPL, Space Shuttle), NOAA and NARA, public domain. AI narration."
+ },
+ "shots": [
+  {
+   "text": "Measured base to peak, the tallest mountain on Earth is not Everest.",
+   "claims": [
+    "c_tallest"
+   ],
+   "image": {
+    "commons": "Mauna Kea volcano, Hawaii (ASTER).jpg",
+    "license": "Public domain",
+    "credit": "NASA/METI/AIST/Japan Space Systems, U.S./Japan ASTER Science Team",
+    "page": "https://commons.wikimedia.org/wiki/File:Mauna_Kea_volcano,_Hawaii_(ASTER).jpg"
+   }
+  },
+  {
+   "text": "Everest's peak is the highest point above sea level, at twenty-nine thousand and twenty-nine feet.",
+   "claims": [
+    "c_everest"
+   ],
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/STS058-101-014/STS058-101-014~large.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JSC",
+    "page": "https://images.nasa.gov/details/STS058-101-014"
+   }
+  },
+  {
+   "text": "But measured from base to peak, the tallest is Mauna Kea, a volcano in Hawaii.",
+   "claims": [
+    "c_tallest"
+   ],
+   "image": {
+    "commons": "Hawaii - Mauna Kea and Mauna Loa - NARA - 23937773.jpg",
+    "license": "Public domain",
+    "credit": "Unknown author (public domain per Wikimedia Commons / NARA)",
+    "page": "https://commons.wikimedia.org/wiki/File:Hawaii_-_Mauna_Kea_and_Mauna_Loa_-_NARA_-_23937773.jpg"
+   }
+  },
+  {
+   "text": "Its base lies deep beneath the Pacific Ocean.",
+   "claims": [
+    "c_rise"
+   ],
+   "image": {
+    "commons": "Pacific elevation2.jpg",
+    "license": "Public domain",
+    "credit": "NOAA (derivative by Materialscientist)",
+    "page": "https://commons.wikimedia.org/wiki/File:Pacific_elevation2.jpg"
+   }
+  },
+  {
+   "text": "From there, it rises more than ten thousand two hundred and ten meters to its peak.",
+   "claims": [
+    "c_rise"
+   ],
+   "pop": {
+    "text": "10,210+ M",
+    "sub": "BASE TO PEAK",
+    "says": "more than ten thousand two hundred and ten meters"
+   },
+   "image": {
+    "commons": "Mauna Kea volcano, Hawaii (ASTER).jpg",
+    "license": "Public domain",
+    "credit": "NASA/METI/AIST/Japan Space Systems, U.S./Japan ASTER Science Team",
+    "page": "https://commons.wikimedia.org/wiki/File:Mauna_Kea_volcano,_Hawaii_(ASTER).jpg"
+   }
+  },
+  {
+   "text": "The part above the waves is still huge: four thousand two hundred and seven meters, the highest point on its island.",
+   "claims": [
+    "c_summit"
+   ],
+   "image": {
+    "commons": "Hilo wharf with Mauna Kea in the background, 1895 (PPWD-5-2-011).jpg",
+    "license": "Public domain",
+    "credit": "Unknown author (public domain per Wikimedia Commons / NARA)",
+    "page": "https://commons.wikimedia.org/wiki/File:Hilo_wharf_with_Mauna_Kea_in_the_background,_1895_(PPWD-5-2-011).jpg"
+   }
+  },
+  {
+   "text": "That's just thirty-five meters higher than its neighbour, Mauna Loa.",
+   "claims": [
+    "c_loa"
+   ],
+   "image": {
+    "commons": "Hawaii - Mauna Kea and Mauna Loa - NARA - 23937771.jpg",
+    "license": "Public domain",
+    "credit": "Unknown author (public domain per Wikimedia Commons / NARA)",
+    "page": "https://commons.wikimedia.org/wiki/File:Hawaii_-_Mauna_Kea_and_Mauna_Loa_-_NARA_-_23937771.jpg"
+   }
+  },
+  {
+   "text": "Mauna Kea last erupted about four thousand five hundred years ago, and scientists say it is likely to erupt again.",
+   "claims": [
+    "c_erupt"
+   ],
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/PIA22219/PIA22219~large.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JPL",
+    "page": "https://images.nasa.gov/details/PIA22219"
+   }
+  },
+  {
+   "text": "So remember: measured base to peak, the tallest mountain on Earth is not Everest.",
+   "claims": [
+    "c_tallest"
+   ],
+   "tail": 1.2,
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/PIA02616/PIA02616~orig.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/GSFC/LaRC/JPL, MISR Team",
+    "page": "https://images.nasa.gov/details/PIA02616"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "noaa_hp",
+   "citation": "NOAA National Ocean Service, 'What is the highest point on Earth as measured from Earth's center?'",
+   "url": "https://oceanservice.noaa.gov/facts/highestpoint.html",
+   "accessed": "2026-12-08"
+  },
+  {
+   "id": "usgs_mk",
+   "citation": "USGS Hawaiian Volcano Observatory, 'Mauna Kea'",
+   "url": "https://www.usgs.gov/volcanoes/mauna-kea",
+   "accessed": "2026-12-08"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c_tallest",
+   "text": "Everest is not the tallest mountain on Earth; that honor belongs to Mauna Kea, a volcano on the Big Island of Hawaii (measured base to peak).",
+   "sources": [
+    "noaa_hp"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_everest",
+   "text": "Mount Everest's peak is the highest altitude above mean sea level at 29,029 feet (8,848 m).",
+   "sources": [
+    "noaa_hp"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_rise",
+   "text": "Mauna Kea originates deep beneath the Pacific Ocean and rises more than 10,210 meters from base to peak.",
+   "sources": [
+    "noaa_hp"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_summit",
+   "text": "Mauna Kea, the highest peak on the Island of Hawaii, reaches 4,207 m (13,803 ft).",
+   "sources": [
+    "usgs_mk"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_loa",
+   "text": "Mauna Kea's summit is a scant 35 m (115 ft) higher than nearby Mauna Loa.",
+   "sources": [
+    "usgs_mk"
+   ],
+   "note": "USGS page; NARA photos titled 'Hawaii - Mauna Kea and Mauna Loa'"
+  },
+  {
+   "id": "c_erupt",
+   "text": "Mauna Kea last erupted about 4,500 years ago and is likely to erupt again.",
+   "sources": [
+    "usgs_mk"
+   ],
+   "note": "primary page"
+  }
+ ]
+}

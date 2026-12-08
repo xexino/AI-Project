@@ -1,0 +1,217 @@
+{
+ "id": "f040-rainier-glaciers",
+ "series": "STILL HERE",
+ "title": "One Mountain, Twenty-Eight Glaciers",
+ "style": "kinetic",
+ "topic": "Mount Rainier's 28 major glaciers: the largest-area glacier and the lowest-reaching glacier in the contiguous US",
+ "mood": "wonder",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "move_offset": 5,
+ "cover": {
+  "scene": "s01",
+  "lines": [
+   "One mountain,",
+   "twenty-eight glaciers"
+  ]
+ },
+ "packaging": {
+  "first_frame_text": "Twenty-eight major glaciers cover this one mountain",
+  "caption": "Mount Rainier has 28 major glaciers plus many snow and ice patches, covering about 30 square miles. The Emmons Glacier has the largest area (4.3 sq mi) and the Carbon Glacier the lowest terminus (3,600 ft) of any glacier in the contiguous 48 states (NPS). NPS, USGS and CC0 photos, depth-animated. AI narration.",
+  "hashtags": [
+   "#mountrainier",
+   "#glaciers",
+   "#washington",
+   "#nationalpark",
+   "#oddlight"
+  ],
+  "pinned_comment": "Source: National Park Service, Mount Rainier NP, 'Glaciers'. Images: NPS (S. Redman), Austin Post/USGS (1960), M. Boland (1922), public domain; Vulturesong (CC0); via Wikimedia Commons. AI narration."
+ },
+ "shots": [
+  {
+   "text": "Twenty-eight major glaciers cover this one mountain.",
+   "claims": [
+    "c_count"
+   ],
+   "image": {
+    "commons": "Mount Rainier National Park - HCP - October 17, 2022 - 01 - Mazama Ridge Trail.jpg",
+    "license": "CC0",
+    "credit": "Vulturesong",
+    "page": "https://commons.wikimedia.org/wiki/File:Mount_Rainier_National_Park_-_HCP_-_October_17,_2022_-_01_-_Mazama_Ridge_Trail.jpg"
+   }
+  },
+  {
+   "text": "This is Mount Rainier. Along with many smaller snow and ice patches, its glaciers cover about thirty square miles.",
+   "claims": [
+    "c_count"
+   ],
+   "pop": {
+    "text": "30 SQ MILES",
+    "sub": "OF GLACIER ICE",
+    "says": "about thirty square miles."
+   },
+   "image": {
+    "commons": "Mount Rainier and Nisqually Glacier (2015-01-07).jpg",
+    "license": "Public domain",
+    "credit": "NPS (Mount Rainier National Park)",
+    "page": "https://commons.wikimedia.org/wiki/File:Mount_Rainier_and_Nisqually_Glacier_(2015-01-07).jpg"
+   }
+  },
+  {
+   "text": "The Emmons Glacier covers more area than any other glacier in the contiguous United States.",
+   "claims": [
+    "c_emmons"
+   ],
+   "image": {
+    "commons": "A view of the Emmons Glacier (0cd9c1ed-8c35-4625-8d26-295e2504d3f7).jpg",
+    "license": "Public domain",
+    "credit": "NPS",
+    "page": "https://commons.wikimedia.org/wiki/File:A_view_of_the_Emmons_Glacier_(0cd9c1ed-8c35-4625-8d26-295e2504d3f7).jpg"
+   }
+  },
+  {
+   "text": "And the Carbon Glacier reaches lower than any other in the lower forty-eight states, down to three thousand six hundred feet.",
+   "claims": [
+    "c_carbon"
+   ],
+   "pop": {
+    "text": "3,600 FEET",
+    "sub": "LOWEST GLACIER END",
+    "says": "three thousand six hundred feet."
+   },
+   "image": {
+    "commons": "Carbon Glacier, Cirque Glacier Head and Valley Rock Glacier, September 9, 1960 (GLACIERS 1644).jpg",
+    "license": "Public domain",
+    "credit": "Austin Post (USGS)",
+    "page": "https://commons.wikimedia.org/wiki/File:Carbon_Glacier,_Cirque_Glacier_Head_and_Valley_Rock_Glacier,_September_9,_1960_(GLACIERS_1644).jpg"
+   }
+  },
+  {
+   "text": "Rocky debris covers parts of the ice, helping to insulate it from melt.",
+   "claims": [
+    "c_debris"
+   ],
+   "image": {
+    "commons": "Emmons Glacier Terminus (dc0c2344-927e-4c6a-9232-20f20cd5b909).JPG",
+    "license": "Public domain",
+    "credit": "NPS",
+    "page": "https://commons.wikimedia.org/wiki/File:Emmons_Glacier_Terminus_(dc0c2344-927e-4c6a-9232-20f20cd5b909).JPG"
+   }
+  },
+  {
+   "text": "Even so, in twenty eighteen, melt at the lowest parts of the glaciers topped twelve meters.",
+   "claims": [
+    "c_melt"
+   ],
+   "image": {
+    "commons": "Nisqually Glacier (11f94277161f4e139409dd10cb1ea59e).JPG",
+    "license": "Public domain",
+    "credit": "Steve Redman / NPS (MORA)",
+    "page": "https://commons.wikimedia.org/wiki/File:Nisqually_Glacier_(11f94277161f4e139409dd10cb1ea59e).JPG"
+   }
+  },
+  {
+   "text": "Surveys from eighteen ninety-six to twenty fifteen reveal a gradual loss of ice on the mountain.",
+   "claims": [
+    "c_loss"
+   ],
+   "image": {
+    "commons": "Nisqually Glacier by Marvin Boland, September 20, 1922.jpg",
+    "license": "Public domain",
+    "credit": "Marvin D. Boland",
+    "page": "https://commons.wikimedia.org/wiki/File:Nisqually_Glacier_by_Marvin_Boland,_September_20,_1922.jpg"
+   }
+  },
+  {
+   "text": "And sudden floods from glaciers can send debris flows down the valleys below.",
+   "claims": [
+    "c_flows"
+   ],
+   "image": {
+    "commons": "Nisqually Glacier (14597797304).jpg",
+    "license": "Public domain",
+    "credit": "NPS (Mount Rainier National Park)",
+    "page": "https://commons.wikimedia.org/wiki/File:Nisqually_Glacier_(14597797304).jpg"
+   }
+  },
+  {
+   "text": "So remember: twenty-eight major glaciers cover this one mountain.",
+   "claims": [
+    "c_count"
+   ],
+   "tail": 1.2,
+   "image": {
+    "commons": "Mount Rainier National Park - HCP - October 17, 2022 - 01 - Mazama Ridge Trail.jpg",
+    "license": "CC0",
+    "credit": "Vulturesong",
+    "page": "https://commons.wikimedia.org/wiki/File:Mount_Rainier_National_Park_-_HCP_-_October_17,_2022_-_01_-_Mazama_Ridge_Trail.jpg"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "nps_mora",
+   "citation": "National Park Service, Mount Rainier National Park, 'Glaciers'",
+   "url": "https://www.nps.gov/mora/learn/nature/glaciers.htm",
+   "accessed": "2026-12-08"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c_count",
+   "text": "There are 28 major glaciers on Mount Rainier and numerous unnamed snow or ice patches, covering about 30 square miles (78 km2).",
+   "sources": [
+    "nps_mora"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_emmons",
+   "text": "The Emmons Glacier has the largest area (4.3 square miles) of all glaciers in the contiguous 48 states.",
+   "sources": [
+    "nps_mora"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_carbon",
+   "text": "The Carbon Glacier has the lowest terminus altitude (3,600 feet) of all glaciers in the contiguous 48 states.",
+   "sources": [
+    "nps_mora"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_debris",
+   "text": "Rocky debris covers the glacier ice, helping to insulate it from melt.",
+   "sources": [
+    "nps_mora"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_melt",
+   "text": "2018 update: the most melt occurred at the lowest elevations of glaciers, exceeding 12 meters.",
+   "sources": [
+    "nps_mora"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_loss",
+   "text": "Change in glacier extent 1896-2015: comparison with previous surveys revealed a gradual loss of ice on Mount Rainier.",
+   "sources": [
+    "nps_mora"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_flows",
+   "text": "Glacial outburst floods have caused small to moderate debris flows.",
+   "sources": [
+    "nps_mora"
+   ],
+   "note": "NPS page; image looks up the Nisqually River valley below the glacier"
+  }
+ ]
+}

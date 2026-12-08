@@ -1,0 +1,214 @@
+{
+ "id": "f038-wood-frogs-freeze",
+ "series": "STILL HERE",
+ "title": "The Frog That Freezes Solid",
+ "style": "kinetic",
+ "topic": "Alaska's wood frogs in Denali freeze solid each winter, with no breathing or heartbeat, and thaw in spring",
+ "mood": "wonder",
+ "voice": "am_michael",
+ "lang": "en-us",
+ "move_offset": 2,
+ "cover": {
+  "scene": "s01",
+  "lines": [
+   "The frog that",
+   "freezes solid"
+  ]
+ },
+ "packaging": {
+  "first_frame_text": "In Alaska, this frog freezes solid every winter, then thaws in spring",
+  "caption": "Wood frogs in Denali freeze solid in winter: their liver turns glycogen into glucose, which protects their cells; all winter they don't breathe and their hearts don't beat. Alaskan wood frogs can survive down to -12 C (NPS). Photos: USFWS and NPS (public domain), CC0 frog photos from Minnesota and Pennsylvania; depth-animated. AI narration.",
+  "hashtags": [
+   "#woodfrog",
+   "#denali",
+   "#alaska",
+   "#nature",
+   "#oddlight"
+  ],
+  "pinned_comment": "Source: National Park Service, Denali NP&P, 'Amphibians'. Images: USFWS (G. Eslinger) and NPS (T. Rains), public domain; J. Shide and Zygy (CC0), M. Zahniser (public domain); frog close-ups are wood frogs photographed outside Alaska. AI narration."
+ },
+ "shots": [
+  {
+   "text": "In Alaska, this frog freezes solid every winter, then thaws in spring.",
+   "claims": [
+    "c_freeze",
+    "c_thaw"
+   ],
+   "image": {
+    "commons": "Wood Frog (14727213292).jpg",
+    "license": "Public domain",
+    "credit": "Gary Eslinger / USFWS",
+    "page": "https://commons.wikimedia.org/wiki/File:Wood_Frog_(14727213292).jpg"
+   }
+  },
+  {
+   "text": "It's the wood frog. In Denali's harsh subarctic, very few amphibian species can live at all.",
+   "claims": [
+    "c_harsh"
+   ],
+   "image": {
+    "commons": "Wonder Lake and Denali.jpg",
+    "license": "Public domain",
+    "credit": "NPS (Denali National Park and Preserve)",
+    "page": "https://commons.wikimedia.org/wiki/File:Wonder_Lake_and_Denali.jpg"
+   }
+  },
+  {
+   "text": "As fall arrives, wood frogs burrow into the dead leaves on the forest floor.",
+   "claims": [
+    "c_burrow"
+   ],
+   "image": {
+    "commons": "Fall colors in a transition zone, where boreal forest gives way to brushy tundra (204289e1-afea-476f-92bb-49e707030139).JPG",
+    "license": "Public domain",
+    "credit": "NPS",
+    "page": "https://commons.wikimedia.org/wiki/File:Fall_colors_in_a_transition_zone,_where_boreal_forest_gives_way_to_brushy_tundra_(204289e1-afea-476f-92bb-49e707030139).JPG"
+   }
+  },
+  {
+   "text": "When it drops below freezing, their eyes and extremities start to freeze first.",
+   "claims": [
+    "c_first"
+   ],
+   "image": {
+    "commons": "Lithobates sylvaticus - Wood Frog 02.jpg",
+    "license": "CC0",
+    "credit": "Jasper Shide",
+    "page": "https://commons.wikimedia.org/wiki/File:Lithobates_sylvaticus_-_Wood_Frog_02.jpg"
+   }
+  },
+  {
+   "text": "That signals the liver to turn stored glycogen into glucose, a sugar that protects the frog's cells.",
+   "claims": [
+    "c_glucose"
+   ],
+   "image": {
+    "commons": "Lithobates sylvaticus 217229019.jpg",
+    "license": "CC0",
+    "credit": "Zygy",
+    "page": "https://commons.wikimedia.org/wiki/File:Lithobates_sylvaticus_217229019.jpg"
+   }
+  },
+  {
+   "text": "Then the frog freezes solid. All winter, it doesn't breathe, and its heart doesn't beat.",
+   "claims": [
+    "c_freeze"
+   ],
+   "image": {
+    "commons": "Snowy boreal forest (53dac929-d078-4ffb-ade4-c9e49d895128).jpg",
+    "license": "Public domain",
+    "credit": "NPS / Tim Rains",
+    "page": "https://commons.wikimedia.org/wiki/File:Snowy_boreal_forest_(53dac929-d078-4ffb-ade4-c9e49d895128).jpg"
+   }
+  },
+  {
+   "text": "Alaska's wood frogs survive down to twelve degrees Celsius below zero, colder and longer than wood frogs anywhere else in North America.",
+   "claims": [
+    "c_cold"
+   ],
+   "pop": {
+    "text": "-12 °C",
+    "sub": "AND STILL ALIVE",
+    "says": "twelve degrees Celsius below zero,"
+   },
+   "image": {
+    "commons": "The boreal forest in late winter (c1e6fe2a-628b-4b31-bdd4-9b7270a716d1).jpg",
+    "license": "Public domain",
+    "credit": "NPS / Tim Rains",
+    "page": "https://commons.wikimedia.org/wiki/File:The_boreal_forest_in_late_winter_(c1e6fe2a-628b-4b31-bdd4-9b7270a716d1).jpg"
+   }
+  },
+  {
+   "text": "The heart and liver freeze last and thaw first. In spring, the frogs thaw and set off to find ponds.",
+   "claims": [
+    "c_thaw"
+   ],
+   "image": {
+    "commons": "Lithobates sylvaticus (wood frog).jpg",
+    "license": "Public domain",
+    "credit": "MichaelZahniser",
+    "page": "https://commons.wikimedia.org/wiki/File:Lithobates_sylvaticus_(wood_frog).jpg"
+   }
+  },
+  {
+   "text": "So remember: in Alaska, this frog freezes solid every winter, then thaws in spring.",
+   "claims": [
+    "c_freeze",
+    "c_thaw"
+   ],
+   "tail": 1.2,
+   "image": {
+    "commons": "Wood Frog (14727213292).jpg",
+    "license": "Public domain",
+    "credit": "Gary Eslinger / USFWS",
+    "page": "https://commons.wikimedia.org/wiki/File:Wood_Frog_(14727213292).jpg"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "nps_dena",
+   "citation": "National Park Service, Denali National Park & Preserve, 'Amphibians'",
+   "url": "https://www.nps.gov/dena/learn/nature/amphibians.htm",
+   "accessed": "2026-12-08"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c_harsh",
+   "text": "Subarctic areas are harsh environments for amphibians and very few species occur there; the wood frog lives in interior Alaska.",
+   "sources": [
+    "nps_dena"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_burrow",
+   "text": "As summer turns to fall, wood frogs prepare for winter by burrowing into decaying leaves on forest floors.",
+   "sources": [
+    "nps_dena"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_first",
+   "text": "Eyeballs and extremities start to freeze as daily temperatures drop below 32 F (0 C).",
+   "sources": [
+    "nps_dena"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_glucose",
+   "text": "The first sign of freezing stimulates the liver to convert stored glycogen into glucose, which lowers the freezing point and protects cells.",
+   "sources": [
+    "nps_dena"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_freeze",
+   "text": "As temperatures drop, the frogs freeze solid; all winter hibernating frogs don't breathe and their hearts don't beat.",
+   "sources": [
+    "nps_dena"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_cold",
+   "text": "Alaskan wood frogs tolerate colder temperatures and freeze for longer than wood frogs in all other areas of North America, surviving as low as -12 C.",
+   "sources": [
+    "nps_dena"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_thaw",
+   "text": "Core organs such as heart and liver freeze last and thaw first; in spring the frogs thaw and search for breeding ponds.",
+   "sources": [
+    "nps_dena"
+   ],
+   "note": "primary page"
+  }
+ ]
+}
