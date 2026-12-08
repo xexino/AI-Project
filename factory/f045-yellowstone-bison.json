@@ -1,0 +1,84 @@
+{
+ "id": "f045-yellowstone-bison",
+ "title": "The Herd That Never Left",
+ "series": "STILL HERE",
+ "duration_s": 47.6,
+ "qc": "25/25",
+ "packaging": {
+  "first_frame_text": "Only here in the United States have bison lived continuously since prehistoric times",
+  "caption": "Yellowstone is the only place in the United States where bison have lived continuously since prehistoric times. Poachers cut the herd to about two dozen by 1902; recent counts range from 3,500 to nearly 6,000 (NPS). NPS photos (public domain) and a CC0 photo, depth-animated. AI narration.",
+  "hashtags": [
+   "#bison",
+   "#yellowstone",
+   "#wildlife",
+   "#nationalpark",
+   "#oddlight"
+  ],
+  "pinned_comment": "Source: National Park Service, Yellowstone NP, 'Bison'. Images: NPS (J. W. Frank, N. Herbert, J. Peaco, D. Renkin), public domain; Graham Morazán (CC0); via Wikimedia Commons. AI narration."
+ },
+ "ai_disclosure": "AI narration voice (Kokoro). Public-domain photographs, depth-animated: not original footage.",
+ "film": null,
+ "image_credits": [
+  "Graham Morazán",
+  "NPS / Diane Renkin",
+  "NPS / Jacob W. Frank",
+  "NPS / Jim Peaco",
+  "NPS / Neal Herbert"
+ ],
+ "sources": [
+  {
+   "citation": "National Park Service, Yellowstone National Park, 'Bison'",
+   "url": "https://www.nps.gov/yell/learn/nature/bison.htm"
+  }
+ ],
+ "claims": [
+  {
+   "text": "Yellowstone is the only place in the United States where bison have lived continuously since prehistoric times.",
+   "sources": [
+    "nps_bison"
+   ]
+  },
+  {
+   "text": "Bison are the largest land-dwelling mammal in North America.",
+   "sources": [
+    "nps_bison"
+   ]
+  },
+  {
+   "text": "A male (bull) weighs up to 2,000 pounds.",
+   "sources": [
+    "nps_bison"
+   ]
+  },
+  {
+   "text": "Bison are agile, strong swimmers, and can jump over objects about 5 feet high.",
+   "sources": [
+    "nps_bison"
+   ]
+  },
+  {
+   "text": "Large shoulder and neck muscles let bison swing their heads side to side to clear snow from foraging patches.",
+   "sources": [
+    "nps_bison"
+   ]
+  },
+  {
+   "text": "By 1902, poachers reduced Yellowstone's herd to about two dozen animals.",
+   "sources": [
+    "nps_bison"
+   ]
+  },
+  {
+   "text": "In recent years the Yellowstone bison population has ranged from 3,500 to nearly 6,000.",
+   "sources": [
+    "nps_bison"
+   ]
+  },
+  {
+   "text": "Yellowstone bison comprise the nation's largest bison population on public land.",
+   "sources": [
+    "nps_bison"
+   ]
+  }
+ ]
+}

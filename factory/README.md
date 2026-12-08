@@ -48,4 +48,5 @@ Rendered by GitHub Actions from `factory/specs` (code branches). AI narration; p
 | [f042-olympus-mons.mp4](f042-olympus-mons.mp4) | Three Times Taller Than Everest | 53.8 s | 25/25 |
 | [f043-glacier-bay-retreat.mp4](f043-glacier-bay-retreat.mp4) | The Glacier That Ran Away | 52.8 s | 25/25 |
 | [f044-pronghorn-speed.mp4](f044-pronghorn-speed.mp4) | Built to Outrun a Ghost | 53.8 s | 25/25 |
+| [f045-yellowstone-bison.mp4](f045-yellowstone-bison.mp4) | The Herd That Never Left | 47.6 s | 25/25 |
 | [f046-venus-day-year.mp4](f046-venus-day-year.mp4) | A Day Longer Than a Year | 45.8 s | 25/25 |
