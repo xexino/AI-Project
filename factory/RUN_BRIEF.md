@@ -1,7 +1,7 @@
 # Factory run brief (read this first; nothing else is needed to start)
 
-Goal: add N cited video specs per run (N in the scheduled prompt), pushed to `claude/tender-dirac-duack6`. GitHub Actions renders
-them for free (prep -> 8 parallel render shards -> finish -> `videos` branch). Be lean: no browsing beyond what a spec needs.
+Goal (owner, 2026-12-08): QUALITY OVER VOLUME. Each run adds only N = 2-3 specs, and first WATCHES the last renders and
+improves the shared template/engine. GitHub Actions renders for free (prep -> render shards -> finish -> `videos` branch).
 
 ## Steps
 1. Setup: `git fetch origin claude/tender-dirac-duack6 && git checkout -B claude/tender-dirac-duack6 origin/claude/tender-dirac-duack6`.
@@ -15,11 +15,17 @@ them for free (prep -> 8 parallel render shards -> finish -> `videos` branch). B
    One WebSearch per topic at most, to find the right primary page.
 5. Images: `python3 tools/factory/find_images.py "<query>" --check` (Commons, falls back to NASA on 429; `--source nasa` for space).
    Use the description to match each line; skip `dark` > 60. Don't view previews unless a description is empty.
-6. Spec: copy the shape of the newest spec in `factory/specs/` (kinetic style, 2-3 `pop`s, packaging with AI disclosure).
-   7-9 shots, 110-145 words, hook <= 14 words, numbers in words, last line loops to the hook.
-   `python3 tools/factory/build.py --check <spec>` until ok.
-7. Review: ONE subagent (model: sonnet) acting as `.claude/agents/oddlight-reality-checker.md`, given the spec paths, the source
-   URLs and the image descriptions you used; under 250 words; required fixes only. Apply them.
+6. Spec: copy the shape of the newest spec in `factory/specs/` (kinetic style, 2 `pop`s, packaging with AI disclosure).
+   SHORT: 25-35 s = 70-95 words, 7-10 shots (about 3 s per image), hook <= 8 words that states the payoff, numbers in words,
+   no 'percent', 'minus' or decimals (Whisper writes digits), last line loops to the hook. `first_frame_text` <= 8 words.
+   Images: the opening image must be sharp, full-frame and the most striking one; no multi-panel/composite pictures, no image
+   used twice before the final loop shot. `python3 tools/factory/build.py --check <spec>` until ok.
+7. Watch + review (ONE sonnet subagent, `oddlight-short-video-editor`): first run
+   `tools/factory/watch.sh <scratchpad>/watch <ids of the 2-3 newest rendered specs>` and have it Read the hook_*.jpg, sheet_*.jpg
+   and end.jpg frames as a scrolling viewer: stop-scroll at 0-1.5 s, readability at phone size, retention drop points, and
+   the top template/engine fixes. Same subagent also reality-checks the new specs against their sources (required fixes only,
+   under 300 words). Apply the spec fixes, and make ONE engine/template improvement per run from its list (small, safe,
+   syntax-checked), noted in LOG.md. Open engine issues live in `factory/QUALITY.md`; tick them when fixed.
 8. Close: tick the topics in QUEUE.md (`-> f0NN`), add one line to `factory/LOG.md`, commit (message ends with the two
    attribution lines from the scheduled prompt), push with retry; on rejection fetch + merge FETCH_HEAD, then push.
 

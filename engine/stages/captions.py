@@ -177,7 +177,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         elif typ == "hook":
             a = resolve_at(ov["at"], tl); b = resolve_at(ov["until"], tl)
             ev.append(f"Dialogue: 3,{ass_time(a)},{ass_time(b)},{'KHook' if kinetic else 'Label'},,0,0,0,,"
-                      f"{{\\q0\\fscx40\\fscy40\\t(0,120,\\fscx108\\fscy108)\\t(120,200,\\fscx100\\fscy100)\\fad(0,200)}}{ov['text']}")
+                      f"{{\\q0\\fad(0,200)}}{ov['text']}")  # full size from frame 0: the first frame is the thumbnail and the stop-scroll moment
         else:
             raise ValueError(f"unknown overlay type '{typ}'")
     return head + "\n".join(ev) + "\n"
