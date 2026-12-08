@@ -1,0 +1,88 @@
+{
+ "id": "f041-sea-otters-fur-tools",
+ "title": "Up to a Million Hairs per Square Inch",
+ "series": "STILL HERE",
+ "duration_s": 48.0,
+ "qc": "25/25",
+ "packaging": {
+  "first_frame_text": "Sea otters have the thickest fur of any mammal",
+  "caption": "Sea otters have the densest fur of any mammal, 850,000 to one million hairs per square inch (NPS). They lack blubber and eat about a quarter of their body mass a day (USFWS). They use stones to break shells; tool users gain access to bigger, harder prey with less tooth damage (USGS studies). USFWS photos (public domain), depth-animated. AI narration.",
+  "hashtags": [
+   "#seaotter",
+   "#wildlife",
+   "#ocean",
+   "#nature",
+   "#oddlight"
+  ],
+  "pinned_comment": "Sources: NPS, 'Sea Otter'; USFWS, 'Southern Sea Otter'; USGS publications Fujii et al. 2015 (Behavioral Ecology) and 2024 (Science) on sea otter tool use. Images: USFWS (L. Carswell, L. Drizd), public domain via Wikimedia Commons. AI narration."
+ },
+ "ai_disclosure": "AI narration voice (Kokoro). Public-domain photographs, depth-animated: not original footage.",
+ "film": null,
+ "image_credits": [
+  "Lara Drizd / USFWS",
+  "Lilian Carswell / USFWS",
+  "USFWS Pacific Southwest Region"
+ ],
+ "sources": [
+  {
+   "citation": "National Park Service, 'Sea Otter'",
+   "url": "https://www.nps.gov/places/sea-otter.htm"
+  },
+  {
+   "citation": "U.S. Fish and Wildlife Service, 'Southern Sea Otter (Enhydra lutris nereis)'",
+   "url": "https://www.fws.gov/species/southern-sea-otter-enhydra-lutris-nereis"
+  },
+  {
+   "citation": "Fujii, Ralls and Tinker, 2015, 'Ecological drivers of variation in tool-use frequency across sea otter populations', Behavioral Ecology (USGS Publications Warehouse)",
+   "url": "https://pubs.usgs.gov/publication/70144383"
+  },
+  {
+   "citation": "USGS, 'Tool use increases mechanical foraging success and tooth health in southern sea otters' (Science, 2024)",
+   "url": "https://www.usgs.gov/publications/tool-use-increases-mechanical-foraging-success-and-tooth-health-southern-sea-otters"
+  }
+ ],
+ "claims": [
+  {
+   "text": "Sea otters have the thickest (densest) fur of any mammal, 850,000 to one million hairs per square inch.",
+   "sources": [
+    "nps_otter"
+   ]
+  },
+  {
+   "text": "Unlike whales and seals, sea otters lack blubber; they rely on dense fur and an elevated metabolism to stay warm.",
+   "sources": [
+    "fws_otter"
+   ]
+  },
+  {
+   "text": "Sea otters consume about 25 percent of their body mass in food per day (20-30 percent elsewhere on the page).",
+   "sources": [
+    "fws_otter"
+   ]
+  },
+  {
+   "text": "Sea otters are one of the few animals to use tools; they eat shelled animals like clams and abalone and use a stone to break open the shells.",
+   "sources": [
+    "nps_otter"
+   ]
+  },
+  {
+   "text": "Over 17 years of data, Monterey otters used tools on approximately 16% of prey-capturing dives (vs under 1% at Amchitka).",
+   "sources": [
+    "usgs_tool15"
+   ]
+  },
+  {
+   "text": "In 196 radio-tagged southern sea otters, tool users, particularly females, gained access to larger and/or harder-shelled prey, with reduced tooth damage.",
+   "sources": [
+    "usgs_tool24"
+   ]
+  },
+  {
+   "text": "To keep from drifting while resting, they often wrap themselves in kelp or seagrass.",
+   "sources": [
+    "fws_otter"
+   ]
+  }
+ ]
+}

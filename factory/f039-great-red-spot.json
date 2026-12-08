@@ -1,0 +1,78 @@
+{
+ "id": "f039-great-red-spot",
+ "title": "A Storm Twice as Wide as Earth",
+ "series": "STILL HERE",
+ "duration_s": 55.5,
+ "qc": "25/25",
+ "packaging": {
+  "first_frame_text": "On Jupiter, a single storm is twice as wide as Earth",
+  "caption": "Jupiter's Great Red Spot is a swirling oval of clouds twice as wide as Earth, observed for more than 300 years; Juno found it extends about 300 miles (500 km) below the cloud tops (NASA). NASA Juno, Voyager and Galileo images (public domain; Juno illustration labelled), depth-animated. AI narration.",
+  "hashtags": [
+   "#jupiter",
+   "#space",
+   "#nasa",
+   "#juno",
+   "#oddlight"
+  ],
+  "pinned_comment": "Source: NASA Science, 'Jupiter: Facts'. Images: NASA/JPL-Caltech/SwRI/MSSS (Juno; processing by G. Eichstädt and S. Doran), NASA/JPL, public domain. Shot 7 is a NASA illustration. AI narration."
+ },
+ "ai_disclosure": "AI narration voice (Kokoro). Public-domain photographs, depth-animated: not original footage.",
+ "film": null,
+ "image_credits": [
+  "NASA / SwRI / MSSS / Gerald Eichstädt / Seán Doran",
+  "NASA/JPL",
+  "NASA/JPL-Caltech",
+  "NASA/JPL-Caltech/SwRI/MSSS",
+  "NASA/JPL-Caltech/SwRI/MSSS/Gerald Eichstädt/Seán Doran"
+ ],
+ "sources": [
+  {
+   "citation": "NASA Science, 'Jupiter: Facts'",
+   "url": "https://science.nasa.gov/jupiter/facts/"
+  }
+ ],
+ "claims": [
+  {
+   "text": "The Great Red Spot, a swirling oval of clouds twice as wide as Earth.",
+   "sources": [
+    "nasa_jup"
+   ]
+  },
+  {
+   "text": "The Great Red Spot has been observed on the giant planet for more than 300 years.",
+   "sources": [
+    "nasa_jup"
+   ]
+  },
+  {
+   "text": "Jupiter is the largest planet; if it were a hollow shell, 1,000 Earths could fit inside.",
+   "sources": [
+    "nasa_jup"
+   ]
+  },
+  {
+   "text": "Jupiter has the shortest day in the solar system, spinning once about every 10 hours (9.9 hours).",
+   "sources": [
+    "nasa_jup"
+   ]
+  },
+  {
+   "text": "Jupiter's fast rotation creates strong jet streams; some winds reach up to 335 mph (539 km/h) at the equator.",
+   "sources": [
+    "nasa_jup"
+   ]
+  },
+  {
+   "text": "Juno gravity data constrain the Great Red Spot to a depth of about 300 miles (500 km) below the cloud tops.",
+   "sources": [
+    "nasa_jup"
+   ]
+  },
+  {
+   "text": "If Earth were the size of a grape, Jupiter would be about as big as a basketball.",
+   "sources": [
+    "nasa_jup"
+   ]
+  }
+ ]
+}

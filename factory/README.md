@@ -40,3 +40,8 @@ Rendered by GitHub Actions from `factory/specs` (code branches). AI narration; p
 | [f034-hoh-rain-forest.mp4](f034-hoh-rain-forest.mp4) | Eleven Feet of Rain a Year | 44.9 s | 25/25 |
 | [f035-arches-two-thousand.mp4](f035-arches-two-thousand.mp4) | Two Thousand Stone Arches | 62.7 s | 25/25 |
 | [f036-grand-canyon-layers.mp4](f036-grand-canyon-layers.mp4) | Almost Two Billion Years, Stacked | 59.0 s | 25/25 |
+| [f037-mauna-kea-tallest.mp4](f037-mauna-kea-tallest.mp4) | Taller Than Everest | 48.2 s | 25/25 |
+| [f038-wood-frogs-freeze.mp4](f038-wood-frogs-freeze.mp4) | The Frog That Freezes Solid | 58.3 s | 25/25 |
+| [f039-great-red-spot.mp4](f039-great-red-spot.mp4) | A Storm Twice as Wide as Earth | 55.5 s | 25/25 |
+| [f040-rainier-glaciers.mp4](f040-rainier-glaciers.mp4) | One Mountain, Twenty-Eight Glaciers | 50.7 s | 25/25 |
+| [f041-sea-otters-fur-tools.mp4](f041-sea-otters-fur-tools.mp4) | Up to a Million Hairs per Square Inch | 48.0 s | 25/25 |

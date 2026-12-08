@@ -1,0 +1,79 @@
+{
+ "id": "f040-rainier-glaciers",
+ "title": "One Mountain, Twenty-Eight Glaciers",
+ "series": "STILL HERE",
+ "duration_s": 50.7,
+ "qc": "25/25",
+ "packaging": {
+  "first_frame_text": "Twenty-eight major glaciers cover this one mountain",
+  "caption": "Mount Rainier has 28 major glaciers plus many snow and ice patches, covering about 30 square miles. The Emmons Glacier has the largest area (4.3 sq mi) and the Carbon Glacier the lowest terminus (3,600 ft) of any glacier in the contiguous 48 states (NPS). NPS, USGS and CC0 photos, depth-animated. AI narration.",
+  "hashtags": [
+   "#mountrainier",
+   "#glaciers",
+   "#washington",
+   "#nationalpark",
+   "#oddlight"
+  ],
+  "pinned_comment": "Source: National Park Service, Mount Rainier NP, 'Glaciers'. Images: NPS (S. Redman), Austin Post/USGS (1960), M. Boland (1922), public domain; Vulturesong (CC0); via Wikimedia Commons. AI narration."
+ },
+ "ai_disclosure": "AI narration voice (Kokoro). Public-domain photographs, depth-animated: not original footage.",
+ "film": null,
+ "image_credits": [
+  "Austin Post (USGS)",
+  "Marvin D. Boland",
+  "NPS",
+  "NPS (Mount Rainier National Park)",
+  "Steve Redman / NPS (MORA)",
+  "Vulturesong"
+ ],
+ "sources": [
+  {
+   "citation": "National Park Service, Mount Rainier National Park, 'Glaciers'",
+   "url": "https://www.nps.gov/mora/learn/nature/glaciers.htm"
+  }
+ ],
+ "claims": [
+  {
+   "text": "There are 28 major glaciers on Mount Rainier and numerous unnamed snow or ice patches, covering about 30 square miles (78 km2).",
+   "sources": [
+    "nps_mora"
+   ]
+  },
+  {
+   "text": "The Emmons Glacier has the largest area (4.3 square miles) of all glaciers in the contiguous 48 states.",
+   "sources": [
+    "nps_mora"
+   ]
+  },
+  {
+   "text": "The Carbon Glacier has the lowest terminus altitude (3,600 feet) of all glaciers in the contiguous 48 states.",
+   "sources": [
+    "nps_mora"
+   ]
+  },
+  {
+   "text": "Rocky debris covers the glacier ice, helping to insulate it from melt.",
+   "sources": [
+    "nps_mora"
+   ]
+  },
+  {
+   "text": "2018 update: the most melt occurred at the lowest elevations of glaciers, exceeding 12 meters.",
+   "sources": [
+    "nps_mora"
+   ]
+  },
+  {
+   "text": "Change in glacier extent 1896-2015: comparison with previous surveys revealed a gradual loss of ice on Mount Rainier.",
+   "sources": [
+    "nps_mora"
+   ]
+  },
+  {
+   "text": "Glacial outburst floods have caused small to moderate debris flows.",
+   "sources": [
+    "nps_mora"
+   ]
+  }
+ ]
+}
