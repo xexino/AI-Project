@@ -13,7 +13,15 @@ First watch: 2026-12-08, f044 pronghorn + f046 Venus (frames via `tools/factory/
 - Can't be judged from stills: motion, audio sync, voice quality. Loudness OK (-14.3 to -14.7 LUFS).
 
 Second watch: 2026-12-09, f042 Olympus Mons, f043 Glacier Bay, f045 bison (rendered before the frame-0 hook fix).
-- [ ] NEXT ENGINE FIX: automatic image gate in `build.py --check` / find_images: reject stills with >8% pure-black border columns (raw orbiter strips, f042), mean luma > 225 (washed-out), UI/map screenshots (f043 NPS web map), and subjects too small to read (f045 bison specks in haze).
+- [x] (2026-12-09, partial) image gate in find_images --check: `flags` = dark, washed (luma > 225), black-border, panel-split; catches the f046 two-panel Venus image. Not caught yet: diagonal black wedges on orbiter strips, screenshots, tiny subjects. Original item: automatic image gate in `build.py --check` / find_images: reject stills with >8% pure-black border columns (raw orbiter strips, f042), mean luma > 225 (washed-out), UI/map screenshots (f043 NPS web map), and subjects too small to read (f045 bison specks in haze).
 - [ ] Opening frame must show the subject clearly (f043 blurred ice, f045 distant specks).
 - [ ] Label off-topic comparison images on screen (f042 Earth/Everest image reads as Mars).
 - [ ] Avoid anachronistic pictures against historical lines (f043 modern tour boat under the 1790s Vancouver line).
+
+Third watch: 2026-12-09, f047 Great Sand Dunes (35.7 s) and f048 Craters of the Moon (40.9 s), first renders with the fixes.
+- Confirmed: hook full-size and readable at frame 0; per-word captions consistent and outlined. Pop sub-labels not caught by the 2.5 s sampling.
+- [ ] Still ~5 s per image with 8 shots: use 10-12 shots per 70-95-word script (RUN_BRIEF updated).
+- [ ] f048 pacing slow (2.3 words/s) plus long loop tail and end card: shorten the tail/end card.
+- [ ] Colour grade solarises some photos (f047 magenta snow, blue aspens): tone the grade down or skip it on already-colourful images.
+- [ ] Loop shot needs a visible subject (f048 ended on white sky); washed Moon photo (AS14-64-9099) and false-colour satellite map read as blank/UI.
+- [ ] End card still near-black and unreadable (open).

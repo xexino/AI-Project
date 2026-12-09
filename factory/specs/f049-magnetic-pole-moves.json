@@ -1,0 +1,203 @@
+{
+ "id": "f049-magnetic-pole-moves",
+ "series": "STILL HERE",
+ "title": "The North Pole That Wanders",
+ "style": "kinetic",
+ "topic": "Earth's north magnetic (dip) pole drifts across the Canadian Arctic, about 55 km a year; navigation models must keep up",
+ "mood": "wonder",
+ "voice": "bm_george",
+ "lang": "en-gb",
+ "move_offset": 3,
+ "cover": {
+  "scene": "s01",
+  "lines": [
+   "The magnetic pole",
+   "is on the move"
+  ]
+ },
+ "packaging": {
+  "first_frame_text": "Earth's magnetic north pole is on the move",
+  "caption": "The north magnetic (dip) pole was located in northern Canada by James Clark Ross in 1831 and has drifted across the Canadian Arctic since; the latest survey found it moving north-northwest about 55 km a year (NOAA NCEI). Compass apps, GPS, planes and ships rely on the World Magnetic Model, updated at least every five years. Public domain and CC0 images, depth-animated. AI narration.",
+  "hashtags": [
+   "#magneticpole",
+   "#earth",
+   "#science",
+   "#navigation",
+   "#oddlight"
+  ],
+  "pinned_comment": "Sources: NOAA NCEI, 'Wandering of the Geomagnetic Poles' and 'World Magnetic Model 2025 Released'. Images: historic maps (Mercator/Hondius 1606, de Jode), S. Pearce portrait, NOAA/CIRA, NASA, U.S. Army (public domain); compass photo CC0. The old maps are shown for atmosphere, not as data. AI narration."
+ },
+ "shots": [
+  {
+   "text": "Earth's magnetic north pole is on the move.",
+   "claims": [
+    "c_moves"
+   ],
+   "image": {
+    "commons": "1606 Mercator Hondius Map of the Arctic (First Map of the North Pole) - Geographicus - NorthPole-mercator-1606.jpg",
+    "license": "Public domain",
+    "credit": "Gerard Mercator / Jodocus Hondius (1606), via Geographicus",
+    "page": "https://commons.wikimedia.org/wiki/File:1606_Mercator_Hondius_Map_of_the_Arctic_(First_Map_of_the_North_Pole)_-_Geographicus_-_NorthPole-mercator-1606.jpg"
+   }
+  },
+  {
+   "text": "In eighteen thirty-one, James Clark Ross located it in northern Canada.",
+   "claims": [
+    "c_ross"
+   ],
+   "pop": {
+    "text": "1831",
+    "sub": "JAMES CLARK ROSS",
+    "says": "eighteen thirty-one,"
+   },
+   "image": {
+    "commons": "Sir James Clark Ross by Stephen Pearce.jpg",
+    "license": "Public domain",
+    "credit": "Stephen Pearce",
+    "page": "https://commons.wikimedia.org/wiki/File:Sir_James_Clark_Ross_by_Stephen_Pearce.jpg"
+   }
+  },
+  {
+   "text": "Since then, it has been drifting across the Canadian Arctic.",
+   "claims": [
+    "c_moves"
+   ],
+   "image": {
+    "commons": "Ice Among Canadian Arctic Archipelago (CIRA 2023-09-27).png",
+    "license": "Public domain",
+    "credit": "NOAA JPSS imagery: CSU/CIRA",
+    "page": "https://commons.wikimedia.org/wiki/File:Ice_Among_Canadian_Arctic_Archipelago_(CIRA_2023-09-27).png"
+   }
+  },
+  {
+   "text": "The latest survey found it moving north-northwest, about fifty-five kilometers a year.",
+   "claims": [
+    "c_speed"
+   ],
+   "pop": {
+    "text": "55 KM",
+    "sub": "EVERY YEAR",
+    "says": "about fifty-five kilometers a year."
+   },
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/iss070e086805/iss070e086805~large.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JSC",
+    "page": "https://images.nasa.gov/details/iss070e086805"
+   }
+  },
+  {
+   "text": "Phone compass apps, maps and GPS rely on a model of Earth's magnetic field.",
+   "claims": [
+    "c_phones"
+   ],
+   "image": {
+    "commons": "Working functional Gold-colored Compass.jpg",
+    "license": "CC0",
+    "credit": "CDEFGABpiano",
+    "page": "https://commons.wikimedia.org/wiki/File:Working_functional_Gold-colored_Compass.jpg"
+   }
+  },
+  {
+   "text": "So do planes, ships and submarines.",
+   "claims": [
+    "c_nav"
+   ],
+   "image": {
+    "commons": "Land navigation training.jpg",
+    "license": "Public domain",
+    "credit": "U.S. Army (3d U.S. Infantry Regiment)",
+    "page": "https://commons.wikimedia.org/wiki/File:Land_navigation_training.jpg"
+   }
+  },
+  {
+   "text": "Because the field changes unpredictably, that model is updated at least every five years.",
+   "claims": [
+    "c_update"
+   ],
+   "image": {
+    "commons": "Aurora Borealis Streaks Across Arctic North America Following Solar Storm (CIRA 2024-02-13).png",
+    "license": "Public domain",
+    "credit": "NOAA JPSS imagery: CSU/CIRA",
+    "page": "https://commons.wikimedia.org/wiki/File:Aurora_Borealis_Streaks_Across_Arctic_North_America_Following_Solar_Storm_(CIRA_2024-02-13).png"
+   }
+  },
+  {
+   "text": "So remember: Earth's magnetic north pole is on the move.",
+   "claims": [
+    "c_moves"
+   ],
+   "tail": 1.2,
+   "image": {
+    "commons": "Detail of world map - Artic with magnetic island as North Pole.jpg",
+    "license": "Public domain",
+    "credit": "Cornelis de Jode",
+    "page": "https://commons.wikimedia.org/wiki/File:Detail_of_world_map_-_Artic_with_magnetic_island_as_North_Pole.jpg"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "ncei_poles",
+   "citation": "NOAA National Centers for Environmental Information, 'Wandering of the Geomagnetic Poles'",
+   "url": "https://www.ncei.noaa.gov/products/wandering-geomagnetic-poles",
+   "accessed": "2026-12-09"
+  },
+  {
+   "id": "ncei_wmm",
+   "citation": "NOAA National Centers for Environmental Information, 'World Magnetic Model 2025 Released'",
+   "url": "https://www.ncei.noaa.gov/news/world-magnetic-model-2025-released",
+   "accessed": "2026-12-09"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c_moves",
+   "text": "Dip poles migrate over time; the North Magnetic Pole is slowly drifting across the Canadian Arctic.",
+   "sources": [
+    "ncei_poles"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_ross",
+   "text": "In 1831, James Clark Ross located the north dip pole position in northern Canada.",
+   "sources": [
+    "ncei_poles"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_speed",
+   "text": "The most recent survey determined that the Pole is moving approximately north-northwest at 55 km per year.",
+   "sources": [
+    "ncei_poles"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_phones",
+   "text": "Smartphone and consumer electronics companies rely on the World Magnetic Model for accurate compass apps, maps and GPS services.",
+   "sources": [
+    "ncei_wmm"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_nav",
+   "text": "WMM2025 provides navigational data for military and civilian planes, ships, submarines and GPS units.",
+   "sources": [
+    "ncei_wmm"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_update",
+   "text": "Because the Earth's magnetic field changes in unpredictable ways, the WMM is updated at least every five years.",
+   "sources": [
+    "ncei_wmm"
+   ],
+   "note": "primary page"
+  }
+ ]
+}

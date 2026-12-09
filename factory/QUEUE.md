@@ -50,10 +50,10 @@ True things that feel impossible, documented by USGS/NASA/NOAA/NPS/USFS/Smithson
 - [x] Bison, the largest land mammal in North America (NPS/USFWS) -> f045
 - [x] A day on Venus is longer than its year (NASA) -> f046
 - [x] Great Sand Dunes: the tallest dunes in North America (NPS) -> f047
-- [ ] Wind Cave's boxwork, a rare honeycomb of thin rock fins (NPS)
-- [ ] The Everglades, a slow-moving river of grass (NPS)
+- [ ] Wind Cave's boxwork, a rare honeycomb of thin rock fins (NPS) (thin: boxwork/cave pages 404; cave photos dark)
+- [ ] The Everglades, a slow-moving river of grass (NPS) (thin: NPS nature pages have no citable facts)
 - [x] Craters of the Moon: lava fields so moon-like astronauts trained there (NPS) -> f048 (NPS: Apollo 14 astronauts studied volcanic geology here, Aug 1969)
-- [ ] Earth's magnetic north pole is on the move (NOAA NCEI)
+- [x] Earth's magnetic north pole is on the move (NOAA NCEI) -> f049
 - [ ] Mammoth Hot Springs builds new travertine terraces constantly (NPS) (thin: the NPS hot-springs page has no Mammoth facts; Mammoth pages 404)
 
 ## football

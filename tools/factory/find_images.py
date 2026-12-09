@@ -4,7 +4,8 @@
 
 --source nasa searches NASA's image library (images.nasa.gov: public domain, no rate limit); `both` (default) tries Commons
 first and falls back to NASA when Commons answers HTTP 429. --check downloads a small preview of each hit and adds its
-mean brightness and share of near-black pixels ("dark"): skip images with dark > 60 (they can fail the black-segment QC).
+mean brightness, share of near-black pixels ("dark") and an image gate ("flags"): skip any image whose flags are not empty
+(dark > 60, washed-out, black borders, multi-panel split). Still look at the description: tiny subjects and screenshots need a human eye.
 
 Only files whose Commons licence field says public domain or CC0 are printed, landscape or portrait, at least
 --min-width wide. Each line is an `image` object for a spec shot (check the picture itself before using it)."""
@@ -21,7 +22,13 @@ def get(params):
 
 
 def brightness(url: str) -> dict:
-    """Mean luma (0-255) and % of near-black pixels of a small preview; {} when unavailable."""
+    """Mean luma (0-255), % of near-black pixels and an image gate for a small preview; {} when unavailable.
+
+    flags (skip the image when any is set; from watching renders, see factory/QUALITY.md):
+      dark          > 60 % near-black pixels (can fail the black-segment QC)
+      washed        mean luma > 225 (blown-out frame)
+      black-border  > 8 % of columns or rows at an edge are pure black (raw orbiter strips, letterboxing)
+      panel-split   a uniform near-white/near-black stripe inside the picture (multi-panel composites)"""
     try:
         import io
         from PIL import Image
@@ -29,7 +36,20 @@ def brightness(url: str) -> dict:
         with urllib.request.urlopen(req, timeout=40) as r:
             im = Image.open(io.BytesIO(r.read())).convert("L").resize((96, 96))
         h = im.histogram(); n = sum(h)
-        return {"luma": round(sum(i * c for i, c in enumerate(h)) / n), "dark": round(100 * sum(h[:32]) / n)}
+        luma = round(sum(i * c for i, c in enumerate(h)) / n); dark = round(100 * sum(h[:32]) / n)
+        px = im.load(); W = H = 96
+        col = [[px[x, y] for y in range(H)] for x in range(W)]
+        row = [[px[x, y] for x in range(W)] for y in range(H)]
+        black = lambda line: sum(v < 16 for v in line) > 0.9 * len(line)
+        def edge_run(lines):
+            a = next((i for i, l in enumerate(lines) if not black(l)), len(lines))
+            b = next((i for i, l in enumerate(reversed(lines)) if not black(l)), len(lines))
+            return max(a, b)
+        border = round(100 * max(edge_run(col), edge_run(row)) / W)
+        flat = lambda line: (max(line) - min(line) < 12) and (min(line) > 225 or max(line) < 14)
+        split = any(flat(col[x]) for x in range(int(W * 0.2), int(W * 0.8))) or any(flat(row[y]) for y in range(int(H * 0.2), int(H * 0.8)))
+        flags = [f for f, on in (("dark", dark > 60), ("washed", luma > 225), ("black-border", border > 8), ("panel-split", split)) if on]
+        return {"luma": luma, "dark": dark, "border": border, "flags": flags}
     except Exception:
         return {}
 

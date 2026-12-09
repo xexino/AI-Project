@@ -13,10 +13,10 @@ improves the shared template/engine. GitHub Actions renders for free (prep -> re
    "true things that feel impossible" topics documented by NPS/USGS/NASA/NOAA/USFS/Smithsonian.
 4. Facts: fetch the primary page with curl (browser User-Agent) and grep the exact sentences; cite only what you read.
    One WebSearch per topic at most, to find the right primary page.
-5. Images: `python3 tools/factory/find_images.py "<query>" --check` (Commons, falls back to NASA on 429; `--source nasa` for space).
+5. Images: `python3 tools/factory/find_images.py "<query>" --check` (skip any hit whose `flags` is not empty) (Commons, falls back to NASA on 429; `--source nasa` for space).
    Use the description to match each line; skip `dark` > 60. Don't view previews unless a description is empty.
 6. Spec: copy the shape of the newest spec in `factory/specs/` (kinetic style, 2 `pop`s, packaging with AI disclosure).
-   SHORT: 25-35 s = 70-95 words, 7-10 shots (about 3 s per image), hook <= 8 words that states the payoff, numbers in words,
+   SHORT: 25-35 s = 70-95 words, 10-12 shots (about 3 s per image; 8 shots still held about 5 s each in f047/f048), hook <= 8 words that states the payoff, numbers in words,
    no 'percent', 'minus' or decimals (Whisper writes digits), last line loops to the hook. `first_frame_text` <= 8 words.
    Images: the opening image must be sharp, full-frame and the most striking one; no multi-panel/composite pictures, no image
    used twice before the final loop shot. `python3 tools/factory/build.py --check <spec>` until ok.
