@@ -50,3 +50,5 @@ Rendered by GitHub Actions from `factory/specs` (code branches). AI narration; p
 | [f044-pronghorn-speed.mp4](f044-pronghorn-speed.mp4) | Built to Outrun a Ghost | 53.8 s | 25/25 |
 | [f045-yellowstone-bison.mp4](f045-yellowstone-bison.mp4) | The Herd That Never Left | 47.6 s | 25/25 |
 | [f046-venus-day-year.mp4](f046-venus-day-year.mp4) | A Day Longer Than a Year | 45.8 s | 25/25 |
+| [f047-great-sand-dunes.mp4](f047-great-sand-dunes.mp4) | North America's Tallest Dunes | 35.7 s | 25/25 |
+| [f048-craters-of-the-moon.mp4](f048-craters-of-the-moon.mp4) | Astronaut School on Earth | 40.9 s | 25/25 |

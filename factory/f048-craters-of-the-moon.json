@@ -1,0 +1,75 @@
+{
+ "id": "f048-craters-of-the-moon",
+ "title": "Astronaut School on Earth",
+ "series": "STILL HERE",
+ "duration_s": 40.9,
+ "qc": "25/25",
+ "packaging": {
+  "first_frame_text": "Before the Moon, astronauts studied lava here",
+  "caption": "In August 1969 Apollo 14 astronauts Alan Shepard, Edgar Mitchell, Joe Engle and Eugene Cernan explored the lava fields of Craters of the Moon, Idaho, to learn volcanic geology before going to the Moon; only 850 lb of rock came back from six landings (NPS). NPS and NASA images (public domain), depth-animated. AI narration.",
+  "hashtags": [
+   "#cratersofthemoon",
+   "#idaho",
+   "#apollo",
+   "#nasa",
+   "#oddlight"
+  ],
+  "pinned_comment": "Sources: National Park Service, Craters of the Moon NM&P, 'Space Exploration Research and Astronaut Training' and park home page. Images: NPS (J. W. Frank, J. McIlrath), NASA/JSC and NASA/JPL, public domain. AI narration."
+ },
+ "ai_disclosure": "AI narration voice (Kokoro). Public-domain photographs, depth-animated: not original footage.",
+ "film": null,
+ "image_credits": [
+  "Judy McIlrath / NPS (Craters of the Moon)",
+  "NASA/JPL",
+  "NASA/JSC (Apollo 14)",
+  "NPS / Jacob W. Frank"
+ ],
+ "sources": [
+  {
+   "citation": "National Park Service, Craters of the Moon NM&P, 'Space Exploration Research and Astronaut Training'",
+   "url": "https://www.nps.gov/crmo/learn/historyculture/space-exploration-research-and-astronaut-training.htm"
+  },
+  {
+   "citation": "National Park Service, Craters of the Moon National Monument & Preserve (home page)",
+   "url": "https://www.nps.gov/crmo/index.htm"
+  }
+ ],
+ "claims": [
+  {
+   "text": "On August 22, 1969, Apollo 14 astronauts Alan Shepard, Edgar Mitchell, Joe Engle and Eugene Cernan came to Craters of the Moon, explored the lava landscape and learned the basics of volcanic geology in preparation for future trips to the moon.",
+   "sources": [
+    "nps_crmo_nasa"
+   ]
+  },
+  {
+   "text": "Craters of the Moon features the largest young lava field in the lower 48 states.",
+   "sources": [
+    "nps_crmo_home"
+   ]
+  },
+  {
+   "text": "The astronauts were pilots and not geologists; much of the moon's surface is covered by volcanic materials.",
+   "sources": [
+    "nps_crmo_nasa"
+   ]
+  },
+  {
+   "text": "Only a limited amount of material (850 pounds total in six moon landings) could be brought back, so it was important to pick the most valuable specimens.",
+   "sources": [
+    "nps_crmo_nasa"
+   ]
+  },
+  {
+   "text": "For more than 50 years Craters of the Moon has served as a NASA space exploration research site.",
+   "sources": [
+    "nps_crmo_nasa"
+   ]
+  },
+  {
+   "text": "Craters of the Moon was designated an International Dark Sky Park in 2017.",
+   "sources": [
+    "nps_crmo_home"
+   ]
+  }
+ ]
+}

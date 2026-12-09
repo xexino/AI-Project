@@ -1,0 +1,65 @@
+{
+ "id": "f047-great-sand-dunes",
+ "title": "North America's Tallest Dunes",
+ "series": "STILL HERE",
+ "duration_s": 35.7,
+ "qc": "25/25",
+ "packaging": {
+  "first_frame_text": "The tallest dunes in North America are here",
+  "caption": "Great Sand Dunes holds the tallest dunes in North America; Star Dune rises 750 ft, and the dunefield covers 30 square miles. The sand can reach 150 F on a summer afternoon and -20 F on a winter night, yet stays moist below the surface (NPS). NPS photos (public domain) and a CC0 photo, depth-animated. AI narration.",
+  "hashtags": [
+   "#greatsanddunes",
+   "#colorado",
+   "#nationalpark",
+   "#nature",
+   "#oddlight"
+  ],
+  "pinned_comment": "Source: National Park Service, Great Sand Dunes NP&P, 'Natural Features & Ecosystems'. Images: NPS (P. Myers), public domain; DimiTalen (CC0); via Wikimedia Commons. AI narration."
+ },
+ "ai_disclosure": "AI narration voice (Kokoro). Public-domain photographs, depth-animated: not original footage.",
+ "film": null,
+ "image_credits": [
+  "DimiTalen",
+  "NPS",
+  "NPS / Patrick Myers",
+  "National Park Service"
+ ],
+ "sources": [
+  {
+   "citation": "National Park Service, Great Sand Dunes National Park & Preserve, 'Natural Features & Ecosystems'",
+   "url": "https://www.nps.gov/grsa/learn/nature/naturalfeaturesandecosystems.htm"
+  }
+ ],
+ "claims": [
+  {
+   "text": "The dunefield with the tallest dunes in North America spreads across 30 square miles (78 sq km).",
+   "sources": [
+    "nps_grsa"
+   ]
+  },
+  {
+   "text": "Star Dune is 750 ft (229 m).",
+   "sources": [
+    "nps_grsa"
+   ]
+  },
+  {
+   "text": "The sand surface can reach 150 F (65 C) on a summer afternoon, or drop to -20 F (-29 C) on a winter night.",
+   "sources": [
+    "nps_grsa"
+   ]
+  },
+  {
+   "text": "While the top few inches are often dry, the dunes are moist year-round, kept wet by ongoing precipitation.",
+   "sources": [
+    "nps_grsa"
+   ]
+  },
+  {
+   "text": "This moisture lets species such as Ord's kangaroo rat and the Great Sand Dunes tiger beetle survive; many animals including elk visit.",
+   "sources": [
+    "nps_grsa"
+   ]
+  }
+ ]
+}
