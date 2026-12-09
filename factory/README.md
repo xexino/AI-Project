@@ -52,3 +52,4 @@ Rendered by GitHub Actions from `factory/specs` (code branches). AI narration; p
 | [f046-venus-day-year.mp4](f046-venus-day-year.mp4) | A Day Longer Than a Year | 45.8 s | 25/25 |
 | [f047-great-sand-dunes.mp4](f047-great-sand-dunes.mp4) | North America's Tallest Dunes | 35.7 s | 25/25 |
 | [f048-craters-of-the-moon.mp4](f048-craters-of-the-moon.mp4) | Astronaut School on Earth | 40.9 s | 25/25 |
+| [f049-magnetic-pole-moves.mp4](f049-magnetic-pole-moves.mp4) | The North Pole That Wanders | 43.6 s | 25/25 |

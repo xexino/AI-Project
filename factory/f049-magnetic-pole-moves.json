@@ -1,0 +1,78 @@
+{
+ "id": "f049-magnetic-pole-moves",
+ "title": "The North Pole That Wanders",
+ "series": "STILL HERE",
+ "duration_s": 43.6,
+ "qc": "25/25",
+ "packaging": {
+  "first_frame_text": "Earth's magnetic north pole is on the move",
+  "caption": "The north magnetic (dip) pole was located in northern Canada by James Clark Ross in 1831 and has drifted across the Canadian Arctic since; the latest survey found it moving north-northwest about 55 km a year (NOAA NCEI). Compass apps, GPS, planes and ships rely on the World Magnetic Model, updated at least every five years. Public domain and CC0 images, depth-animated. AI narration.",
+  "hashtags": [
+   "#magneticpole",
+   "#earth",
+   "#science",
+   "#navigation",
+   "#oddlight"
+  ],
+  "pinned_comment": "Sources: NOAA NCEI, 'Wandering of the Geomagnetic Poles' and 'World Magnetic Model 2025 Released'. Images: historic maps (Mercator/Hondius 1606, de Jode), S. Pearce portrait, NOAA/CIRA, NASA, U.S. Army (public domain); compass photo CC0. The old maps are shown for atmosphere, not as data. AI narration."
+ },
+ "ai_disclosure": "AI narration voice (Kokoro). Public-domain photographs, depth-animated: not original footage.",
+ "film": null,
+ "image_credits": [
+  "CDEFGABpiano",
+  "Cornelis de Jode",
+  "Gerard Mercator / Jodocus Hondius (1606), via Geographicus",
+  "NASA/JSC",
+  "NOAA JPSS imagery: CSU/CIRA",
+  "Stephen Pearce",
+  "U.S. Army (3d U.S. Infantry Regiment)"
+ ],
+ "sources": [
+  {
+   "citation": "NOAA National Centers for Environmental Information, 'Wandering of the Geomagnetic Poles'",
+   "url": "https://www.ncei.noaa.gov/products/wandering-geomagnetic-poles"
+  },
+  {
+   "citation": "NOAA National Centers for Environmental Information, 'World Magnetic Model 2025 Released'",
+   "url": "https://www.ncei.noaa.gov/news/world-magnetic-model-2025-released"
+  }
+ ],
+ "claims": [
+  {
+   "text": "Dip poles migrate over time; the North Magnetic Pole is slowly drifting across the Canadian Arctic.",
+   "sources": [
+    "ncei_poles"
+   ]
+  },
+  {
+   "text": "In 1831, James Clark Ross located the north dip pole position in northern Canada.",
+   "sources": [
+    "ncei_poles"
+   ]
+  },
+  {
+   "text": "The most recent survey determined that the Pole is moving approximately north-northwest at 55 km per year.",
+   "sources": [
+    "ncei_poles"
+   ]
+  },
+  {
+   "text": "Smartphone and consumer electronics companies rely on the World Magnetic Model for accurate compass apps, maps and GPS services.",
+   "sources": [
+    "ncei_wmm"
+   ]
+  },
+  {
+   "text": "WMM2025 provides navigational data for military and civilian planes, ships, submarines and GPS units.",
+   "sources": [
+    "ncei_wmm"
+   ]
+  },
+  {
+   "text": "Because the Earth's magnetic field changes in unpredictable ways, the WMM is updated at least every five years.",
+   "sources": [
+    "ncei_wmm"
+   ]
+  }
+ ]
+}
