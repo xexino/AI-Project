@@ -49,12 +49,12 @@ True things that feel impossible, documented by USGS/NASA/NOAA/NPS/USFS/Smithson
 - [x] Pronghorn, the fastest land animal in North America (NPS) -> f044 (NPS: 45-50 mph sprints; 'fastest' not on the page)
 - [x] Bison, the largest land mammal in North America (NPS/USFWS) -> f045
 - [x] A day on Venus is longer than its year (NASA) -> f046
-- [ ] Great Sand Dunes: the tallest dunes in North America (NPS)
+- [x] Great Sand Dunes: the tallest dunes in North America (NPS) -> f047
 - [ ] Wind Cave's boxwork, a rare honeycomb of thin rock fins (NPS)
 - [ ] The Everglades, a slow-moving river of grass (NPS)
-- [ ] Craters of the Moon: lava fields so moon-like astronauts trained there (NPS)
+- [x] Craters of the Moon: lava fields so moon-like astronauts trained there (NPS) -> f048 (NPS: Apollo 14 astronauts studied volcanic geology here, Aug 1969)
 - [ ] Earth's magnetic north pole is on the move (NOAA NCEI)
-- [ ] Mammoth Hot Springs builds new travertine terraces constantly (NPS)
+- [ ] Mammoth Hot Springs builds new travertine terraces constantly (NPS) (thin: the NPS hot-springs page has no Mammoth facts; Mammoth pages 404)
 
 ## football
 Facts only from governing bodies (The FA, IFAB, FIFA, national FAs) or peer-reviewed work; images only PD/CC0 (check the

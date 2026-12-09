@@ -119,7 +119,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         head = head.replace("@@KINETIC_STYLES@@",
             f"Style: Kin,{K['font']},{sz(K['size'])},{KW},{KW},{KB},{ass_color('#000000', 0.5)},0,0,0,0,100,100,1,0,1,{sz(K['outline'])},{sz(K['shadow'])},2,{sz(70)},{sz(70)},{sz(K['margin_v'])},1\n"
             f"Style: KBig,{K['font']},{sz(250)},{KW},{KW},{KB},{ass_color('#000000', 0.45)},0,0,0,0,100,100,1,0,1,{sz(8)},{sz(4)},5,{sz(50)},{sz(50)},0,1\n"
-            f"Style: KBigSub,{K['font']},{sz(76)},{KY},{KY},{KB},{ass_color('#000000', 0.45)},0,0,0,0,100,100,2,0,1,{sz(5)},{sz(3)},5,{sz(50)},{sz(50)},0,1\n"
+            f"Style: KBigSub,{K['font']},{sz(96)},{KY},{KY},{KB},{ass_color('#000000', 0.45)},0,0,0,0,100,100,2,0,1,{sz(5)},{sz(3)},5,{sz(50)},{sz(50)},0,1\n"
             f"Style: KHook,{K['font']},{sz(92)},{ass_color('#111111')},{ass_color('#111111')},{KY},{KY},0,0,0,0,100,100,1,0,3,{sz(22)},0,8,{sz(80)},{sz(80)},{sz(250)},1\n"
             f"Style: KBar,{K['font']},{sz(20)},{KY},{KY},{KB},{KB},0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1\n")
     else:

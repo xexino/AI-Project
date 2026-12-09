@@ -1,0 +1,189 @@
+{
+ "id": "f047-great-sand-dunes",
+ "series": "STILL HERE",
+ "title": "North America's Tallest Dunes",
+ "style": "kinetic",
+ "topic": "Great Sand Dunes: the tallest dunes in North America, 150 F sand in summer, minus 20 F on winter nights, moist below the surface",
+ "mood": "wonder",
+ "voice": "bf_emma",
+ "lang": "en-gb",
+ "move_offset": 2,
+ "cover": {
+  "scene": "s01",
+  "lines": [
+   "North America's",
+   "tallest dunes"
+  ]
+ },
+ "packaging": {
+  "first_frame_text": "The tallest dunes in North America are here",
+  "caption": "Great Sand Dunes holds the tallest dunes in North America; Star Dune rises 750 ft, and the dunefield covers 30 square miles. The sand can reach 150 F on a summer afternoon and -20 F on a winter night, yet stays moist below the surface (NPS). NPS photos (public domain) and a CC0 photo, depth-animated. AI narration.",
+  "hashtags": [
+   "#greatsanddunes",
+   "#colorado",
+   "#nationalpark",
+   "#nature",
+   "#oddlight"
+  ],
+  "pinned_comment": "Source: National Park Service, Great Sand Dunes NP&P, 'Natural Features & Ecosystems'. Images: NPS (P. Myers), public domain; DimiTalen (CC0); via Wikimedia Commons. AI narration."
+ },
+ "shots": [
+  {
+   "text": "The tallest dunes in North America are here.",
+   "claims": [
+    "c_tallest"
+   ],
+   "image": {
+    "commons": "Colorful Aspens above Star Dune (29569545760).jpg",
+    "license": "Public domain",
+    "credit": "NPS / Patrick Myers",
+    "page": "https://commons.wikimedia.org/wiki/File:Colorful_Aspens_above_Star_Dune_(29569545760).jpg"
+   }
+  },
+  {
+   "text": "Great Sand Dunes. The dunefield spreads across thirty square miles.",
+   "claims": [
+    "c_tallest"
+   ],
+   "image": {
+    "commons": "Snow and Sand Patterns on Star Dune (53450559980).jpg",
+    "license": "Public domain",
+    "credit": "NPS / Patrick Myers",
+    "page": "https://commons.wikimedia.org/wiki/File:Snow_and_Sand_Patterns_on_Star_Dune_(53450559980).jpg"
+   }
+  },
+  {
+   "text": "Star Dune rises seven hundred and fifty feet.",
+   "claims": [
+    "c_star"
+   ],
+   "pop": {
+    "text": "750 FT",
+    "sub": "STAR DUNE",
+    "says": "seven hundred and fifty feet."
+   },
+   "image": {
+    "commons": "Great Sand Dunes National Park & Preserve (29941070041).jpg",
+    "license": "Public domain",
+    "credit": "NPS",
+    "page": "https://commons.wikimedia.org/wiki/File:Great_Sand_Dunes_National_Park_%26_Preserve_(29941070041).jpg"
+   }
+  },
+  {
+   "text": "On a summer afternoon, the sand can hit one hundred and fifty degrees Fahrenheit.",
+   "claims": [
+    "c_hot"
+   ],
+   "pop": {
+    "text": "150°F",
+    "sub": "SUMMER SAND",
+    "says": "one hundred and fifty degrees Fahrenheit."
+   },
+   "image": {
+    "commons": "Climbing a high dune, Great Sand Dunes National Park, 2009.jpg",
+    "license": "CC0",
+    "credit": "DimiTalen",
+    "page": "https://commons.wikimedia.org/wiki/File:Climbing_a_high_dune,_Great_Sand_Dunes_National_Park,_2009.jpg"
+   }
+  },
+  {
+   "text": "On a winter night, it can fall to twenty degrees below zero.",
+   "claims": [
+    "c_hot"
+   ],
+   "image": {
+    "commons": "Snow on Star Dune (47372458481).jpg",
+    "license": "Public domain",
+    "credit": "NPS / Patrick Myers",
+    "page": "https://commons.wikimedia.org/wiki/File:Snow_on_Star_Dune_(47372458481).jpg"
+   }
+  },
+  {
+   "text": "Yet just under the dry top few inches, the sand stays moist all year.",
+   "claims": [
+    "c_moist"
+   ],
+   "image": {
+    "commons": "Great Sand Dunes National Park and Preserve P1012949.jpg",
+    "license": "Public domain",
+    "credit": "National Park Service",
+    "page": "https://commons.wikimedia.org/wiki/File:Great_Sand_Dunes_National_Park_and_Preserve_P1012949.jpg"
+   }
+  },
+  {
+   "text": "That lets kangaroo rats and tiger beetles live here, and elk visit too.",
+   "claims": [
+    "c_life"
+   ],
+   "image": {
+    "commons": "Elk and Star Dune (49097789642).jpg",
+    "license": "Public domain",
+    "credit": "NPS / Patrick Myers",
+    "page": "https://commons.wikimedia.org/wiki/File:Elk_and_Star_Dune_(49097789642).jpg"
+   }
+  },
+  {
+   "text": "So remember: the tallest dunes in North America are here.",
+   "claims": [
+    "c_tallest"
+   ],
+   "tail": 1.2,
+   "image": {
+    "commons": "Star Dune and Crestone Peaks in Black and White (51940692315).jpg",
+    "license": "Public domain",
+    "credit": "NPS",
+    "page": "https://commons.wikimedia.org/wiki/File:Star_Dune_and_Crestone_Peaks_in_Black_and_White_(51940692315).jpg"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "nps_grsa",
+   "citation": "National Park Service, Great Sand Dunes National Park & Preserve, 'Natural Features & Ecosystems'",
+   "url": "https://www.nps.gov/grsa/learn/nature/naturalfeaturesandecosystems.htm",
+   "accessed": "2026-12-09"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c_tallest",
+   "text": "The dunefield with the tallest dunes in North America spreads across 30 square miles (78 sq km).",
+   "sources": [
+    "nps_grsa"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_star",
+   "text": "Star Dune is 750 ft (229 m).",
+   "sources": [
+    "nps_grsa"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_hot",
+   "text": "The sand surface can reach 150 F (65 C) on a summer afternoon, or drop to -20 F (-29 C) on a winter night.",
+   "sources": [
+    "nps_grsa"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_moist",
+   "text": "While the top few inches are often dry, the dunes are moist year-round, kept wet by ongoing precipitation.",
+   "sources": [
+    "nps_grsa"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_life",
+   "text": "This moisture lets species such as Ord's kangaroo rat and the Great Sand Dunes tiger beetle survive; many animals including elk visit.",
+   "sources": [
+    "nps_grsa"
+   ],
+   "note": "primary page"
+  }
+ ]
+}

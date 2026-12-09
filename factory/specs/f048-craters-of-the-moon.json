@@ -1,0 +1,203 @@
+{
+ "id": "f048-craters-of-the-moon",
+ "series": "STILL HERE",
+ "title": "Astronaut School on Earth",
+ "style": "kinetic",
+ "topic": "Craters of the Moon, Idaho: Apollo 14 astronauts studied volcanic geology on its lava fields in 1969",
+ "mood": "wonder",
+ "voice": "am_michael",
+ "lang": "en-us",
+ "move_offset": 5,
+ "cover": {
+  "scene": "s01",
+  "lines": [
+   "Before the Moon,",
+   "they studied here"
+  ]
+ },
+ "packaging": {
+  "first_frame_text": "Before the Moon, astronauts studied lava here",
+  "caption": "In August 1969 Apollo 14 astronauts Alan Shepard, Edgar Mitchell, Joe Engle and Eugene Cernan explored the lava fields of Craters of the Moon, Idaho, to learn volcanic geology before going to the Moon; only 850 lb of rock came back from six landings (NPS). NPS and NASA images (public domain), depth-animated. AI narration.",
+  "hashtags": [
+   "#cratersofthemoon",
+   "#idaho",
+   "#apollo",
+   "#nasa",
+   "#oddlight"
+  ],
+  "pinned_comment": "Sources: National Park Service, Craters of the Moon NM&P, 'Space Exploration Research and Astronaut Training' and park home page. Images: NPS (J. W. Frank, J. McIlrath), NASA/JSC and NASA/JPL, public domain. AI narration."
+ },
+ "shots": [
+  {
+   "text": "Before the Moon, astronauts studied lava here.",
+   "claims": [
+    "c_visit"
+   ],
+   "image": {
+    "commons": "Inferno Cone views at sunrise (36929766241).jpg",
+    "license": "Public domain",
+    "credit": "NPS / Jacob W. Frank",
+    "page": "https://commons.wikimedia.org/wiki/File:Inferno_Cone_views_at_sunrise_(36929766241).jpg"
+   }
+  },
+  {
+   "text": "Craters of the Moon, Idaho, has the largest young lava field in the lower forty-eight states.",
+   "claims": [
+    "c_field"
+   ],
+   "image": {
+    "commons": "North Crater Flow sunset (36900263842).jpg",
+    "license": "Public domain",
+    "credit": "NPS / Jacob W. Frank",
+    "page": "https://commons.wikimedia.org/wiki/File:North_Crater_Flow_sunset_(36900263842).jpg"
+   }
+  },
+  {
+   "text": "In August nineteen sixty-nine, four Apollo fourteen astronauts came here.",
+   "claims": [
+    "c_visit"
+   ],
+   "pop": {
+    "text": "AUG 1969",
+    "sub": "APOLLO 14 TEAM",
+    "says": "August nineteen sixty-nine,"
+   },
+   "image": {
+    "commons": "Spatter Cones at Sunrise from Inferno Cone (36882728306).jpg",
+    "license": "Public domain",
+    "credit": "NPS / Jacob W. Frank",
+    "page": "https://commons.wikimedia.org/wiki/File:Spatter_Cones_at_Sunrise_from_Inferno_Cone_(36882728306).jpg"
+   }
+  },
+  {
+   "text": "They were pilots, not geologists, and much of the Moon is covered in volcanic material.",
+   "claims": [
+    "c_why"
+   ],
+   "image": {
+    "commons": "North Crater Flow (36929265721).jpg",
+    "license": "Public domain",
+    "credit": "NPS / Jacob W. Frank",
+    "page": "https://commons.wikimedia.org/wiki/File:North_Crater_Flow_(36929265721).jpg"
+   }
+  },
+  {
+   "text": "Only eight hundred and fifty pounds of rock came back from six Moon landings.",
+   "claims": [
+    "c_850"
+   ],
+   "pop": {
+    "text": "850 LB",
+    "sub": "FROM SIX LANDINGS",
+    "says": "eight hundred and fifty pounds"
+   },
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/as14-64-9099/as14-64-9099~large.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JSC (Apollo 14)",
+    "page": "https://images.nasa.gov/details/as14-64-9099"
+   }
+  },
+  {
+   "text": "NASA has used it for space research for over fifty years.",
+   "claims": [
+    "c_nasa"
+   ],
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/PIA26501/PIA26501~large.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JPL",
+    "page": "https://images.nasa.gov/details/PIA26501"
+   }
+  },
+  {
+   "text": "And since twenty seventeen, it has been an International Dark Sky Park.",
+   "claims": [
+    "c_dark"
+   ],
+   "image": {
+    "commons": "Credit Judy McIlrath Night Sky 2 (52339296860).jpg",
+    "license": "Public domain",
+    "credit": "Judy McIlrath / NPS (Craters of the Moon)",
+    "page": "https://commons.wikimedia.org/wiki/File:Credit_Judy_McIlrath_Night_Sky_2_(52339296860).jpg"
+   }
+  },
+  {
+   "text": "So remember: before the Moon, astronauts studied lava here.",
+   "claims": [
+    "c_visit"
+   ],
+   "tail": 1.2,
+   "image": {
+    "commons": "Family on Inferno Cone (wide) (36930127801).jpg",
+    "license": "Public domain",
+    "credit": "NPS / Jacob W. Frank",
+    "page": "https://commons.wikimedia.org/wiki/File:Family_on_Inferno_Cone_(wide)_(36930127801).jpg"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "nps_crmo_nasa",
+   "citation": "National Park Service, Craters of the Moon NM&P, 'Space Exploration Research and Astronaut Training'",
+   "url": "https://www.nps.gov/crmo/learn/historyculture/space-exploration-research-and-astronaut-training.htm",
+   "accessed": "2026-12-09"
+  },
+  {
+   "id": "nps_crmo_home",
+   "citation": "National Park Service, Craters of the Moon National Monument & Preserve (home page)",
+   "url": "https://www.nps.gov/crmo/index.htm",
+   "accessed": "2026-12-09"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c_visit",
+   "text": "On August 22, 1969, Apollo 14 astronauts Alan Shepard, Edgar Mitchell, Joe Engle and Eugene Cernan came to Craters of the Moon, explored the lava landscape and learned the basics of volcanic geology in preparation for future trips to the moon.",
+   "sources": [
+    "nps_crmo_nasa"
+   ],
+   "note": "NPS page; the park FAQ notes this was a geology visit rather than formal training, so we say 'studied'"
+  },
+  {
+   "id": "c_field",
+   "text": "Craters of the Moon features the largest young lava field in the lower 48 states.",
+   "sources": [
+    "nps_crmo_home"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_why",
+   "text": "The astronauts were pilots and not geologists; much of the moon's surface is covered by volcanic materials.",
+   "sources": [
+    "nps_crmo_nasa"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_850",
+   "text": "Only a limited amount of material (850 pounds total in six moon landings) could be brought back, so it was important to pick the most valuable specimens.",
+   "sources": [
+    "nps_crmo_nasa"
+   ],
+   "note": "NPS page; image: NASA AS14-64-9099, boulders on the flank of Cone Crater, Apollo 14"
+  },
+  {
+   "id": "c_nasa",
+   "text": "For more than 50 years Craters of the Moon has served as a NASA space exploration research site.",
+   "sources": [
+    "nps_crmo_nasa"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_dark",
+   "text": "Craters of the Moon was designated an International Dark Sky Park in 2017.",
+   "sources": [
+    "nps_crmo_home"
+   ],
+   "note": "primary page"
+  }
+ ]
+}
