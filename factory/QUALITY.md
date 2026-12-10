@@ -22,13 +22,19 @@ Third watch: 2026-12-09, f047 Great Sand Dunes (35.7 s) and f048 Craters of the 
 - Confirmed: hook full-size and readable at frame 0; per-word captions consistent and outlined. Pop sub-labels not caught by the 2.5 s sampling.
 - [ ] Still ~5 s per image with 8 shots: use 10-12 shots per 70-95-word script (RUN_BRIEF updated).
 - [ ] f048 pacing slow (2.3 words/s) plus long loop tail and end card: shorten the tail/end card.
-- [ ] Colour grade solarises some photos (f047 magenta snow, blue aspens): tone the grade down or skip it on already-colourful images.
+- [x] Colour grade solarises some photos -> kinetic grade toned down to contrast 1.04 / saturation 1.06 (was 1.07 / 1.14), tools/factory/build.py, 2026-12-10.
 - [ ] Loop shot needs a visible subject (f048 ended on white sky); washed Moon photo (AS14-64-9099) and false-colour satellite map read as blank/UI.
 - [x] End card still near-black (fixed 2026-12-10, see above).
 
 Fourth watch: 2026-12-10, f049 magnetic pole (43.6 s).
 - Historic maps and portrait read well on phone; de Jode loop map has a clear subject.
-- [ ] Per-word caption size still varies ('IN EIGHTEEN' much smaller): find why some chunks shrink.
+- [x] Per-word caption size 'varies': not a bug; each chunk pops in from 55% scale for 90 ms and a still can catch it mid-pop.
 - [ ] Captions land on the subject (compass dial, hands): move the caption band when the subject is lower-middle, or pick images with clear lower thirds.
 - [ ] Generic stand-in images (blue ocean ISS frame under '55 km a year', brass compass for 'phone compass apps'): prefer on-topic images or say less.
 - [ ] Check the transition at about 2.5 s (map over portrait looked like a split layout).
+
+Fifth watch: 2026-12-10, f050 Ganymede (35.5 s), f051 Saturn hexagon (40.1 s).
+- Confirmed: end card now shows the wordmark and tagline (tagline a little dim).
+- [x] Near-blank beige/white frames (f051 opening PIA21611, ~12.5 s) -> new `flat` flag (luma std dev < 18) in find_images --check.
+- [ ] Thin vertical seam line in f051's hook frame: add a seam check (full-height dark/bright column) to the gate.
+- [ ] Off-topic CGI/data maps under key claims (f050 magnetic-field CGI, Galileo map screenshot under 'MORE WATER'): prefer photos; label graphics on screen.

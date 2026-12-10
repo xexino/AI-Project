@@ -222,7 +222,7 @@ def build(spec: dict, do_fetch: bool, depth_py: str | None) -> Path:
                       "speed": speed, "aligner": "whisper", "pronunciations": spec.get("pronunciations", {})},
         "visual": {"renderer": "threejs", "style": ("stills-2.5D kinetic (factory): fast cuts, punch-ins, pop captions" if kinetic else
                                                     "stills-2.5D v1 (factory): public-domain photographs, depth-displaced, LOOK_V1"),
-                   "grade": ({"grain": 0, "vignette": "PI/7", "contrast": 1.07, "saturation": 1.14, "bloom": 0.0} if kinetic else
+                   "grade": ({"grain": 0, "vignette": "PI/7", "contrast": 1.04, "saturation": 1.06, "bloom": 0.0} if kinetic else  # was 1.07/1.14: over-cooked already-vivid photos (QUALITY.md, f047)
                              {"grain": 0, "vignette": "PI/12", "contrast": 1.0, "saturation": 1.0, "bloom": 0.0})},
         "editorial_rules": {"phrase_once": not kinetic, "one_hero_per_beat": False},
         "captions": {"style": "kinetic" if kinetic else "plain"},

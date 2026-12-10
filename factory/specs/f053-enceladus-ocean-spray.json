@@ -1,0 +1,189 @@
+{
+ "id": "f053-enceladus-ocean-spray",
+ "series": "STILL HERE",
+ "title": "The Moon That Sprays Its Ocean",
+ "style": "kinetic",
+ "topic": "Enceladus: Saturn's icy moon sprays its subsurface ocean into space, feeding the E ring; Cassini sampled it",
+ "mood": "wonder",
+ "voice": "bf_emma",
+ "lang": "en-gb",
+ "move_offset": 4,
+ "cover": {
+  "scene": "s01",
+  "lines": [
+   "It sprays its ocean",
+   "into space"
+  ]
+ },
+ "packaging": {
+  "first_frame_text": "This moon sprays its hidden ocean into space",
+  "caption": "Saturn's moon Enceladus has geyser-like jets spewing water vapor and ice into space from an ocean beneath its frozen shell; the spray forms Saturn's E ring. Cassini samples show most of the chemical ingredients needed for life and likely hydrothermal vents (NASA). NASA/JPL Cassini images (public domain), depth-animated. AI narration.",
+  "hashtags": [
+   "#enceladus",
+   "#saturn",
+   "#space",
+   "#nasa",
+   "#oddlight"
+  ],
+  "pinned_comment": "Source: NASA Science, 'Enceladus'. Images: NASA/JPL/Space Science Institute (Cassini), public domain. AI narration."
+ },
+ "shots": [
+  {
+   "text": "This moon sprays its hidden ocean into space.",
+   "claims": [
+    "c_spray"
+   ],
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/PIA08921/PIA08921~orig.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JPL/Space Science Institute",
+    "page": "https://images.nasa.gov/details/PIA08921"
+   }
+  },
+  {
+   "text": "It's Enceladus, a small icy moon of Saturn, about as wide as Arizona.",
+   "claims": [
+    "c_size"
+   ],
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/PIA06190/PIA06190~orig.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JPL/Space Science Institute",
+    "page": "https://images.nasa.gov/details/PIA06190"
+   }
+  },
+  {
+   "text": "Jets of water vapor and ice burst through its frozen shell.",
+   "claims": [
+    "c_spray"
+   ],
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/PIA10352/PIA10352~orig.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JPL/Space Science Institute",
+    "page": "https://images.nasa.gov/details/PIA10352"
+   }
+  },
+  {
+   "text": "The spray forms one of Saturn's rings, the E ring.",
+   "claims": [
+    "c_ring"
+   ],
+   "pop": {
+    "text": "E RING",
+    "sub": "MADE BY ONE MOON",
+    "says": "the E ring."
+   },
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/PIA17171/PIA17171~orig.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JPL-Caltech/Space Science Institute",
+    "page": "https://images.nasa.gov/details/PIA17171"
+   }
+  },
+  {
+   "text": "Samples of the spray show most of the chemical ingredients needed for life.",
+   "claims": [
+    "c_life"
+   ],
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/PIA21326/PIA21326~orig.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JPL/Space Science Institute",
+    "page": "https://images.nasa.gov/details/PIA21326"
+   }
+  },
+  {
+   "text": "And likely hydrothermal vents in its ocean.",
+   "claims": [
+    "c_life"
+   ],
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/PIA11686/PIA11686~large.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JPL/Space Science Institute",
+    "page": "https://images.nasa.gov/details/PIA11686"
+   }
+  },
+  {
+   "text": "It's the most reflective body in the solar system, and about three hundred and thirty degrees below zero Fahrenheit.",
+   "claims": [
+    "c_cold"
+   ],
+   "pop": {
+    "text": "330°F",
+    "sub": "BELOW ZERO",
+    "says": "three hundred and thirty degrees below zero"
+   },
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/PIA06189/PIA06189~orig.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JPL/Space Science Institute",
+    "page": "https://images.nasa.gov/details/PIA06189"
+   }
+  },
+  {
+   "text": "So remember: this moon sprays its hidden ocean into space.",
+   "claims": [
+    "c_spray"
+   ],
+   "tail": 1.0,
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/PIA08921/PIA08921~orig.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JPL/Space Science Institute",
+    "page": "https://images.nasa.gov/details/PIA08921"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "nasa_enc",
+   "citation": "NASA Science, 'Enceladus'",
+   "url": "https://science.nasa.gov/saturn/moons/enceladus/",
+   "accessed": "2026-12-10"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c_spray",
+   "text": "Enceladus has geyser-like jets spewing water vapor and ice particles into space; it sprays its ocean (beneath its frozen shell) out into space where spacecraft can sample it.",
+   "sources": [
+    "nasa_enc"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_size",
+   "text": "Saturn's moon Enceladus is a small, icy world, about as wide as Arizona.",
+   "sources": [
+    "nasa_enc"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_ring",
+   "text": "Its spray of icy particles spreads out around its orbit, circling the planet to form Saturn's E ring.",
+   "sources": [
+    "nasa_enc"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_life",
+   "text": "Samples show Enceladus has most of the chemical ingredients needed for life, and likely hydrothermal vents releasing hot, mineral-rich water into its ocean.",
+   "sources": [
+    "nasa_enc"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_cold",
+   "text": "Enceladus is the most reflective body in the solar system; its surface temperature is about -330 F (-201 C).",
+   "sources": [
+    "nasa_enc"
+   ],
+   "note": "primary page"
+  }
+ ]
+}

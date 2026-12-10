@@ -59,11 +59,11 @@ True things that feel impossible, documented by USGS/NASA/NOAA/NPS/USFS/Smithson
 - [x] Ganymede, Jupiter's moon, is bigger than Mercury (NASA) -> f050
 - [x] Saturn's north pole has a six-sided jet stream (NASA) -> f051
 - [ ] Europa may hide more water than Earth's oceans (NASA)
-- [ ] Io, the most volcanic world in the solar system (NASA)
+- [x] Io, the most volcanic world in the solar system (NASA) -> f052
 - [ ] The Sun's light takes about eight minutes to reach Earth (NASA)
 - [ ] Mercury's day lasts longer than its year? check NASA Mercury facts first (NASA)
 - [ ] Titan has lakes and seas of liquid methane (NASA)
-- [ ] Enceladus sprays water into space from its south pole (NASA)
+- [x] Enceladus sprays water into space from its south pole (NASA) -> f053
 - [ ] Neptune's winds are the fastest in the solar system (NASA)
 - [ ] Uranus spins on its side (NASA)
 

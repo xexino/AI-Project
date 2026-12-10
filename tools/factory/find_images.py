@@ -28,7 +28,8 @@ def brightness(url: str) -> dict:
       dark          > 60 % near-black pixels (can fail the black-segment QC)
       washed        mean luma > 225 (blown-out frame)
       black-border  > 8 % of columns or rows at an edge are pure black (raw orbiter strips, letterboxing)
-      panel-split   a uniform near-white/near-black stripe inside the picture (multi-panel composites)"""
+      panel-split   a uniform near-white/near-black stripe inside the picture (multi-panel composites)
+      flat          luma spread (std dev) < 18: near-blank beige/white/grey frames (f051 watch)"""
     try:
         import io
         from PIL import Image
@@ -48,8 +49,11 @@ def brightness(url: str) -> dict:
         border = round(100 * max(edge_run(col), edge_run(row)) / W)
         flat = lambda line: (max(line) - min(line) < 12) and (min(line) > 225 or max(line) < 14)
         split = any(flat(col[x]) for x in range(int(W * 0.2), int(W * 0.8))) or any(flat(row[y]) for y in range(int(H * 0.2), int(H * 0.8)))
-        flags = [f for f, on in (("dark", dark > 60), ("washed", luma > 225), ("black-border", border > 8), ("panel-split", split)) if on]
-        return {"luma": luma, "dark": dark, "border": border, "flags": flags}
+        mean = sum(i * c for i, c in enumerate(h)) / n
+        sd = (sum(c * (i - mean) ** 2 for i, c in enumerate(h)) / n) ** 0.5     # low spread = flat beige/white/grey frame
+        flags = [f for f, on in (("dark", dark > 60), ("washed", luma > 225), ("black-border", border > 8), ("panel-split", split),
+                                 ("flat", sd < 18)) if on]
+        return {"luma": luma, "dark": dark, "border": border, "sd": round(sd), "flags": flags}
     except Exception:
         return {}
 

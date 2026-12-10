@@ -1,0 +1,201 @@
+{
+ "id": "f052-io-volcanoes",
+ "series": "STILL HERE",
+ "title": "The Most Volcanic World",
+ "style": "kinetic",
+ "topic": "Io: Jupiter's moon with hundreds of volcanoes, lava fountains dozens of miles high, squeezed by Jupiter, Europa and Ganymede",
+ "mood": "tense",
+ "voice": "am_michael",
+ "lang": "en-us",
+ "move_offset": 2,
+ "cover": {
+  "scene": "s01",
+  "lines": [
+   "The most",
+   "volcanic world"
+  ]
+ },
+ "packaging": {
+  "first_frame_text": "The most volcanic world in our solar system",
+  "caption": "Jupiter's moon Io is the most volcanically active world in the solar system, with hundreds of volcanoes, some erupting lava fountains dozens of miles high. It is caught in a tug-of-war between Jupiter's gravity and pulls from Europa and Ganymede (NASA). NASA Juno and Galileo images (public domain; shot 7 is an infrared data graphic), depth-animated. AI narration.",
+  "hashtags": [
+   "#io",
+   "#jupiter",
+   "#volcano",
+   "#nasa",
+   "#oddlight"
+  ],
+  "pinned_comment": "Source: NASA Science, 'Io'. Images: NASA/JPL (Galileo), NASA/JPL-Caltech/SwRI/MSSS (Juno), public domain; shot 7 is a Juno JIRAM infrared graphic of the lava lake Chors Patera. AI narration."
+ },
+ "shots": [
+  {
+   "text": "The most volcanic world in our solar system.",
+   "claims": [
+    "c_most"
+   ],
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/PIA26522/PIA26522~large.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JPL-Caltech/SwRI/MSSS",
+    "page": "https://images.nasa.gov/details/PIA26522"
+   }
+  },
+  {
+   "text": "It's Io, a moon of Jupiter, with hundreds of volcanoes.",
+   "claims": [
+    "c_most"
+   ],
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/PIA03530/PIA03530~orig.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JPL",
+    "page": "https://images.nasa.gov/details/PIA03530"
+   }
+  },
+  {
+   "text": "Some erupt lava fountains dozens of miles high.",
+   "claims": [
+    "c_most"
+   ],
+   "pop": {
+    "text": "MILES HIGH",
+    "sub": "LAVA FOUNTAINS",
+    "says": "lava fountains dozens of miles high."
+   },
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/PIA02564/PIA02564~orig.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JPL",
+    "page": "https://images.nasa.gov/details/PIA02564"
+   }
+  },
+  {
+   "text": "Io is caught in a tug-of-war between Jupiter's massive gravity,",
+   "claims": [
+    "c_tug"
+   ],
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/PIA00375/PIA00375~orig.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JPL",
+    "page": "https://images.nasa.gov/details/PIA00375"
+   }
+  },
+  {
+   "text": "and precisely timed pulls from two other moons, Europa and Ganymede.",
+   "claims": [
+    "c_tug"
+   ],
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/PIA00710/PIA00710~orig.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JPL",
+    "page": "https://images.nasa.gov/details/PIA00710"
+   }
+  },
+  {
+   "text": "At times its volcanoes are so powerful that large telescopes on Earth can see them.",
+   "claims": [
+    "c_seen"
+   ],
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/PIA03529/PIA03529~orig.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JPL",
+    "page": "https://images.nasa.gov/details/PIA03529"
+   }
+  },
+  {
+   "text": "It even has lakes of molten lava on its surface.",
+   "claims": [
+    "c_lakes"
+   ],
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/PIA26371/PIA26371~large.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JPL-Caltech/SwRI/ASI/INAF/JIRAM",
+    "page": "https://images.nasa.gov/details/PIA26371"
+   }
+  },
+  {
+   "text": "Voyager one spotted the first signs of its volcanoes in nineteen seventy-nine.",
+   "claims": [
+    "c_voyager"
+   ],
+   "pop": {
+    "text": "1979",
+    "sub": "VOYAGER 1",
+    "says": "nineteen seventy-nine."
+   },
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/PIA02547/PIA02547~orig.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JPL",
+    "page": "https://images.nasa.gov/details/PIA02547"
+   }
+  },
+  {
+   "text": "So remember: the most volcanic world in our solar system.",
+   "claims": [
+    "c_most"
+   ],
+   "tail": 1.0,
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/PIA26522/PIA26522~large.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JPL-Caltech/SwRI/MSSS",
+    "page": "https://images.nasa.gov/details/PIA26522"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "nasa_io",
+   "citation": "NASA Science, 'Io'",
+   "url": "https://science.nasa.gov/jupiter/jupiter-moons/io/",
+   "accessed": "2026-12-10"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c_most",
+   "text": "Jupiter's moon Io is the most volcanically active world in the solar system, with hundreds of volcanoes, some erupting lava fountains dozens of miles high.",
+   "sources": [
+    "nasa_io"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_tug",
+   "text": "Io is caught in a tug-of-war between Jupiter's massive gravity and the precisely timed pulls from two neighboring moons, Europa and Ganymede.",
+   "sources": [
+    "nasa_io"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_seen",
+   "text": "Io's volcanoes are at times so powerful that they are seen with large telescopes on Earth.",
+   "sources": [
+    "nasa_io"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_lakes",
+   "text": "Io has lakes of molten silicate lava on its surface.",
+   "sources": [
+    "nasa_io"
+   ],
+   "note": "NASA page; image is a Juno infrared graphic of the lava lake Chors Patera (PIA26371)"
+  },
+  {
+   "id": "c_voyager",
+   "text": "Voyager 1 spotted the first signs of Io's powerful volcanism in 1979.",
+   "sources": [
+    "nasa_io"
+   ],
+   "note": "primary page"
+  }
+ ]
+}
