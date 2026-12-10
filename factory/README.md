@@ -55,3 +55,4 @@ Rendered by GitHub Actions from `factory/specs` (code branches). AI narration; p
 | [f049-magnetic-pole-moves.mp4](f049-magnetic-pole-moves.mp4) | The North Pole That Wanders | 43.6 s | 25/25 |
 | [f050-ganymede-bigger-than-mercury.mp4](f050-ganymede-bigger-than-mercury.mp4) | The Moon Bigger Than a Planet | 35.5 s | 25/25 |
 | [f051-saturn-hexagon.mp4](f051-saturn-hexagon.mp4) | A Hexagon on Saturn | 40.1 s | 25/25 |
+| [f052-io-volcanoes.mp4](f052-io-volcanoes.mp4) | The Most Volcanic World | 41.5 s | 25/25 |

@@ -1,0 +1,64 @@
+{
+ "id": "f052-io-volcanoes",
+ "title": "The Most Volcanic World",
+ "series": "STILL HERE",
+ "duration_s": 41.5,
+ "qc": "25/25",
+ "packaging": {
+  "first_frame_text": "The most volcanic world in our solar system",
+  "caption": "Jupiter's moon Io is the most volcanically active world in the solar system, with hundreds of volcanoes, some erupting lava fountains dozens of miles high. It is caught in a tug-of-war between Jupiter's gravity and pulls from Europa and Ganymede (NASA). NASA Juno and Galileo images (public domain; shot 7 is an infrared data graphic), depth-animated. AI narration.",
+  "hashtags": [
+   "#io",
+   "#jupiter",
+   "#volcano",
+   "#nasa",
+   "#oddlight"
+  ],
+  "pinned_comment": "Source: NASA Science, 'Io'. Images: NASA/JPL (Galileo), NASA/JPL-Caltech/SwRI/MSSS (Juno), public domain; shot 7 is a Juno JIRAM infrared graphic of the lava lake Chors Patera. AI narration."
+ },
+ "ai_disclosure": "AI narration voice (Kokoro). Public-domain photographs, depth-animated: not original footage.",
+ "film": null,
+ "image_credits": [
+  "NASA/JPL",
+  "NASA/JPL-Caltech/SwRI/ASI/INAF/JIRAM",
+  "NASA/JPL-Caltech/SwRI/MSSS"
+ ],
+ "sources": [
+  {
+   "citation": "NASA Science, 'Io'",
+   "url": "https://science.nasa.gov/jupiter/jupiter-moons/io/"
+  }
+ ],
+ "claims": [
+  {
+   "text": "Jupiter's moon Io is the most volcanically active world in the solar system, with hundreds of volcanoes, some erupting lava fountains dozens of miles high.",
+   "sources": [
+    "nasa_io"
+   ]
+  },
+  {
+   "text": "Io is caught in a tug-of-war between Jupiter's massive gravity and the precisely timed pulls from two neighboring moons, Europa and Ganymede.",
+   "sources": [
+    "nasa_io"
+   ]
+  },
+  {
+   "text": "Io's volcanoes are at times so powerful that they are seen with large telescopes on Earth.",
+   "sources": [
+    "nasa_io"
+   ]
+  },
+  {
+   "text": "Io has lakes of molten silicate lava on its surface.",
+   "sources": [
+    "nasa_io"
+   ]
+  },
+  {
+   "text": "Voyager 1 spotted the first signs of Io's powerful volcanism in 1979.",
+   "sources": [
+    "nasa_io"
+   ]
+  }
+ ]
+}
