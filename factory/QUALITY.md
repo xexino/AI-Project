@@ -8,7 +8,7 @@ First watch: 2026-12-08, f044 pronghorn + f046 Venus (frames via `tools/factory/
 - [ ] Stills hold 5+ s and repeat: about 3 s per image, no repeats before the loop shot.
 - [ ] Per-word captions vary in size and sit over busy images or the subject: one size >= 64 px with outline/pill, lower-middle safe area.
 - [ ] Image QC: reject multi-panel/composite pictures (f046 frame 0 showed two half-planets split by a white bar), soft upscales, and crops that cut the subject (headless/legs-only pronghorn).
-- [ ] End card nearly black, 'oddlight' unreadable: make it high-contrast for >= 2 s or drop it.
+- [x] End card nearly black, 'oddlight' unreadable -> root cause: 1.6 s card with timings built for 3+ s (wordmark finished fading in as the fade-out began). Timings now scale with card length (engine/three/builtin/endcard.js, 2026-12-10).
 - [x] Pop sub-labels too small -> KBigSub 76 -> 96 px (2026-12-09).
 - Can't be judged from stills: motion, audio sync, voice quality. Loudness OK (-14.3 to -14.7 LUFS).
 
@@ -24,4 +24,11 @@ Third watch: 2026-12-09, f047 Great Sand Dunes (35.7 s) and f048 Craters of the 
 - [ ] f048 pacing slow (2.3 words/s) plus long loop tail and end card: shorten the tail/end card.
 - [ ] Colour grade solarises some photos (f047 magenta snow, blue aspens): tone the grade down or skip it on already-colourful images.
 - [ ] Loop shot needs a visible subject (f048 ended on white sky); washed Moon photo (AS14-64-9099) and false-colour satellite map read as blank/UI.
-- [ ] End card still near-black and unreadable (open).
+- [x] End card still near-black (fixed 2026-12-10, see above).
+
+Fourth watch: 2026-12-10, f049 magnetic pole (43.6 s).
+- Historic maps and portrait read well on phone; de Jode loop map has a clear subject.
+- [ ] Per-word caption size still varies ('IN EIGHTEEN' much smaller): find why some chunks shrink.
+- [ ] Captions land on the subject (compass dial, hands): move the caption band when the subject is lower-middle, or pick images with clear lower thirds.
+- [ ] Generic stand-in images (blue ocean ISS frame under '55 km a year', brass compass for 'phone compass apps'): prefer on-topic images or say less.
+- [ ] Check the transition at about 2.5 s (map over portrait looked like a split layout).

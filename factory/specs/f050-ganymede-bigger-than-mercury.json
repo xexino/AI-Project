@@ -1,0 +1,193 @@
+{
+ "id": "f050-ganymede-bigger-than-mercury",
+ "series": "STILL HERE",
+ "title": "The Moon Bigger Than a Planet",
+ "style": "kinetic",
+ "topic": "Ganymede: the largest moon in the solar system, bigger than Mercury and Pluto, with its own magnetic field and a likely hidden ocean",
+ "mood": "wonder",
+ "voice": "af_heart",
+ "lang": "en-us",
+ "move_offset": 4,
+ "cover": {
+  "scene": "s01",
+  "lines": [
+   "A moon bigger",
+   "than a planet"
+  ]
+ },
+ "packaging": {
+  "first_frame_text": "This moon is bigger than the planet Mercury",
+  "caption": "Ganymede, Jupiter's icy moon, is the largest moon in our solar system, bigger than Mercury and Pluto. It is the only moon known to have its own magnetic field, and there is strong evidence of an underground saltwater ocean that may hold more water than all of Earth's surface water (NASA). NASA Galileo and Juno images (public domain; one NASA illustration), depth-animated. AI narration.",
+  "hashtags": [
+   "#ganymede",
+   "#jupiter",
+   "#space",
+   "#nasa",
+   "#oddlight"
+  ],
+  "pinned_comment": "Source: NASA Science, 'Ganymede'. Images: NASA/JPL (Galileo), NASA/JPL-Caltech/SwRI/MSSS (Juno), public domain; shot 4 is a NASA illustration of the Jupiter-Ganymede magnetic connection; shots 5-8 show surface views, not auroras or the interior. AI narration."
+ },
+ "shots": [
+  {
+   "text": "This moon is bigger than the planet Mercury.",
+   "claims": [
+    "c_big"
+   ],
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/PIA24681/PIA24681~orig.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JPL-Caltech/SwRI/MSSS",
+    "page": "https://images.nasa.gov/details/PIA24681"
+   }
+  },
+  {
+   "text": "It's Ganymede, Jupiter's icy moon, the largest in our solar system.",
+   "claims": [
+    "c_big"
+   ],
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/PIA02279/PIA02279~orig.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JPL",
+    "page": "https://images.nasa.gov/details/PIA02279"
+   }
+  },
+  {
+   "text": "It's bigger than Mercury, and bigger than the dwarf planet Pluto.",
+   "claims": [
+    "c_big"
+   ],
+   "pop": {
+    "text": "BIGGER",
+    "sub": "THAN MERCURY AND PLUTO",
+    "says": "bigger than the dwarf planet Pluto."
+   },
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/PIA00498/PIA00498~orig.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JPL",
+    "page": "https://images.nasa.gov/details/PIA00498"
+   }
+  },
+  {
+   "text": "It's the only moon known to have its own magnetic field.",
+   "claims": [
+    "c_mag"
+   ],
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/PIA25724/PIA25724~large.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JPL-Caltech/SwRI",
+    "page": "https://images.nasa.gov/details/PIA25724"
+   }
+  },
+  {
+   "text": "That field makes auroras, glowing ribbons that circle its poles.",
+   "claims": [
+    "c_mag"
+   ],
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/PIA02252/PIA02252~orig.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JPL",
+    "page": "https://images.nasa.gov/details/PIA02252"
+   }
+  },
+  {
+   "text": "Beneath the ice, there's strong evidence of a saltwater ocean.",
+   "claims": [
+    "c_ocean"
+   ],
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/PIA00276/PIA00276~orig.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JPL",
+    "page": "https://images.nasa.gov/details/PIA00276"
+   }
+  },
+  {
+   "text": "It may hold more water than all of Earth's surface water.",
+   "claims": [
+    "c_ocean"
+   ],
+   "pop": {
+    "text": "MORE WATER",
+    "sub": "THAN EARTH'S SURFACE",
+    "says": "more water than all of Earth's surface water."
+   },
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/PIA05077/PIA05077~orig.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JPL",
+    "page": "https://images.nasa.gov/details/PIA05077"
+   }
+  },
+  {
+   "text": "Ice and ocean might even be stacked in layers, like a club sandwich.",
+   "claims": [
+    "c_layers"
+   ],
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/PIA00279/PIA00279~orig.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JPL",
+    "page": "https://images.nasa.gov/details/PIA00279"
+   }
+  },
+  {
+   "text": "So remember: this moon is bigger than the planet Mercury.",
+   "claims": [
+    "c_big"
+   ],
+   "tail": 1.0,
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/PIA24681/PIA24681~orig.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JPL-Caltech/SwRI/MSSS",
+    "page": "https://images.nasa.gov/details/PIA24681"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "nasa_gany",
+   "citation": "NASA Science, 'Ganymede'",
+   "url": "https://science.nasa.gov/jupiter/jupiter-moons/ganymede/",
+   "accessed": "2026-12-10"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c_big",
+   "text": "Jupiter's icy moon Ganymede is the largest moon in our solar system, even bigger than the planet Mercury and the dwarf planet Pluto.",
+   "sources": [
+    "nasa_gany"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_mag",
+   "text": "Ganymede is the only moon known to have its own magnetic field, which causes auroras, bright ribbons of glowing gas, that circle the moon's poles.",
+   "sources": [
+    "nasa_gany"
+   ],
+   "note": "NASA page; shot 4 image is a NASA illustration (PIA25724)"
+  },
+  {
+   "id": "c_ocean",
+   "text": "There is strong evidence that Ganymede has an underground saltwater ocean that may hold more water than all the water on Earth's surface.",
+   "sources": [
+    "nasa_gany"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_layers",
+   "text": "It might even have ice and oceans stacked up in several layers like a club sandwich.",
+   "sources": [
+    "nasa_gany"
+   ],
+   "note": "primary page"
+  }
+ ]
+}

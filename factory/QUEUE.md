@@ -56,6 +56,17 @@ True things that feel impossible, documented by USGS/NASA/NOAA/NPS/USFS/Smithson
 - [x] Earth's magnetic north pole is on the move (NOAA NCEI) -> f049
 - [ ] Mammoth Hot Springs builds new travertine terraces constantly (NPS) (thin: the NPS hot-springs page has no Mammoth facts; Mammoth pages 404)
 
+- [x] Ganymede, Jupiter's moon, is bigger than Mercury (NASA) -> f050
+- [x] Saturn's north pole has a six-sided jet stream (NASA) -> f051
+- [ ] Europa may hide more water than Earth's oceans (NASA)
+- [ ] Io, the most volcanic world in the solar system (NASA)
+- [ ] The Sun's light takes about eight minutes to reach Earth (NASA)
+- [ ] Mercury's day lasts longer than its year? check NASA Mercury facts first (NASA)
+- [ ] Titan has lakes and seas of liquid methane (NASA)
+- [ ] Enceladus sprays water into space from its south pole (NASA)
+- [ ] Neptune's winds are the fastest in the solar system (NASA)
+- [ ] Uranus spins on its side (NASA)
+
 ## football
 Facts only from governing bodies (The FA, IFAB, FIFA, national FAs) or peer-reviewed work; images only PD/CC0 (check the
 Commons licence field: most player photos are CC BY-SA and NOT allowed; pre-1900 engravings, annuals and match notices are).

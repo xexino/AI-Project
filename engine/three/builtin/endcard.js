@@ -20,7 +20,10 @@ export async function build({ dur, params = {} }) {
     g.fillStyle = gr; g.beginPath(); g.arc(cx, cy, r * 3.2, 0, Math.PI * 2); g.fill(); };
   return { renderer: { domElement: cv }, render(t) {
     g.fillStyle = P.colors.bg; g.fillRect(0, 0, W, H);
-    const word = ease((t - 0.25) / 0.8), tag = ease((t - 0.9) / 0.7), src = ease((t - 1.2) / 0.6), out = 1 - ease((t - (dur - 0.45)) / 0.45);
+    // Timings scale down for short cards (the factory's is 1.6 s): unscaled, the wordmark finished fading in just as the
+    // fade-out began, so short cards rendered near-black. Cards >= 3.2 s keep the original timing.
+    const k = Math.min(1, dur / 3.2);
+    const word = ease((t - 0.25 * k) / (0.8 * k)), tag = ease((t - 0.9 * k) / (0.7 * k)), src = ease((t - 1.2 * k) / (0.6 * k)), out = 1 - ease((t - (dur - 0.45 * k)) / (0.45 * k));
     glow(size * 0.11 * (1 + 0.04 * Math.sin(t * 3)), out);
     g.globalAlpha = word * out; g.fillStyle = P.colors.text; g.font = `${size}px OLDisplay`; g.textBaseline = 'alphabetic';
     g.fillText(left, x0, baseY); g.fillText(dotless, x0 + wl, baseY); g.fillText(right, x0 + wl + wi, baseY);

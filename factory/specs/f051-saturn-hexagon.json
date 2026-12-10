@@ -1,0 +1,193 @@
+{
+ "id": "f051-saturn-hexagon",
+ "series": "STILL HERE",
+ "title": "A Hexagon on Saturn",
+ "style": "kinetic",
+ "topic": "Saturn's north polar hexagon: a six-sided jet stream about 20,000 miles across with 200 mph winds and a storm at its centre",
+ "mood": "wonder",
+ "voice": "bm_george",
+ "lang": "en-gb",
+ "move_offset": 6,
+ "cover": {
+  "scene": "s01",
+  "lines": [
+   "A hexagon",
+   "on Saturn"
+  ]
+ },
+ "packaging": {
+  "first_frame_text": "Saturn has a hexagon at its north pole",
+  "caption": "Saturn's north pole has a six-sided jet stream about 20,000 miles (30,000 km) across, with 200 mph winds and a massive rotating storm at its centre. Voyager first noticed it; Cassini later observed it closely (NASA). NASA Voyager and Cassini images (public domain), depth-animated. AI narration.",
+  "hashtags": [
+   "#saturn",
+   "#hexagon",
+   "#space",
+   "#nasa",
+   "#oddlight"
+  ],
+  "pinned_comment": "Source: NASA Science, 'Saturn: Facts'. Images: NASA/JPL-Caltech/Space Science Institute (Cassini) and NASA/JPL (Voyager 2), public domain. Some Cassini views are false colour or infrared. AI narration."
+ },
+ "shots": [
+  {
+   "text": "Saturn has a hexagon at its north pole.",
+   "claims": [
+    "c_hex"
+   ],
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/PIA21611/PIA21611~orig.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JPL-Caltech/Space Science Institute",
+    "page": "https://images.nasa.gov/details/PIA21611"
+   }
+  },
+  {
+   "text": "It's a six-sided jet stream, swirling around the pole.",
+   "claims": [
+    "c_hex"
+   ],
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/PIA09186/PIA09186~large.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JPL",
+    "page": "https://images.nasa.gov/details/PIA09186"
+   }
+  },
+  {
+   "text": "It spans about twenty thousand miles across.",
+   "claims": [
+    "c_size"
+   ],
+   "pop": {
+    "text": "20,000 MILES",
+    "sub": "ACROSS",
+    "says": "about twenty thousand miles across."
+   },
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/PIA11682/PIA11682~orig.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JPL",
+    "page": "https://images.nasa.gov/details/PIA11682"
+   }
+  },
+  {
+   "text": "Its winds blow at about two hundred miles per hour.",
+   "claims": [
+    "c_size"
+   ],
+   "pop": {
+    "text": "200 MPH",
+    "sub": "HEXAGON WINDS",
+    "says": "about two hundred miles per hour."
+   },
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/PIA14945/PIA14945~orig.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JPL",
+    "page": "https://images.nasa.gov/details/PIA14945"
+   }
+  },
+  {
+   "text": "And at its centre spins a massive storm.",
+   "claims": [
+    "c_size"
+   ],
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/PIA17145/PIA17145~orig.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JPL",
+    "page": "https://images.nasa.gov/details/PIA17145"
+   }
+  },
+  {
+   "text": "The twin Voyager spacecraft were the first to notice it.",
+   "claims": [
+    "c_voyager"
+   ],
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/PIA01376/PIA01376~orig.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JPL",
+    "page": "https://images.nasa.gov/details/PIA01376"
+   }
+  },
+  {
+   "text": "Later, NASA's Cassini spacecraft studied it up close.",
+   "claims": [
+    "c_voyager"
+   ],
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/PIA14652/PIA14652~orig.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JPL",
+    "page": "https://images.nasa.gov/details/PIA14652"
+   }
+  },
+  {
+   "text": "Near its equator, Saturn's upper winds reach one thousand six hundred feet per second.",
+   "claims": [
+    "c_winds"
+   ],
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/PIA00024/PIA00024~orig.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JPL",
+    "page": "https://images.nasa.gov/details/PIA00024"
+   }
+  },
+  {
+   "text": "So remember: Saturn has a hexagon at its north pole.",
+   "claims": [
+    "c_hex"
+   ],
+   "tail": 1.0,
+   "image": {
+    "url": "https://images-assets.nasa.gov/image/PIA14944/PIA14944~orig.jpg",
+    "license": "Public domain (NASA)",
+    "credit": "NASA/JPL",
+    "page": "https://images.nasa.gov/details/PIA14944"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "nasa_sat",
+   "citation": "NASA Science, 'Saturn: Facts'",
+   "url": "https://science.nasa.gov/saturn/facts/",
+   "accessed": "2026-12-10"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c_hex",
+   "text": "Saturn's north pole has a six-sided jet stream, a hexagon-shaped pattern.",
+   "sources": [
+    "nasa_sat"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_size",
+   "text": "Spanning about 20,000 miles (30,000 km) across, the hexagon is a wavy jet stream of 200-mile-per-hour winds with a massive, rotating storm at the center.",
+   "sources": [
+    "nasa_sat"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_voyager",
+   "text": "The hexagon was first noticed in images from the twin Voyager spacecraft in the early 1980s, and later observed more closely by Cassini.",
+   "sources": [
+    "nasa_sat"
+   ],
+   "note": "primary page"
+  },
+  {
+   "id": "c_winds",
+   "text": "Winds in Saturn's upper atmosphere reach 1,600 feet per second (500 m/s) in the equatorial region.",
+   "sources": [
+    "nasa_sat"
+   ],
+   "note": "primary page"
+  }
+ ]
+}
