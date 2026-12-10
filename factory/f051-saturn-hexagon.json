@@ -1,0 +1,57 @@
+{
+ "id": "f051-saturn-hexagon",
+ "title": "A Hexagon on Saturn",
+ "series": "STILL HERE",
+ "duration_s": 40.1,
+ "qc": "25/25",
+ "packaging": {
+  "first_frame_text": "Saturn has a hexagon at its north pole",
+  "caption": "Saturn's north pole has a six-sided jet stream about 20,000 miles (30,000 km) across, with 200 mph winds and a massive rotating storm at its centre. Voyager first noticed it; Cassini later observed it closely (NASA). NASA Voyager and Cassini images (public domain), depth-animated. AI narration.",
+  "hashtags": [
+   "#saturn",
+   "#hexagon",
+   "#space",
+   "#nasa",
+   "#oddlight"
+  ],
+  "pinned_comment": "Source: NASA Science, 'Saturn: Facts'. Images: NASA/JPL-Caltech/Space Science Institute (Cassini) and NASA/JPL (Voyager 2), public domain. Some Cassini views are false colour or infrared. AI narration."
+ },
+ "ai_disclosure": "AI narration voice (Kokoro). Public-domain photographs, depth-animated: not original footage.",
+ "film": null,
+ "image_credits": [
+  "NASA/JPL",
+  "NASA/JPL-Caltech/Space Science Institute"
+ ],
+ "sources": [
+  {
+   "citation": "NASA Science, 'Saturn: Facts'",
+   "url": "https://science.nasa.gov/saturn/facts/"
+  }
+ ],
+ "claims": [
+  {
+   "text": "Saturn's north pole has a six-sided jet stream, a hexagon-shaped pattern.",
+   "sources": [
+    "nasa_sat"
+   ]
+  },
+  {
+   "text": "Spanning about 20,000 miles (30,000 km) across, the hexagon is a wavy jet stream of 200-mile-per-hour winds with a massive, rotating storm at the center.",
+   "sources": [
+    "nasa_sat"
+   ]
+  },
+  {
+   "text": "The hexagon was first noticed in images from the twin Voyager spacecraft in the early 1980s, and later observed more closely by Cassini.",
+   "sources": [
+    "nasa_sat"
+   ]
+  },
+  {
+   "text": "Winds in Saturn's upper atmosphere reach 1,600 feet per second (500 m/s) in the equatorial region.",
+   "sources": [
+    "nasa_sat"
+   ]
+  }
+ ]
+}

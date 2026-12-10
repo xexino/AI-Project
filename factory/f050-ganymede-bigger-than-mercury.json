@@ -1,0 +1,58 @@
+{
+ "id": "f050-ganymede-bigger-than-mercury",
+ "title": "The Moon Bigger Than a Planet",
+ "series": "STILL HERE",
+ "duration_s": 35.5,
+ "qc": "25/25",
+ "packaging": {
+  "first_frame_text": "This moon is bigger than the planet Mercury",
+  "caption": "Ganymede, Jupiter's icy moon, is the largest moon in our solar system, bigger than Mercury and Pluto. It is the only moon known to have its own magnetic field, and there is strong evidence of an underground saltwater ocean that may hold more water than all of Earth's surface water (NASA). NASA Galileo and Juno images (public domain; one NASA illustration), depth-animated. AI narration.",
+  "hashtags": [
+   "#ganymede",
+   "#jupiter",
+   "#space",
+   "#nasa",
+   "#oddlight"
+  ],
+  "pinned_comment": "Source: NASA Science, 'Ganymede'. Images: NASA/JPL (Galileo), NASA/JPL-Caltech/SwRI/MSSS (Juno), public domain; shot 4 is a NASA illustration of the Jupiter-Ganymede magnetic connection; shots 5-8 show surface views, not auroras or the interior. AI narration."
+ },
+ "ai_disclosure": "AI narration voice (Kokoro). Public-domain photographs, depth-animated: not original footage.",
+ "film": null,
+ "image_credits": [
+  "NASA/JPL",
+  "NASA/JPL-Caltech/SwRI",
+  "NASA/JPL-Caltech/SwRI/MSSS"
+ ],
+ "sources": [
+  {
+   "citation": "NASA Science, 'Ganymede'",
+   "url": "https://science.nasa.gov/jupiter/jupiter-moons/ganymede/"
+  }
+ ],
+ "claims": [
+  {
+   "text": "Jupiter's icy moon Ganymede is the largest moon in our solar system, even bigger than the planet Mercury and the dwarf planet Pluto.",
+   "sources": [
+    "nasa_gany"
+   ]
+  },
+  {
+   "text": "Ganymede is the only moon known to have its own magnetic field, which causes auroras, bright ribbons of glowing gas, that circle the moon's poles.",
+   "sources": [
+    "nasa_gany"
+   ]
+  },
+  {
+   "text": "There is strong evidence that Ganymede has an underground saltwater ocean that may hold more water than all the water on Earth's surface.",
+   "sources": [
+    "nasa_gany"
+   ]
+  },
+  {
+   "text": "It might even have ice and oceans stacked up in several layers like a club sandwich.",
+   "sources": [
+    "nasa_gany"
+   ]
+  }
+ ]
+}
